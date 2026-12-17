@@ -1,0 +1,36 @@
+MODPACK DE SKINS PARA OPENSMASH-ULTIMATE (tandas 1 a 4)
+====================================================
+
+Dónde ponerlo
+  Descomprime la carpeta "Modpack Skins" DENTRO de la carpeta de OpenSmash
+  (C:\Games\Opensmash\Modpack Skins\). Si la pones en otro sitio, los .bat te preguntarán la ruta.
+
+Instalar el pack
+  1. Cierra el juego.
+  2. Doble clic en "Instalar modpack.bat".
+     Descarga las 110 skins de GameBanana (unos 4-5 GB en total), las activa y las aplica.
+     Si lo vuelves a ejecutar, solo baja lo que falte. Si una skin se cuelga o falla,
+     la salta, sigue con las demás y al final te dice cuáles reintentar.
+  3. Abre el juego desde el launcher. Las skins aparecen en la pestaña MODS del launcher,
+     cada una con su interruptor.
+
+Añadir una skin nueva (de cualquier personaje)
+  Doble clic en "Añadir skin.bat" y pega el enlace de GameBanana (gamebanana.com/mods/...).
+  El script mira qué personaje y qué slots usa la skin ANTES de bajarla y te avisa si va a tapar
+  otra skin del pack. Si choca y solo usa un traje, te ofrece moverla
+  a un traje libre de ese personaje. Luego te pregunta si es de la saga del personaje o un crossover,
+  la descarga, la añade a skins.json y la aplica.
+
+Comandos (para quien quiera usar la consola, desde la carpeta de OpenSmash)
+  deps\venv\Scripts\python.exe "Modpack Skins\modpack.py" list
+  deps\venv\Scripts\python.exe "Modpack Skins\modpack.py" remove "Nombre de la skin"
+
+Slots
+  c00 es el traje por defecto; c01-c07 son los otros 7 colores. Casi todas las skins de GameBanana
+  sustituyen uno o varios de esos colores. Dentro de cada personaje, las skins del pack están
+  elegidas para que no se pisen entre ellas. Las que ponen "slots extra" (c08-c15) se AÑADEN sin
+  quitar ningún traje original.
+
+Compartir el pack
+  skins.json es la lista completa. Pásale la carpeta a un amigo con OpenSmash y que ejecute el
+  instalador: tendrá las mismas skins.
