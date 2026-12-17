@@ -28,7 +28,7 @@ FIGHTERS = {
     "pichu": "Pichu", "falco": "Falco", "marth": "Marth", "lucina": "Lucina", "younglink": "Young Link",
     "ganon": "Ganondorf", "mewtwo": "Mewtwo", "roy": "Roy", "chrom": "Chrom", "gamewatch": "Mr. Game & Watch",
     "metaknight": "Meta Knight", "pit": "Pit", "pitb": "Dark Pit", "szerosuit": "Zero Suit Samus",
-    "wario": "Wario", "snake": "Snake", "ike": "Ike", "pzenigame": "Squirtle", "pfushigisou": "Ivysaur",
+    "wario": "Wario", "snake": "Snake", "ike": "Ike", "pzenigame": "Squirtle", "pfushigisou": "Ivysaur", "ptrainer": "Pokémon Trainer",
     "plizardon": "Charizard", "diddy": "Diddy Kong", "lucas": "Lucas", "sonic": "Sonic", "dedede": "King Dedede",
     "pikmin": "Olimar", "lucario": "Lucario", "robot": "R.O.B.", "toonlink": "Toon Link", "wolf": "Wolf",
     "murabito": "Villager", "rockman": "Mega Man", "wiifit": "Wii Fit Trainer", "rosetta": "Rosalina & Luma",

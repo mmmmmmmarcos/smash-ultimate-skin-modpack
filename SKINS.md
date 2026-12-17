@@ -1,6 +1,6 @@
 # Lista de skins
 
-295 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+342 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -144,6 +144,19 @@
 | c06 | [Mr. (Ant) Tenna](https://gamebanana.com/mods/600394) | Deltarune |
 | c07 | [Cammy - Street Figher V](https://gamebanana.com/mods/390271) | Street Fighter V |
 
+## Jigglypuff
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Sukuna Puff](https://gamebanana.com/mods/392769) | Jujutsu Kaisen |
+| c01 | [Igglybuff](https://gamebanana.com/mods/372446) | Pokémon |
+| c02 | [Wooloo](https://gamebanana.com/mods/174603) | Pokémon |
+| c03 | [Red Bird (Angry Birds)](https://gamebanana.com/mods/344710) | Angry Birds |
+| c04 | [HBox Jigglypuff](https://gamebanana.com/mods/174608) | Meme de Smash (Hungrybox) |
+| c05 | [Kirbypuff](https://gamebanana.com/mods/401015) | Kirby |
+| c06 | [Spheal](https://gamebanana.com/mods/308672) | Pokémon |
+| c07 | [Obamium (Obama Prism)](https://gamebanana.com/mods/174606) | Meme de internet |
+
 ## Peach
 
 | Traje | Skin | Saga |
@@ -225,6 +238,32 @@
 | c02 | [Omni-Man Ganondorf](https://gamebanana.com/mods/301238) | Invincible |
 | c04 | [Shrek & Donkey Sword](https://gamebanana.com/mods/174366) | Shrek |
 
+## Mewtwo
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Bill Cipher over Mewtwo c00](https://gamebanana.com/mods/625624) | Gravity Falls |
+| c01 | [Mega Mewtwo Y](https://gamebanana.com/mods/341928) | Pokémon |
+| c02 | [Mega Mewtwo X](https://gamebanana.com/mods/343508) | Pokémon |
+| c03 | [Giegue/Giygas (Earthbound/Mother)V2!](https://gamebanana.com/mods/505647) | EarthBound / MOTHER |
+| c04 | [Armored Mewtwo](https://gamebanana.com/mods/174632) | Pokémon: Mewtwo contraataca |
+| c05 | [Hyness](https://gamebanana.com/mods/580713) | Kirby |
+| c06 | [Randall Boggs (Monsters, Inc.)](https://gamebanana.com/mods/481653) | Monstruos S.A. |
+| c07 | [Shadow Mewtwo](https://gamebanana.com/mods/174626) | Pokkén Tournament |
+
+## Roy
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Rengoku](https://gamebanana.com/mods/368368) | Demon Slayer |
+| c01 | [Roy (Melee Era)](https://gamebanana.com/mods/382504) | Smash Bros. Melee |
+| c02 | [Engage Roy](https://gamebanana.com/mods/437415) | Fire Emblem Engage |
+| c03 | [Tidus](https://gamebanana.com/mods/320568) | Final Fantasy X |
+| c04 | [Zuko](https://gamebanana.com/mods/174864) | Avatar: La leyenda de Aang |
+| c05 | [Zero (Mega Man Zero)](https://gamebanana.com/mods/434366) | Mega Man Zero |
+| c06 | [ceruledge](https://gamebanana.com/mods/472203) | Pokémon |
+| c07 | [Bag of Doritos](https://gamebanana.com/mods/585322) | Meme de internet |
+
 ## Meta Knight
 
 | Traje | Skin | Saga |
@@ -237,6 +276,19 @@
 | c05 | [Unmasked Meta Knight](https://gamebanana.com/mods/363904) | Kirby |
 | c06 | [Galacta Knight (Smash Ultimate Style)](https://gamebanana.com/mods/434162) | Kirby |
 | c07 | [Escargoon](https://gamebanana.com/mods/374853) | Kirby: Right Back at Ya! |
+
+## Wario
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Abuelita (Coco)](https://gamebanana.com/mods/369780) | Coco (Pixar) |
+| c01 | [Peppino (Pizza Tower)](https://gamebanana.com/mods/435681) | Pizza Tower |
+| c02 | [N64 Wario](https://gamebanana.com/mods/310835) | Wario (N64) |
+| c03 | [Ugandan Knuckles](https://gamebanana.com/mods/455070) | Meme de internet |
+| c04 | [The Crazy Frog](https://gamebanana.com/mods/363774) | Meme de internet |
+| c05 | [Mr. Krabs](https://gamebanana.com/mods/175041) | Bob Esponja |
+| c06 | [Wario Man](https://gamebanana.com/mods/325793) | WarioWare |
+| c07 | [Mamu/Wart](https://gamebanana.com/mods/175042) | Super Mario Bros. 2 |
 
 ## Snake
 
@@ -264,6 +316,18 @@
 | c06 | [GUTS](https://gamebanana.com/mods/174875) | Berserk |
 | c07 | [Malos](https://gamebanana.com/mods/323152) | Xenoblade Chronicles 2 |
 
+## Pokémon Trainer
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Red (Pokémon)](https://gamebanana.com/mods/174654) | Pokémon Rojo y Azul |
+| c01 | [Dawn (Pokémon Diamond & Pearl)](https://gamebanana.com/mods/366236) | Pokémon Diamante y Perla |
+| c02 | [Ash Ketchum](https://gamebanana.com/mods/174655) | Pokémon (anime) |
+| c03, c07 | [Rei and Akari - Pokemon: Legends Arceus](https://gamebanana.com/mods/357333) | Leyendas Pokémon: Arceus |
+| c04 | [GSC Pokémon Trainer](https://gamebanana.com/mods/174656) | Pokémon Oro y Plata |
+| c05 | [Hilda (Pokémon Black and White)](https://gamebanana.com/mods/354305) | Pokémon Blanco y Negro |
+| c06 | [Tai Kamiya](https://gamebanana.com/mods/318822) | Digimon |
+
 ## Sonic
 
 | Traje | Skin | Saga |
@@ -276,6 +340,19 @@
 | c05 | [Mecha Sonic](https://gamebanana.com/mods/330687) | Sonic |
 | c06 | [Riders Sonic](https://gamebanana.com/mods/335268) | Sonic Riders |
 | c07 | [Ultimate Shadow the Hedgehog (Skin + Echo option)](https://gamebanana.com/mods/425829) | Sonic (Shadow) |
+
+## King Dedede
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Masked Dedede](https://gamebanana.com/mods/174516) | Kirby |
+| c01 | [Shadow Dedede](https://gamebanana.com/mods/174519) | Kirby |
+| c02 | [King Harkinian over Dedede](https://gamebanana.com/mods/378172) | Meme de internet (Zelda CD-i) |
+| c03 | [Snorlax](https://gamebanana.com/mods/434796) | Pokémon |
+| c04 | [Tinkaton](https://gamebanana.com/mods/416098) | Pokémon |
+| c05 | [Right Back at Ya! Dedede](https://gamebanana.com/mods/456697) | Kirby (anime) |
+| c06 | [REAL Kirby Discovery/Forgotten Land Dedede](https://gamebanana.com/mods/369446) | Kirby y la Tierra Olvidada |
+| c07 | [Club Penguin](https://gamebanana.com/mods/454908) | Club Penguin |
 
 ## Wolf
 

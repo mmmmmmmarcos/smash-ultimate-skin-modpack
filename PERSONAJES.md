@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 295 skins en 40 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 342 skins en 46 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -23,7 +23,7 @@ Qué hay en cada traje de cada personaje. 295 skins en 40 de los 86 personajes.
 | [Luigi](#luigi) | 8/8 + 4 extra | Completo |
 | [Ness](#ness) | 8/8 | Completo |
 | [Captain Falcon](#captain-falcon) | 8/8 | Completo |
-| [Jigglypuff](#jigglypuff) | 0/8 | Sin modificar |
+| [Jigglypuff](#jigglypuff) | 8/8 | Completo |
 | [Peach](#peach) | 8/8 | Completo |
 | [Daisy](#daisy) | 8/8 | Completo |
 | [Bowser](#bowser) | 8/8 + 9 extra | Completo |
@@ -37,22 +37,22 @@ Qué hay en cada traje de cada personaje. 295 skins en 40 de los 86 personajes.
 | [Lucina](#lucina) | 8/8 | Completo |
 | [Young Link](#young-link) | 0/8 | Sin modificar |
 | [Ganondorf](#ganondorf) | 8/8 | Completo |
-| [Mewtwo](#mewtwo) | 0/8 | Sin modificar |
-| [Roy](#roy) | 0/8 | Sin modificar |
+| [Mewtwo](#mewtwo) | 8/8 | Completo |
+| [Roy](#roy) | 8/8 | Completo |
 | [Chrom](#chrom) | 0/8 | Sin modificar |
 | [Mr. Game & Watch](#mr-game--watch) | 0/8 | Sin modificar |
 | [Meta Knight](#meta-knight) | 8/8 | Completo |
 | [Pit](#pit) | 0/8 | Sin modificar |
 | [Dark Pit](#dark-pit) | 0/8 | Sin modificar |
 | [Zero Suit Samus](#zero-suit-samus) | 0/8 | Sin modificar |
-| [Wario](#wario) | 0/8 | Sin modificar |
+| [Wario](#wario) | 8/8 | Completo |
 | [Snake](#snake) | 8/8 | Completo |
 | [Ike](#ike) | 8/8 | Completo |
-| [Pokémon Trainer](#pokmon-trainer) | 0/8 | Sin modificar |
+| [Pokémon Trainer](#pokmon-trainer) | 8/8 | Completo |
 | [Diddy Kong](#diddy-kong) | 0/8 | Sin modificar |
 | [Lucas](#lucas) | 0/8 | Sin modificar |
 | [Sonic](#sonic) | 8/8 | Completo |
-| [King Dedede](#king-dedede) | 0/8 | Sin modificar |
+| [King Dedede](#king-dedede) | 8/8 | Completo |
 | [Olimar](#olimar) | 0/8 | Sin modificar |
 | [Lucario](#lucario) | 0/8 | Sin modificar |
 | [R.O.B.](#rob) | 0/8 | Sin modificar |
@@ -259,7 +259,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Jigglypuff
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Sukuna Puff](https://gamebanana.com/mods/392769) | Jujutsu Kaisen |
+| c01 | [Igglybuff](https://gamebanana.com/mods/372446) | Pokémon |
+| c02 | [Wooloo](https://gamebanana.com/mods/174603) | Pokémon |
+| c03 | [Red Bird (Angry Birds)](https://gamebanana.com/mods/344710) | Angry Birds |
+| c04 | [HBox Jigglypuff](https://gamebanana.com/mods/174608) | Meme de Smash (Hungrybox) |
+| c05 | [Kirbypuff](https://gamebanana.com/mods/401015) | Kirby |
+| c06 | [Spheal](https://gamebanana.com/mods/308672) | Pokémon |
+| c07 | [Obamium (Obama Prism)](https://gamebanana.com/mods/174606) | Meme de internet |
 
 ## Peach
 
@@ -387,11 +396,29 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Mewtwo
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Bill Cipher over Mewtwo c00](https://gamebanana.com/mods/625624) | Gravity Falls |
+| c01 | [Mega Mewtwo Y](https://gamebanana.com/mods/341928) | Pokémon |
+| c02 | [Mega Mewtwo X](https://gamebanana.com/mods/343508) | Pokémon |
+| c03 | [Giegue/Giygas (Earthbound/Mother)V2!](https://gamebanana.com/mods/505647) | EarthBound / MOTHER |
+| c04 | [Armored Mewtwo](https://gamebanana.com/mods/174632) | Pokémon: Mewtwo contraataca |
+| c05 | [Hyness](https://gamebanana.com/mods/580713) | Kirby |
+| c06 | [Randall Boggs (Monsters, Inc.)](https://gamebanana.com/mods/481653) | Monstruos S.A. |
+| c07 | [Shadow Mewtwo](https://gamebanana.com/mods/174626) | Pokkén Tournament |
 
 ## Roy
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Rengoku](https://gamebanana.com/mods/368368) | Demon Slayer |
+| c01 | [Roy (Melee Era)](https://gamebanana.com/mods/382504) | Smash Bros. Melee |
+| c02 | [Engage Roy](https://gamebanana.com/mods/437415) | Fire Emblem Engage |
+| c03 | [Tidus](https://gamebanana.com/mods/320568) | Final Fantasy X |
+| c04 | [Zuko](https://gamebanana.com/mods/174864) | Avatar: La leyenda de Aang |
+| c05 | [Zero (Mega Man Zero)](https://gamebanana.com/mods/434366) | Mega Man Zero |
+| c06 | [ceruledge](https://gamebanana.com/mods/472203) | Pokémon |
+| c07 | [Bag of Doritos](https://gamebanana.com/mods/585322) | Meme de internet |
 
 ## Chrom
 
@@ -428,7 +455,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Wario
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Abuelita (Coco)](https://gamebanana.com/mods/369780) | Coco (Pixar) |
+| c01 | [Peppino (Pizza Tower)](https://gamebanana.com/mods/435681) | Pizza Tower |
+| c02 | [N64 Wario](https://gamebanana.com/mods/310835) | Wario (N64) |
+| c03 | [Ugandan Knuckles](https://gamebanana.com/mods/455070) | Meme de internet |
+| c04 | [The Crazy Frog](https://gamebanana.com/mods/363774) | Meme de internet |
+| c05 | [Mr. Krabs](https://gamebanana.com/mods/175041) | Bob Esponja |
+| c06 | [Wario Man](https://gamebanana.com/mods/325793) | WarioWare |
+| c07 | [Mamu/Wart](https://gamebanana.com/mods/175042) | Super Mario Bros. 2 |
 
 ## Snake
 
@@ -458,7 +494,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Pokémon Trainer
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Red (Pokémon)](https://gamebanana.com/mods/174654) | Pokémon Rojo y Azul |
+| c01 | [Dawn (Pokémon Diamond & Pearl)](https://gamebanana.com/mods/366236) | Pokémon Diamante y Perla |
+| c02 | [Ash Ketchum](https://gamebanana.com/mods/174655) | Pokémon (anime) |
+| c03 | [Rei and Akari - Pokemon: Legends Arceus](https://gamebanana.com/mods/357333) | Leyendas Pokémon: Arceus |
+| c04 | [GSC Pokémon Trainer](https://gamebanana.com/mods/174656) | Pokémon Oro y Plata |
+| c05 | [Hilda (Pokémon Black and White)](https://gamebanana.com/mods/354305) | Pokémon Blanco y Negro |
+| c06 | [Tai Kamiya](https://gamebanana.com/mods/318822) | Digimon |
+| c07 | [Rei and Akari - Pokemon: Legends Arceus](https://gamebanana.com/mods/357333) | Leyendas Pokémon: Arceus |
 
 ## Diddy Kong
 
@@ -483,7 +528,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## King Dedede
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Masked Dedede](https://gamebanana.com/mods/174516) | Kirby |
+| c01 | [Shadow Dedede](https://gamebanana.com/mods/174519) | Kirby |
+| c02 | [King Harkinian over Dedede](https://gamebanana.com/mods/378172) | Meme de internet (Zelda CD-i) |
+| c03 | [Snorlax](https://gamebanana.com/mods/434796) | Pokémon |
+| c04 | [Tinkaton](https://gamebanana.com/mods/416098) | Pokémon |
+| c05 | [Right Back at Ya! Dedede](https://gamebanana.com/mods/456697) | Kirby (anime) |
+| c06 | [REAL Kirby Discovery/Forgotten Land Dedede](https://gamebanana.com/mods/369446) | Kirby y la Tierra Olvidada |
+| c07 | [Club Penguin](https://gamebanana.com/mods/454908) | Club Penguin |
 
 ## Olimar
 
