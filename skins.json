@@ -1295,18 +1295,6 @@
    "reslot": "c05>c02"
   },
   {
-   "name": "Joseph Joestar",
-   "enabled": true,
-   "title": "Joseph Joestar",
-   "gamebanana": 174885,
-   "file_id": 442463,
-   "fighter": "Ike",
-   "saga": "crossover",
-   "franchise": "JoJo's Bizarre Adventure",
-   "slots": "c05",
-   "url": "https://gamebanana.com/mods/174885"
-  },
-  {
    "name": "Joseph Joestar (JoJo: Battle Tendency)",
    "enabled": true,
    "title": "Joseph Joestar (JoJo: Battle Tendency)",
@@ -1448,19 +1436,6 @@
    "franchise": "Street Fighter V",
    "slots": "c07",
    "url": "https://gamebanana.com/mods/390271",
-   "tanda": 5
-  },
-  {
-   "name": "Naruto Uzumaki",
-   "enabled": true,
-   "title": "Naruto Uzumaki",
-   "gamebanana": 426461,
-   "file_id": 1079180,
-   "fighter": "Kazuya",
-   "saga": "crossover",
-   "franchise": "Naruto",
-   "slots": "c00,c01",
-   "url": "https://gamebanana.com/mods/426461",
    "tanda": 5
   },
   {
@@ -1980,19 +1955,6 @@
    "franchise": "Helluva Boss",
    "slots": "c00",
    "url": "https://gamebanana.com/mods/459143",
-   "tanda": 5
-  },
-  {
-   "name": "Vegeta over Wolf",
-   "enabled": true,
-   "title": "Vegeta over Wolf",
-   "gamebanana": 421286,
-   "file_id": 927145,
-   "fighter": "Wolf",
-   "saga": "crossover",
-   "franchise": "Dragon Ball",
-   "slots": "c01",
-   "url": "https://gamebanana.com/mods/421286",
    "tanda": 5
   },
   {
@@ -3060,20 +3022,6 @@
    "tanda": 8
   },
   {
-   "name": "Richter Dante",
-   "enabled": true,
-   "title": "Richter Dante",
-   "gamebanana": 442282,
-   "file_id": 978559,
-   "fighter": "Richter",
-   "saga": "crossover",
-   "franchise": "Devil May Cry",
-   "slots": "c00",
-   "url": "https://gamebanana.com/mods/442282",
-   "tanda": 8,
-   "reslot": "c01>c00"
-  },
-  {
    "name": "Herlock Sholmes",
    "enabled": true,
    "title": "Herlock Sholmes",
@@ -3445,13 +3393,83 @@
    "url": "https://gamebanana.com/mods/174334",
    "tanda": 9,
    "reslot": "c01>c07"
+  },
+  {
+   "name": "Beast Gohan",
+   "enabled": true,
+   "title": "Beast Gohan",
+   "gamebanana": 411977,
+   "file_id": 891007,
+   "fighter": "Kazuya",
+   "saga": "crossover",
+   "franchise": "Dragon Ball Super",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/411977",
+   "tanda": 10
+  },
+  {
+   "name": "Gus Fring",
+   "enabled": true,
+   "title": "Gus Fring",
+   "gamebanana": 395493,
+   "file_id": 981266,
+   "fighter": "Kazuya",
+   "saga": "crossover",
+   "franchise": "Breaking Bad",
+   "slots": "c01",
+   "url": "https://gamebanana.com/mods/395493",
+   "tanda": 10
+  },
+  {
+   "name": "Punk Rock Wolf",
+   "enabled": true,
+   "title": "Punk Rock Wolf",
+   "gamebanana": 445589,
+   "file_id": 987908,
+   "fighter": "Wolf",
+   "saga": "propia",
+   "franchise": "Star Fox",
+   "slots": "c01",
+   "url": "https://gamebanana.com/mods/445589",
+   "tanda": 10
+  },
+  {
+   "name": "Geralt",
+   "enabled": true,
+   "title": "Geralt",
+   "gamebanana": 416269,
+   "file_id": 903851,
+   "fighter": "Ike",
+   "saga": "crossover",
+   "franchise": "The Witcher",
+   "slots": "c05",
+   "url": "https://gamebanana.com/mods/416269",
+   "tanda": 10
+  },
+  {
+   "name": "Gintoki Sakata Richter",
+   "enabled": true,
+   "title": "Gintoki Sakata Richter",
+   "gamebanana": 175582,
+   "file_id": 508458,
+   "fighter": "Richter",
+   "saga": "crossover",
+   "franchise": "Gintama",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/175582",
+   "tanda": 10,
+   "reslot": "c07>c00"
   }
  ],
  "retired": [
+  174885,
   175707,
   326588,
-  478770,
-  420619
+  420619,
+  421286,
+  426461,
+  442282,
+  478770
  ],
  "retired_files": [
   1217441

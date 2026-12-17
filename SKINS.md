@@ -1,6 +1,6 @@
 # Lista de skins
 
-265 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+266 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -219,7 +219,7 @@
 | c02 | [Skull - Persona 5 Royal](https://gamebanana.com/mods/328597) | Persona 5 |
 | c03 | [Death Knight](https://gamebanana.com/mods/174888) | World of Warcraft |
 | c04 | [Sol Badguy](https://gamebanana.com/mods/400268) | Guilty Gear |
-| c05 | [Joseph Joestar](https://gamebanana.com/mods/174885) | JoJo's Bizarre Adventure |
+| c05 | [Geralt](https://gamebanana.com/mods/416269) | The Witcher |
 | c06 | [GUTS](https://gamebanana.com/mods/174875) | Berserk |
 | c07 | [Malos](https://gamebanana.com/mods/323152) | Xenoblade Chronicles 2 |
 
@@ -241,7 +241,7 @@
 | Traje | Skin | Saga |
 |---|---|---|
 | c00 | [Loona (Helluva Boss)](https://gamebanana.com/mods/459143) | Helluva Boss |
-| c01 | [Vegeta over Wolf](https://gamebanana.com/mods/421286) | Dragon Ball |
+| c01 | [Punk Rock Wolf](https://gamebanana.com/mods/445589) | Star Fox |
 | c02 | [Classy Wolf](https://gamebanana.com/mods/475788) | Star Fox |
 | c03 | [Black Panther](https://gamebanana.com/mods/424519) | Marvel (Black Panther) |
 | c04 | [Wolverine - X-Men Mod](https://gamebanana.com/mods/390659) | Marvel (Lobezno) |
@@ -310,7 +310,7 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00 | [Richter Dante](https://gamebanana.com/mods/442282) | Devil May Cry |
+| c00 | [Gintoki Sakata Richter](https://gamebanana.com/mods/175582) | Gintama |
 | c01 | [Herlock Sholmes](https://gamebanana.com/mods/353688) | The Great Ace Attorney |
 | c02 | [Michelangelo (TMNT: Smash Up)](https://gamebanana.com/mods/464515) | Tortugas Ninja |
 | c03 | [Drip Richter](https://gamebanana.com/mods/426653) | Meme de internet (drip) |
@@ -431,7 +431,8 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00,c01 | [Naruto Uzumaki](https://gamebanana.com/mods/426461) | Naruto |
+| c00 | [Beast Gohan](https://gamebanana.com/mods/411977) | Dragon Ball Super |
+| c01 | [Gus Fring](https://gamebanana.com/mods/395493) | Breaking Bad |
 | c02 | [Frieza](https://gamebanana.com/mods/316043) | Dragon Ball |
 | c03 | [Kazuma Kiryu (Yakuza)](https://gamebanana.com/mods/381405) | Yakuza |
 | c04 | [L4D2 Coach](https://gamebanana.com/mods/364051) | Left 4 Dead 2 |
