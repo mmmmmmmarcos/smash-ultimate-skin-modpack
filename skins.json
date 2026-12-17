@@ -1,7 +1,7 @@
 {
  "format": "opensmash-mod-list",
  "version": 1,
- "pack": "Modpack de skins - tandas 1 a 8",
+ "pack": "Modpack de skins - tandas 1 a 9",
  "mods": [
   {
    "name": "Shadow Mario",
@@ -435,7 +435,11 @@
    "saga": "crossover",
    "franchise": "Sonic (Eggman)",
    "slots": "c00,c06",
-   "url": "https://gamebanana.com/mods/322476"
+   "url": "https://gamebanana.com/mods/322476",
+   "names": {
+    "c00": "Dr. Eggman",
+    "c06": "Dr. Eggman"
+   }
   },
   {
    "name": "Skeleton",
@@ -1133,7 +1137,10 @@
    "franchise": "Barrio Sésamo",
    "slots": "c05",
    "url": "https://gamebanana.com/mods/389682",
-   "reslot": "c00>c05"
+   "reslot": "c00>c05",
+   "names": {
+    "c05": "Elmo"
+   }
   },
   {
    "name": "Vector (Despicable Me)",
@@ -1269,7 +1276,10 @@
    "franchise": "Shrek",
    "slots": "c04",
    "url": "https://gamebanana.com/mods/174366",
-   "reslot": "c00>c04"
+   "reslot": "c00>c04",
+   "names": {
+    "c04": "Shrek"
+   }
   },
   {
    "name": "Omni-Man Ganondorf",
@@ -1847,7 +1857,10 @@
    "franchise": "Padre de familia",
    "slots": "c02",
    "url": "https://gamebanana.com/mods/368223",
-   "tanda": 5
+   "tanda": 5,
+   "names": {
+    "c02": "Peter Griffin"
+   }
   },
   {
    "name": "Master Kohga",
@@ -2233,7 +2246,10 @@
    "franchise": "Star Wars",
    "slots": "c00",
    "url": "https://gamebanana.com/mods/372605",
-   "tanda": 5
+   "tanda": 5,
+   "names": {
+    "c00": "Darth Vader"
+   }
   },
   {
    "name": "Black Knight Over Ike",
@@ -2439,22 +2455,26 @@
    "fighter": "Sheik",
    "saga": "crossover",
    "franchise": "Persona 5",
-   "slots": "c00,c01,c02,c03,c04,c05,c06,c07",
+   "slots": "c01",
    "url": "https://gamebanana.com/mods/509641",
-   "tanda": 6
-  },
-  {
-   "name": "Queen (traje extra)",
-   "enabled": true,
-   "title": "Queen (traje extra)",
-   "gamebanana": 509641,
-   "file_id": 1217441,
-   "fighter": "Sheik",
-   "saga": "crossover",
-   "franchise": "Persona 5",
-   "slots": "c08 (slots extra)",
-   "url": "https://gamebanana.com/mods/509641",
-   "tanda": 6
+   "tanda": 6,
+   "strip": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+   ],
+   "strip_paths": [
+    "sound/bank/narration"
+   ],
+   "reslot": "c00>c01",
+   "names": {
+    "c01": "Queen"
+   },
+   "note": "El mod trae 8 trajes de Persona 5: el instalador deja solo Queen (Makoto) y la pone en c01"
   },
   {
    "name": "Queen (casual)",
@@ -2465,9 +2485,14 @@
    "fighter": "Sheik",
    "saga": "crossover",
    "franchise": "Persona 5",
-   "slots": "c09 (slots extra)",
+   "slots": "c02",
    "url": "https://gamebanana.com/mods/509641",
-   "tanda": 6
+   "tanda": 6,
+   "reslot": "c09>c02",
+   "names": {
+    "c02": "Makoto"
+   },
+   "note": "Viene como traje extra c09: el instalador la pasa a c02"
   },
   {
    "name": "Crewmate Pyra and Mythra",
@@ -2559,7 +2584,10 @@
    "slots": "c05",
    "url": "https://gamebanana.com/mods/394593",
    "tanda": 7,
-   "reslot": "c00>c05"
+   "reslot": "c00>c05",
+   "names": {
+    "c05": "The Rock"
+   }
   },
   {
    "name": "Michael Jackson Instead of Arsene",
@@ -2735,7 +2763,10 @@
    "slots": "c00",
    "url": "https://gamebanana.com/mods/175929",
    "tanda": 7,
-   "reslot": "c02>c00"
+   "reslot": "c02>c00",
+   "names": {
+    "c00": "Technoblade"
+   }
   },
   {
    "name": "Dababy!",
@@ -3346,6 +3377,74 @@
    "url": "https://gamebanana.com/mods/175706",
    "tanda": 8,
    "reslot": "c01>c03"
+  },
+  {
+   "name": "K/DA Akali [All Out]",
+   "enabled": true,
+   "title": "K/DA Akali [All Out]",
+   "gamebanana": 314154,
+   "file_id": 637796,
+   "fighter": "Sheik",
+   "saga": "crossover",
+   "franchise": "League of Legends",
+   "slots": "c03",
+   "url": "https://gamebanana.com/mods/314154",
+   "tanda": 9
+  },
+  {
+   "name": "Naruto",
+   "enabled": true,
+   "title": "Naruto",
+   "gamebanana": 174336,
+   "file_id": 494927,
+   "fighter": "Sheik",
+   "saga": "crossover",
+   "franchise": "Naruto",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/174336",
+   "tanda": 9
+  },
+  {
+   "name": "Spiderman",
+   "enabled": true,
+   "title": "Spiderman",
+   "gamebanana": 319243,
+   "file_id": 651108,
+   "fighter": "Sheik",
+   "saga": "crossover",
+   "franchise": "Marvel (Spider-Man)",
+   "slots": "c05",
+   "url": "https://gamebanana.com/mods/319243",
+   "tanda": 9,
+   "reslot": "c02>c05"
+  },
+  {
+   "name": "Ryu Hayabusa",
+   "enabled": true,
+   "title": "Ryu Hayabusa",
+   "gamebanana": 316106,
+   "file_id": 642582,
+   "fighter": "Sheik",
+   "saga": "crossover",
+   "franchise": "Ninja Gaiden",
+   "slots": "c06",
+   "url": "https://gamebanana.com/mods/316106",
+   "tanda": 9,
+   "reslot": "c01>c06"
+  },
+  {
+   "name": "Yiga Footsoldier",
+   "enabled": true,
+   "title": "Yiga Footsoldier",
+   "gamebanana": 174334,
+   "file_id": 493875,
+   "fighter": "Sheik",
+   "saga": "crossover",
+   "franchise": "Zelda: Breath of the Wild",
+   "slots": "c07",
+   "url": "https://gamebanana.com/mods/174334",
+   "tanda": 9,
+   "reslot": "c01>c07"
   }
  ],
  "retired": [
@@ -3353,5 +3452,8 @@
   326588,
   478770,
   420619
+ ],
+ "retired_files": [
+  1217441
  ]
 }

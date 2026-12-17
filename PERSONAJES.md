@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 261 skins en 37 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 265 skins en 37 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -28,7 +28,7 @@ Qué hay en cada traje de cada personaje. 261 skins en 37 de los 86 personajes.
 | [Daisy](#daisy) | 0/8 | Sin modificar |
 | [Bowser](#bowser) | 8/8 + 9 extra | Completo |
 | [Ice Climbers](#ice-climbers) | 0/8 | Sin modificar |
-| [Sheik](#sheik) | 8/8 + 2 extra | Completo |
+| [Sheik](#sheik) | 7/8 | A medias |
 | [Zelda](#zelda) | 0/8 | Sin modificar |
 | [Dr. Mario](#dr-mario) | 0/8 | Sin modificar |
 | [Pichu](#pichu) | 0/8 | Sin modificar |
@@ -290,16 +290,14 @@ Sin skins todavía: los 8 trajes son los originales.
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c00 | — traje original — | |
 | c01 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c02 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c03 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c04 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c05 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c06 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c07 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
-| c08 | [Queen (traje extra)](https://gamebanana.com/mods/509641) | Persona 5 |
-| c09 | [Queen (casual)](https://gamebanana.com/mods/509641) | Persona 5 |
+| c02 | [Queen (casual)](https://gamebanana.com/mods/509641) | Persona 5 |
+| c03 | [K/DA Akali [All Out]](https://gamebanana.com/mods/314154) | League of Legends |
+| c04 | [Naruto](https://gamebanana.com/mods/174336) | Naruto |
+| c05 | [Spiderman](https://gamebanana.com/mods/319243) | Marvel (Spider-Man) |
+| c06 | [Ryu Hayabusa](https://gamebanana.com/mods/316106) | Ninja Gaiden |
+| c07 | [Yiga Footsoldier](https://gamebanana.com/mods/174334) | Zelda: Breath of the Wild |
 
 ## Zelda
 

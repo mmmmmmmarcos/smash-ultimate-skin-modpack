@@ -148,6 +148,7 @@ def reslot_folder(folder, fighter, old, new):
                 os.rmdir(dp)
             except OSError:
                 pass
+    fix_name_patches(folder, old, new)
     cfg = os.path.join(folder, "config.json")
     if os.path.exists(cfg):
         with open(cfg, encoding="utf-8-sig") as f:
@@ -158,6 +159,163 @@ def reslot_folder(folder, fighter, old, new):
         with open(cfg, "w", encoding="utf-8") as f:
             f.write(text)
     return len(moves)
+
+
+# Índice de cada luchador en la base de datos de personajes del juego (ui_chara_db): lo usan los parches
+# de nombres. Sacado de los parches de mods instalados que apuntan a cada uno.
+DB_INDEX = {"samus": 4, "fox": 8, "luigi": 10, "ness": 11, "koopa": 16, "sheik": 18, "ganon": 26,
+            "metaknight": 31, "ike": 37, "wolf": 50, "ryu": 63, "cloud": 65, "krool": 71, "gaogaen": 74,
+            "jack": 106, "master": 110, "pickel": 112, "edge": 113, "trail": 120}
+NAME_BASE = 20   # (índices de nombre propios del pack: 20 + traje, lejos de los del juego y de otros mods)
+
+
+def _db_files(folder):
+    d = os.path.join(folder, "ui", "param", "database")
+    return [os.path.join(d, f) for f in (os.listdir(d) if os.path.isdir(d) else [])
+            if f.lower().startswith("ui_chara_db")]
+
+
+def _is_binary(path):
+    with open(path, "rb") as f:
+        return not f.read(64).lstrip(b"\xef\xbb\xbf \r\n\t").startswith(b"<")
+
+
+def fix_name_patches(folder, old, new):
+    """Al mover una skin de traje: su parche de nombre (ui_chara_db.prcxml) apuntaba al traje viejo.
+    El de texto se corrige (n01_index -> n04_index); uno binario no se puede editar y se quita
+    (la skin sale con el nombre normal del luchador)."""
+    o, n = old[1:], new[1:]
+    for f in _db_files(folder):
+        if _is_binary(f):
+            os.remove(f)
+            continue
+        with open(f, encoding="utf-8-sig") as fh:
+            text = fh.read()
+        text2 = re.sub(rf'hash="n{o}_index"', f'hash="n{n}_index"', text)
+        if text2 != text:
+            with open(f, "w", encoding="utf-8") as fh:
+                fh.write(text2)
+
+
+def sanitize_folder(folder):
+    """Quita las sustituciones COMPLETAS de archivos que comparte todo el juego: la tabla de nombres
+    (msg_name*.msbt) y la base de datos de personajes (ui_chara_db.prc, o un binario con nombre .prcxml).
+    Vienen de versiones antiguas y, al sustituirlas enteras, dejan sin nombre los trajes de otros
+    luchadores. Los parches pequeños (.xmsbt, .prcxml de texto, .prcx) se combinan y se quedan.
+    Devuelve los archivos quitados."""
+    gone = []
+    msg = os.path.join(folder, "ui", "message")
+    for f in (os.listdir(msg) if os.path.isdir(msg) else []):
+        p = os.path.join(msg, f)
+        if re.fullmatch(r"(?i)msg_name(\+[a-z_]+)?\.msbt", f) and os.path.getsize(p) > 100_000:
+            os.remove(p)
+            gone.append(f)
+    for p in _db_files(folder):
+        f = os.path.basename(p).lower()
+        if (f == "ui_chara_db.prc" and os.path.getsize(p) > 20_000) or (f.endswith(".prcxml") and _is_binary(p)):
+            os.remove(p)
+            gone.append(os.path.basename(p))
+    return gone
+
+
+def strip_slots(folder, fighter, slots, paths=()):
+    """Deja una skin de varios trajes solo con los que interesan: borra los archivos de `slots`
+    (carpetas cXX, retratos chara_N_<luchador>_XX, voces _cXX) y las rutas de `paths`."""
+    import shutil
+    nums = {s[1:] for s in slots}
+    for rel in paths:
+        p = os.path.join(folder, *rel.split("/"))
+        if os.path.isdir(p):
+            shutil.rmtree(p)
+        elif os.path.exists(p):
+            os.remove(p)
+    k = 0
+    for dp, dirs, files in os.walk(folder, topdown=True):
+        for d in list(dirs):
+            if re.fullmatch(r"(?i)c\d\d", d) and d[1:] in nums and f"/{fighter}/" in dp.replace("\\", "/").lower() + "/":
+                shutil.rmtree(os.path.join(dp, d))
+                dirs.remove(d)
+                k += 1
+        for f in files:
+            m_ = re.search(rf"(?i)(?:chara_\d+_{fighter}_|_{fighter}_c)(\d\d)\.", f)
+            if m_ and m_.group(1) in nums:
+                os.remove(os.path.join(dp, f))
+                k += 1
+    return k
+
+
+def write_names(folder, fighter, names):
+    """Nombre propio para los trajes de una skin, como lo hacen los mods bien hechos: un parche de
+    texto de la base de datos (nXX_index) y las etiquetas en msg_name.xmsbt. `names`: {"c01": "Queen"}."""
+    idx = DB_INDEX.get(fighter)
+    if idx is None:
+        return False
+    db = os.path.join(folder, "ui", "param", "database")
+    os.makedirs(db, exist_ok=True)
+    for f in _db_files(folder):
+        os.remove(f)
+    rows = "".join(f'    <hash40 index="{i}">dummy</hash40>\n' for i in range(idx))
+    body = "".join(f'      <byte hash="n{s[1:]}_index">{NAME_BASE + int(s[1:])}</byte>\n' for s in sorted(names))
+    with open(os.path.join(db, "ui_chara_db.prcxml"), "w", encoding="utf-8") as fh:
+        fh.write('<?xml version="1.0" encoding="utf-8"?>\n<struct>\n  <list hash="db_root">\n' + rows +
+                 f'    <struct index="{idx}">\n{body}    </struct>\n  </list>\n</struct>\n')
+    msg = os.path.join(folder, "ui", "message")
+    os.makedirs(msg, exist_ok=True)
+    for f in os.listdir(msg):
+        if re.fullmatch(r"(?i)msg_name.*\.x?msbt", f):
+            os.remove(os.path.join(msg, f))
+    ent = ""
+    for s, name in sorted(names.items()):
+        i = NAME_BASE + int(s[1:])
+        esc = name.replace("&", "&amp;").replace("<", "&lt;")
+        ent += (f'  <entry label="nam_chr1_{i:02d}_{fighter}">\n    <text>{esc}</text>\n  </entry>\n'
+                f'  <entry label="nam_chr2_{i:02d}_{fighter}">\n    <text>{esc.upper()}</text>\n  </entry>\n')
+    with open(os.path.join(msg, "msg_name.xmsbt"), "w", encoding="utf-16") as fh:
+        fh.write('<?xml version="1.0" encoding="utf-16"?>\n<xmsbt>\n' + ent + "</xmsbt>\n")
+    return True
+
+
+FIX_VERSION = "2"   # (súbelo si cambian estos arreglos, para que se repitan en lo ya instalado)
+
+
+def apply_fixes(m, tree, data):
+    """Arreglos de después de instalar, una vez por skin (quedan anotados en mods.json):
+    recortar trajes ("strip"), mover de traje ("reslot"), quitar sustituciones completas que rompen los
+    nombres, corregir el parche de nombre de las ya movidas y poner nombres propios ("names")."""
+    state = tree.load()
+    for e in data["mods"]:
+        fighter = INTERNAL.get(e.get("fighter"), "")
+        for n, st in state["mods"].items():
+            if str(st.get("gamebanana")) != str(e.get("gamebanana")):
+                continue
+            if e.get("file_id") and st.get("file_id") and str(st["file_id"]) != str(e["file_id"]):
+                continue
+            folder = os.path.join(tree.mods, n)
+            if not os.path.isdir(folder):
+                continue
+            if e.get("strip") and st.get("modpack_strip") != e["strip"]:
+                k = strip_slots(folder, fighter, e["strip"], e.get("strip_paths", ()))
+                st["modpack_strip"] = e["strip"]
+                say(f"{e['title']}: quitados los trajes {', '.join(e['strip'])} ({k} archivos).")
+            spec = e.get("reslot")
+            if spec and st.get("modpack_reslot") != spec:
+                old, new = spec.split(">")
+                k = reslot_folder(folder, fighter, old, new)
+                st["modpack_reslot"] = spec
+                st["modpack_namefix"] = spec
+                say(f"{e['title']}: movida de {old} a {new} ({k} archivos).")
+            elif spec and st.get("modpack_namefix") != spec:   # (movidas antes de que esto existiera)
+                old, new = spec.split(">")
+                fix_name_patches(folder, old, new)
+                st["modpack_namefix"] = spec
+            if st.get("modpack_fix") != FIX_VERSION:
+                gone = sanitize_folder(folder)
+                if gone:
+                    say(f"{e['title']}: quitado {', '.join(gone)} (sustituía la tabla entera y dejaba sin nombre otros trajes).")
+                if e.get("names") and write_names(folder, fighter, e["names"]):
+                    say(f"{e['title']}: nombre en el juego -> " + ", ".join(f"{k} {v}" for k, v in e["names"].items()))
+                st["modpack_fix"] = FIX_VERSION
+    tree.save(state)
 
 
 def apply_reslots(m, tree, data):
@@ -180,11 +338,12 @@ def apply_reslots(m, tree, data):
 def retire(tree, data):
     """Apaga las skins que salieron del pack (lista "retired" de skins.json) si siguen instaladas."""
     gone = {str(x) for x in data.get("retired", [])}
-    if not gone:
+    gone_files = {str(x) for x in data.get("retired_files", [])}
+    if not gone and not gone_files:
         return
     state = tree.load()
     for n, st in state["mods"].items():
-        if str(st.get("gamebanana")) in gone and st.get("enabled"):
+        if (str(st.get("gamebanana")) in gone or str(st.get("file_id")) in gone_files) and st.get("enabled"):
             st["enabled"] = False
             say(f"Apagada (ya no está en el pack): {n}")
     tree.save(state)
@@ -292,7 +451,7 @@ def cmd_install(m, tree):
     say(f"\n{len(got['installed'])} instaladas, {len(got['already'])} ya estaban, {len(failed)} fallidas.")
     if failed:
         say("No se han podido instalar (vuelve a ejecutar el instalador para reintentarlas): " + ", ".join(failed))
-    apply_reslots(m, tree, data)
+    apply_fixes(m, tree, data)
     retire(tree, data)
     report_conflicts(m, tree)
     say("\nAplicando los mods al juego (puede tardar unos minutos)...")
@@ -385,7 +544,7 @@ def cmd_add(m, tree, ref, file_id=None, saga=None, franchise=None):
             entry["reslot"] = reslot
         data["mods"].append(entry)
     save_list(data)
-    apply_reslots(m, tree, data)
+    apply_fixes(m, tree, data)
     say(f"Añadida al pack ({os.path.basename(LIST)}).")
     report_conflicts(m, tree)
     say("\nAplicando los mods al juego...")
