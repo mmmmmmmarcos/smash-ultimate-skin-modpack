@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 270 skins en 37 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 271 skins en 37 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -28,7 +28,7 @@ Qué hay en cada traje de cada personaje. 270 skins en 37 de los 86 personajes.
 | [Daisy](#daisy) | 0/8 | Sin modificar |
 | [Bowser](#bowser) | 8/8 + 9 extra | Completo |
 | [Ice Climbers](#ice-climbers) | 0/8 | Sin modificar |
-| [Sheik](#sheik) | 7/8 | A medias |
+| [Sheik](#sheik) | 8/8 | Completo |
 | [Zelda](#zelda) | 0/8 | Sin modificar |
 | [Dr. Mario](#dr-mario) | 0/8 | Sin modificar |
 | [Pichu](#pichu) | 0/8 | Sin modificar |
@@ -290,7 +290,7 @@ Sin skins todavía: los 8 trajes son los originales.
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00 | — traje original — | |
+| c00 | [Age of Calamity Impa](https://gamebanana.com/mods/174335) | Hyrule Warriors: La era del cataclismo |
 | c01 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
 | c02 | [Queen (casual)](https://gamebanana.com/mods/509641) | Persona 5 |
 | c03 | [K/DA Akali [All Out]](https://gamebanana.com/mods/314154) | League of Legends |

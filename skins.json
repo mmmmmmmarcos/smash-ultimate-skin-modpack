@@ -3527,6 +3527,29 @@
    "slots": "c04",
    "url": "https://gamebanana.com/mods/582800",
    "tanda": 11
+  },
+  {
+   "name": "Age of Calamity Impa",
+   "enabled": true,
+   "title": "Age of Calamity Impa",
+   "gamebanana": 174335,
+   "file_id": 512926,
+   "fighter": "Sheik",
+   "saga": "propia",
+   "franchise": "Hyrule Warriors: La era del cataclismo",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/174335",
+   "tanda": 11,
+   "strip": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+   ],
+   "note": "El mod trae 8 colores de Impa: el instalador deja solo c00"
   }
  ],
  "retired": [

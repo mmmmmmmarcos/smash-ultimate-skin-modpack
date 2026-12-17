@@ -1,6 +1,6 @@
 # Lista de skins
 
-270 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+271 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -149,6 +149,7 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
+| c00 | [Age of Calamity Impa](https://gamebanana.com/mods/174335) | Hyrule Warriors: La era del cataclismo |
 | c01 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
 | c02 | [Queen (casual)](https://gamebanana.com/mods/509641) | Persona 5 |
 | c03 | [K/DA Akali [All Out]](https://gamebanana.com/mods/314154) | League of Legends |
