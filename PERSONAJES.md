@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 271 skins en 37 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 295 skins en 40 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -16,7 +16,7 @@ Qué hay en cada traje de cada personaje. 271 skins en 37 de los 86 personajes.
 | [Link](#link) | 8/8 | Completo |
 | [Samus](#samus) | 8/8 | Completo |
 | [Dark Samus](#dark-samus) | 0/8 | Sin modificar |
-| [Yoshi](#yoshi) | 0/8 | Sin modificar |
+| [Yoshi](#yoshi) | 8/8 | Completo |
 | [Kirby](#kirby) | 8/8 | Completo |
 | [Fox](#fox) | 8/8 + 8 extra | Completo |
 | [Pikachu](#pikachu) | 8/8 | Completo |
@@ -24,8 +24,8 @@ Qué hay en cada traje de cada personaje. 271 skins en 37 de los 86 personajes.
 | [Ness](#ness) | 8/8 | Completo |
 | [Captain Falcon](#captain-falcon) | 8/8 | Completo |
 | [Jigglypuff](#jigglypuff) | 0/8 | Sin modificar |
-| [Peach](#peach) | 0/8 | Sin modificar |
-| [Daisy](#daisy) | 0/8 | Sin modificar |
+| [Peach](#peach) | 8/8 | Completo |
+| [Daisy](#daisy) | 8/8 | Completo |
 | [Bowser](#bowser) | 8/8 + 9 extra | Completo |
 | [Ice Climbers](#ice-climbers) | 0/8 | Sin modificar |
 | [Sheik](#sheik) | 8/8 | Completo |
@@ -156,7 +156,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Yoshi
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Lickitung over Yoshi](https://gamebanana.com/mods/469063) | Pokémon |
+| c01 | [Patrick Star](https://gamebanana.com/mods/606868) | Bob Esponja |
+| c02 | [Boshi](https://gamebanana.com/mods/174235) | Super Mario RPG |
+| c03 | [Sunshine Yoshi](https://gamebanana.com/mods/174234) | Super Mario Sunshine |
+| c04 | [My Hero Academia | Tsuyu Asui (Froppy) over Yoshi](https://gamebanana.com/mods/487558) | My Hero Academia |
+| c05 | [Hammer Bro over Yoshi](https://gamebanana.com/mods/335814) | Super Mario |
+| c06 | [Plessie Yoshi](https://gamebanana.com/mods/316889) | Super Mario 3D World |
+| c07 | [Birdo](https://gamebanana.com/mods/294006) | Super Mario |
 
 ## Kirby
 
@@ -254,11 +263,29 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Peach
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [GCN Striker Peach](https://gamebanana.com/mods/174156) | Mario Smash Football |
+| c01 | [Peachette](https://gamebanana.com/mods/174157) | New Super Mario Bros. U Deluxe |
+| c02 | [Pauline (over Peach & Daisy)](https://gamebanana.com/mods/375000) | Super Mario Odyssey |
+| c03 | [Mighty Peach (Princess Peach: Showtime)](https://gamebanana.com/mods/533141) | Princess Peach: Showtime! |
+| c04 | [Chiaki Nanami Peach](https://gamebanana.com/mods/361961) | Danganronpa 2 |
+| c05 | [Shy Gal Over Peach](https://gamebanana.com/mods/174161) | Super Mario |
+| c06 | [Hitori 'Bocchi' Gotou](https://gamebanana.com/mods/428514) | Bocchi the Rock! |
+| c07 | [Melee Peach - Deluxe](https://gamebanana.com/mods/407998) | Smash Bros. Melee |
 
 ## Daisy
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Toadette Over Blue Toad](https://gamebanana.com/mods/389505) | Super Mario |
+| c01 | [Mari from Omori over Daisy](https://gamebanana.com/mods/454477) | Omori |
+| c02 | [Nintendo 64 Era Daisy](https://gamebanana.com/mods/175418) | Mario Tennis / Mario Party (N64) |
+| c03 | [Scooby Doo | Velma over Daisy](https://gamebanana.com/mods/539598) | Scooby-Doo |
+| c04 | [Junko Enoshima (Danganronpa)](https://gamebanana.com/mods/360014) | Danganronpa |
+| c05 | [Daisy (Striker Charged)](https://gamebanana.com/mods/436028) | Mario Strikers Charged |
+| c06 | [Super Mario Land Daisy](https://gamebanana.com/mods/375593) | Super Mario Land |
+| c07 | [Futaba Sakura](https://gamebanana.com/mods/507429) | Persona 5 |
 
 ## Bowser
 
