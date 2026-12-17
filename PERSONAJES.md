@@ -1,0 +1,817 @@
+# Personajes y trajes del modpack
+
+Qué hay en cada traje de cada personaje. 261 skins en 37 de los 86 personajes.
+
+- **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
+- **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
+- **— traje original —** significa que ese traje no está modificado: sale el del juego.
+- Cada skin enlaza a su página de GameBanana, con su autor.
+
+## Resumen
+
+| Personaje | Trajes con skin | Estado |
+|---|---|---|
+| [Mario](#mario) | 8/8 | Completo |
+| [Donkey Kong](#donkey-kong) | 8/8 | Completo |
+| [Link](#link) | 8/8 | Completo |
+| [Samus](#samus) | 7/8 | A medias |
+| [Dark Samus](#dark-samus) | 0/8 | Sin modificar |
+| [Yoshi](#yoshi) | 0/8 | Sin modificar |
+| [Kirby](#kirby) | 8/8 | Completo |
+| [Fox](#fox) | 8/8 + 8 extra | Completo |
+| [Pikachu](#pikachu) | 8/8 | Completo |
+| [Luigi](#luigi) | 8/8 + 4 extra | Completo |
+| [Ness](#ness) | 8/8 | Completo |
+| [Captain Falcon](#captain-falcon) | 8/8 | Completo |
+| [Jigglypuff](#jigglypuff) | 0/8 | Sin modificar |
+| [Peach](#peach) | 0/8 | Sin modificar |
+| [Daisy](#daisy) | 0/8 | Sin modificar |
+| [Bowser](#bowser) | 8/8 + 9 extra | Completo |
+| [Ice Climbers](#ice-climbers) | 0/8 | Sin modificar |
+| [Sheik](#sheik) | 8/8 + 2 extra | Completo |
+| [Zelda](#zelda) | 0/8 | Sin modificar |
+| [Dr. Mario](#dr-mario) | 0/8 | Sin modificar |
+| [Pichu](#pichu) | 0/8 | Sin modificar |
+| [Falco](#falco) | 8/8 | Completo |
+| [Marth](#marth) | 0/8 | Sin modificar |
+| [Lucina](#lucina) | 8/8 | Completo |
+| [Young Link](#young-link) | 0/8 | Sin modificar |
+| [Ganondorf](#ganondorf) | 8/8 | Completo |
+| [Mewtwo](#mewtwo) | 0/8 | Sin modificar |
+| [Roy](#roy) | 0/8 | Sin modificar |
+| [Chrom](#chrom) | 0/8 | Sin modificar |
+| [Mr. Game & Watch](#mr-game--watch) | 0/8 | Sin modificar |
+| [Meta Knight](#meta-knight) | 8/8 | Completo |
+| [Pit](#pit) | 0/8 | Sin modificar |
+| [Dark Pit](#dark-pit) | 0/8 | Sin modificar |
+| [Zero Suit Samus](#zero-suit-samus) | 0/8 | Sin modificar |
+| [Wario](#wario) | 0/8 | Sin modificar |
+| [Snake](#snake) | 8/8 | Completo |
+| [Ike](#ike) | 8/8 | Completo |
+| [Pokémon Trainer](#pokmon-trainer) | 0/8 | Sin modificar |
+| [Diddy Kong](#diddy-kong) | 0/8 | Sin modificar |
+| [Lucas](#lucas) | 0/8 | Sin modificar |
+| [Sonic](#sonic) | 8/8 | Completo |
+| [King Dedede](#king-dedede) | 0/8 | Sin modificar |
+| [Olimar](#olimar) | 0/8 | Sin modificar |
+| [Lucario](#lucario) | 0/8 | Sin modificar |
+| [R.O.B.](#rob) | 0/8 | Sin modificar |
+| [Toon Link](#toon-link) | 0/8 | Sin modificar |
+| [Wolf](#wolf) | 8/8 | Completo |
+| [Villager](#villager) | 0/8 | Sin modificar |
+| [Mega Man](#mega-man) | 0/8 | Sin modificar |
+| [Wii Fit Trainer](#wii-fit-trainer) | 0/8 | Sin modificar |
+| [Rosalina & Luma](#rosalina--luma) | 0/8 | Sin modificar |
+| [Little Mac](#little-mac) | 8/8 | Completo |
+| [Greninja](#greninja) | 0/8 | Sin modificar |
+| [Mii Brawler](#mii-brawler) | 0/8 | Sin modificar |
+| [Mii Swordfighter](#mii-swordfighter) | 1/8 | A medias |
+| [Mii Gunner](#mii-gunner) | 0/8 | Sin modificar |
+| [Palutena](#palutena) | 0/8 | Sin modificar |
+| [Pac-Man](#pac-man) | 0/8 | Sin modificar |
+| [Robin](#robin) | 0/8 | Sin modificar |
+| [Shulk](#shulk) | 0/8 | Sin modificar |
+| [Bowser Jr.](#bowser-jr) | 0/8 | Sin modificar |
+| [Duck Hunt](#duck-hunt) | 0/8 | Sin modificar |
+| [Ryu](#ryu) | 8/8 | Completo |
+| [Ken](#ken) | 8/8 | Completo |
+| [Cloud](#cloud) | 8/8 + 8 extra | Completo |
+| [Corrin](#corrin) | 0/8 | Sin modificar |
+| [Bayonetta](#bayonetta) | 0/8 | Sin modificar |
+| [Inkling](#inkling) | 0/8 | Sin modificar |
+| [Ridley](#ridley) | 0/8 | Sin modificar |
+| [Simon](#simon) | 0/8 | Sin modificar |
+| [Richter](#richter) | 8/8 | Completo |
+| [King K. Rool](#king-k-rool) | 8/8 | Completo |
+| [Isabelle](#isabelle) | 0/8 | Sin modificar |
+| [Incineroar](#incineroar) | 7/8 | A medias |
+| [Piranha Plant](#piranha-plant) | 0/8 | Sin modificar |
+| [Joker](#joker) | 8/8 | Completo |
+| [Hero](#hero) | 8/8 | Completo |
+| [Banjo & Kazooie](#banjo--kazooie) | 0/8 | Sin modificar |
+| [Terry](#terry) | 8/8 | Completo |
+| [Byleth](#byleth) | 8/8 | Completo |
+| [Min Min](#min-min) | 0/8 | Sin modificar |
+| [Steve](#steve) | 8/8 | Completo |
+| [Sephiroth](#sephiroth) | 8/8 + 2 extra | Completo |
+| [Pyra / Mythra](#pyra--mythra) | 6/8 | A medias |
+| [Kazuya](#kazuya) | 8/8 | Completo |
+| [Sora](#sora) | 8/8 + 8 extra | Completo |
+
+## Mario
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [The Trash Man (Danny Devito)](https://gamebanana.com/mods/359983) | Danny DeVito |
+| c01 | [Conker](https://gamebanana.com/mods/345687) | Conker (Rare) |
+| c02 | [Mario (90's Movie)](https://gamebanana.com/mods/414868) | Super Mario Bros. (película 1993) |
+| c03 | [Tom The Cat](https://gamebanana.com/mods/174091) | Tom y Jerry |
+| c04 | [Mario (Melee)](https://gamebanana.com/mods/437083) | Smash Bros. Melee |
+| c05 | [Sunshine Mario](https://gamebanana.com/mods/310530) | Super Mario Sunshine |
+| c06 | [Baron Zeppeli Mario](https://gamebanana.com/mods/502862) | JoJo's Bizarre Adventure |
+| c07 | [Shadow Mario](https://gamebanana.com/mods/354826) | Super Mario Sunshine |
+
+## Donkey Kong
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Buff Doge](https://gamebanana.com/mods/174251) | Meme de internet (Doge) |
+| c01 | [Donkey Kong Bananza (Smash Ultimate Style)](https://gamebanana.com/mods/595992) | Donkey Kong Bananza |
+| c02 | [Donkey Kong Bananza (Smash Ultimate Style)](https://gamebanana.com/mods/595992) | Donkey Kong Bananza |
+| c03 | [Pirate Funky Kong](https://gamebanana.com/mods/357706) | Donkey Kong |
+| c04 | [Joe Swanson](https://gamebanana.com/mods/378405) | Padre de familia |
+| c05 | [Funky Kong](https://gamebanana.com/mods/174247) | Donkey Kong Country |
+| c06 | [Wreck-It Ralph](https://gamebanana.com/mods/376836) | Rompe Ralph (Disney) |
+| c07 | [Venom](https://gamebanana.com/mods/174249) | Marvel (Venom) |
+
+## Link
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Jack Black Over Link](https://gamebanana.com/mods/612955) | Jack Black |
+| c01 | [Chosen Undead (Dark Souls)](https://gamebanana.com/mods/385336) | Dark Souls |
+| c02 | [Tears of the Kingdom Link](https://gamebanana.com/mods/443189) | Zelda: Tears of the Kingdom |
+| c03 | [Fierce Deity Link](https://gamebanana.com/mods/424504) | Zelda: Majora's Mask |
+| c04 | [Tears of the Kingdom Link](https://gamebanana.com/mods/443189) | Zelda: Tears of the Kingdom |
+| c05 | [Link (Twilight Princess)](https://gamebanana.com/mods/434704) | Zelda: Twilight Princess |
+| c06 | [Stealth Link](https://gamebanana.com/mods/174292) | Zelda |
+| c07 | [Phantom Armor Link](https://gamebanana.com/mods/439060) | Zelda: Spirit Tracks |
+
+## Samus
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | — traje original — | |
+| c01 | [Mega Man X over Samus](https://gamebanana.com/mods/521826) | Mega Man X |
+| c02 | [Vi-O-La suit Samus - c02 *with custom effect*](https://gamebanana.com/mods/724509) | Metroid |
+| c03 | [Dark Suit Samus](https://gamebanana.com/mods/475027) | Metroid Prime 2 |
+| c04 | [Iron Man on Samus](https://gamebanana.com/mods/174430) | Marvel (Iron Man) |
+| c05 | [Super Battle Droid over Samus](https://gamebanana.com/mods/551014) | Star Wars |
+| c06 | [Light Suit Samus](https://gamebanana.com/mods/472533) | Metroid Prime 2 |
+| c07 | [Phazon Suit Samus](https://gamebanana.com/mods/174425) | Metroid Prime 3 |
+
+## Dark Samus
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Yoshi
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Kirby
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Art & Style Kirby](https://gamebanana.com/mods/324821) | Kirby |
+| c01 | [Marx](https://gamebanana.com/mods/470194) | Kirby Super Star |
+| c02 | [Void Kirby](https://gamebanana.com/mods/489402) | Kirby Star Allies |
+| c03 | [Sleep Kirby](https://gamebanana.com/mods/397634) | Kirby |
+| c04 | [TerminalMontage Kirbo](https://gamebanana.com/mods/313885) | TerminalMontage |
+| c05 | [Cosmic Kirby](https://gamebanana.com/mods/373624) | Kirby |
+| c06 | [Robo Kirby](https://gamebanana.com/mods/530930) | Kirby Planet Robobot |
+| c07 | [Magolor](https://gamebanana.com/mods/322691) | Kirby |
+
+## Fox
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Gex (Revamped)](https://gamebanana.com/mods/440549) | Gex |
+| c01 | [Vector (Despicable Me)](https://gamebanana.com/mods/458342) | Gru, mi villano favorito |
+| c02 | [Rebel Pilot Fox](https://gamebanana.com/mods/468121) | Star Wars |
+| c03 | [Miles "Tails" Prower (V2)](https://gamebanana.com/mods/346041) | Sonic (Tails) |
+| c04 | [Brian Griffin](https://gamebanana.com/mods/470267) | Padre de familia |
+| c05 | [Elmo Over Fox V3](https://gamebanana.com/mods/389682) | Barrio Sésamo |
+| c06 | [Bugs Bunny](https://gamebanana.com/mods/500646) | Looney Tunes |
+| c07 | [Slippy over Fox](https://gamebanana.com/mods/460624) | Star Fox (Slippy) |
+| c08 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c09 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c10 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c11 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c12 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c13 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c14 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+| c15 | [Fox (Super Smash Bros. Brawl Design)](https://gamebanana.com/mods/323360) | Smash Bros. Brawl |
+
+## Pikachu
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ken Sugimori Inspired Pikachu](https://gamebanana.com/mods/438395) | Pokémon |
+| c01 | [Perry the Platypus](https://gamebanana.com/mods/431378) | Phineas y Ferb |
+| c02 | [Halloween Pikachu (Witch Hat)](https://gamebanana.com/mods/331495) | Pokémon |
+| c03 | [Mystery Dungeon Pikachu](https://gamebanana.com/mods/430971) | Pokémon Mundo Misterioso |
+| c04 | [Pikachu (Hip-Hop Style)](https://gamebanana.com/mods/505087) | Pokémon |
+| c05 | [Detective Pikachu](https://gamebanana.com/mods/331230) | Detective Pikachu |
+| c06 | [Pop Star Pikachu](https://gamebanana.com/mods/360605) | Pokémon (Pikachu cosplay) |
+| c07 | [Deadpool Pikachu](https://gamebanana.com/mods/436909) | Marvel (Deadpool) |
+
+## Luigi
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Mr. L](https://gamebanana.com/mods/306214) | Super Paper Mario |
+| c01 | [Max Goof](https://gamebanana.com/mods/438449) | Disney (Goofy e hijo) |
+| c02 | [Ghostbusters Luigi](https://gamebanana.com/mods/506206) | Cazafantasmas |
+| c03 | [Sheen Estévez (Jimmy Neutron)](https://gamebanana.com/mods/337767) | Jimmy Neutron |
+| c04 | [Niko](https://gamebanana.com/mods/357508) | OneShot |
+| c05 | [Mr. Bean](https://gamebanana.com/mods/369387) | Mr. Bean (Rowan Atkinson) |
+| c06 | [Rayman (Mario + Rabbids: Sparks of Hope)](https://gamebanana.com/mods/569794) | Rayman |
+| c07 | [Wedding Luigi](https://gamebanana.com/mods/456305) | Super Mario Odyssey |
+| c08 | [Gooigi](https://gamebanana.com/mods/367538) | Luigi's Mansion 3 |
+| c09 | [Gooigi](https://gamebanana.com/mods/367538) | Luigi's Mansion 3 |
+| c10 | [Gooigi](https://gamebanana.com/mods/367538) | Luigi's Mansion 3 |
+| c11 | [Gooigi](https://gamebanana.com/mods/367538) | Luigi's Mansion 3 |
+
+## Ness
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Spamton G. Spamton](https://gamebanana.com/mods/336477) | Deltarune |
+| c01 | [Ninten (MOTHER/EarthBound Beginnings)](https://gamebanana.com/mods/174777) | MOTHER / EarthBound Beginnings |
+| c02 | [Bart Simpson](https://gamebanana.com/mods/174776) | Los Simpson |
+| c03 | [Gumball](https://gamebanana.com/mods/174775) | El asombroso mundo de Gumball |
+| c04 | [Cream The Rabbit](https://gamebanana.com/mods/389499) | Sonic |
+| c05 | [Carl Wheezer](https://gamebanana.com/mods/337485) | Jimmy Neutron |
+| c06 | [Pajamas Ness](https://gamebanana.com/mods/382146) | EarthBound |
+| c07 | [Robot Ness](https://gamebanana.com/mods/381459) | EarthBound |
+
+## Captain Falcon
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Viewtiful Joe costume for Captain Falcon](https://gamebanana.com/mods/422840) | Viewtiful Joe |
+| c01 | [Shaggy Rogers](https://gamebanana.com/mods/174748) | Scooby-Doo |
+| c02 | [Batman](https://gamebanana.com/mods/341677) | DC (Batman) |
+| c03 | [Phoenix Wright](https://gamebanana.com/mods/174741) | Ace Attorney |
+| c04 | [Phoenix Wright](https://gamebanana.com/mods/174741) | Ace Attorney |
+| c05 | [Captain America](https://gamebanana.com/mods/323945) | Marvel (Capitán América) |
+| c06 | [Mr. (Ant) Tenna](https://gamebanana.com/mods/600394) | Deltarune |
+| c07 | [Cammy - Street Figher V](https://gamebanana.com/mods/390271) | Street Fighter V |
+
+## Jigglypuff
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Peach
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Daisy
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Bowser
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Fury Bowser + Giga Bowser (Model Port)](https://gamebanana.com/mods/342762) | Bowser's Fury |
+| c01 | [Dreamy Bowser](https://gamebanana.com/mods/534942) | Mario & Luigi |
+| c02 | [Barney The DINOSAUR](https://gamebanana.com/mods/453381) | Barney |
+| c03 | [King Koopa over Bowser](https://gamebanana.com/mods/450000) | Super Mario Bros. Super Show |
+| c04 | [Jiraiya](https://gamebanana.com/mods/423210) | Naruto |
+| c05 | [Blastoise](https://gamebanana.com/mods/424919) | Pokémon |
+| c06 | [Regigigas](https://gamebanana.com/mods/430212) | Pokémon |
+| c07 | [Meowser](https://gamebanana.com/mods/399156) | Bowser's Fury |
+| c08 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c09 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c10 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c11 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c12 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c13 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c14 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c15 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+| c16 | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
+
+## Ice Climbers
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Sheik
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c01 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c02 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c03 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c04 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c05 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c06 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c07 | [Queen](https://gamebanana.com/mods/509641) | Persona 5 |
+| c08 | [Queen (traje extra)](https://gamebanana.com/mods/509641) | Persona 5 |
+| c09 | [Queen (casual)](https://gamebanana.com/mods/509641) | Persona 5 |
+
+## Zelda
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Dr. Mario
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Pichu
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Falco
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Donald Duck over Falco](https://gamebanana.com/mods/429034) | Disney (Pato Donald) |
+| c01 | [Mordecai (Regular Show)](https://gamebanana.com/mods/653708) | Historias corrientes |
+| c02 | [Captain Falco](https://gamebanana.com/mods/387819) | Smash Bros. (parodia de Captain Falcon) |
+| c03 | [Assault Falco](https://gamebanana.com/mods/174557) | Star Fox: Assault |
+| c04 | [Berdly Falco](https://gamebanana.com/mods/324808) | Deltarune |
+| c05 | [Daffy Duck (Falco c06)](https://gamebanana.com/mods/503660) | Looney Tunes |
+| c06 | [Jet the Hawk (Falco)](https://gamebanana.com/mods/546634) | Sonic (Jet) |
+| c07 | [Peppy over Falco](https://gamebanana.com/mods/460621) | Star Fox (Peppy) |
+
+## Marth
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Lucina
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c01 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c02 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c03 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c04 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c05 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c06 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c07 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+
+## Young Link
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Ganondorf
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Dr. Eggman over Ganondorf](https://gamebanana.com/mods/322476) | Sonic (Eggman) |
+| c01 | [Wind Waker Ganondorf](https://gamebanana.com/mods/397463) | Zelda: The Wind Waker |
+| c02 | [Omni-Man Ganondorf](https://gamebanana.com/mods/301238) | Invincible |
+| c03 | [Wind Waker Ganondorf](https://gamebanana.com/mods/397463) | Zelda: The Wind Waker |
+| c04 | [Shrek & Donkey Sword](https://gamebanana.com/mods/174366) | Shrek |
+| c05 | [Wind Waker Ganondorf](https://gamebanana.com/mods/397463) | Zelda: The Wind Waker |
+| c06 | [Dr. Eggman over Ganondorf](https://gamebanana.com/mods/322476) | Sonic (Eggman) |
+| c07 | [Wind Waker Ganondorf](https://gamebanana.com/mods/397463) | Zelda: The Wind Waker |
+
+## Mewtwo
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Roy
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Chrom
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Mr. Game & Watch
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Meta Knight
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Wario's Face on Meta Knight](https://gamebanana.com/mods/371208) | Meme de internet (WarioWare) |
+| c01 | [Shopping Cart](https://gamebanana.com/mods/439167) | Meme de internet |
+| c02 | [NES Meta Knight](https://gamebanana.com/mods/372654) | Kirby |
+| c03 | [Hollow Knight](https://gamebanana.com/mods/504522) | Hollow Knight |
+| c04 | [Spawn Meta Knight](https://gamebanana.com/mods/174511) | Spawn (cómic) |
+| c05 | [Unmasked Meta Knight](https://gamebanana.com/mods/363904) | Kirby |
+| c06 | [Galacta Knight (Smash Ultimate Style)](https://gamebanana.com/mods/434162) | Kirby |
+| c07 | [Escargoon](https://gamebanana.com/mods/374853) | Kirby: Right Back at Ya! |
+
+## Pit
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Dark Pit
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Zero Suit Samus
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Wario
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Snake
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Master Chief](https://gamebanana.com/mods/336176) | Halo |
+| c01 | [Deadpool](https://gamebanana.com/mods/175173) | Marvel (Deadpool) |
+| c02 | [Rick Sanchez](https://gamebanana.com/mods/337646) | Rick y Morty |
+| c03 | [Springtrap](https://gamebanana.com/mods/175167) | Five Nights at Freddy's |
+| c04 | [Big Boss (MGS3)](https://gamebanana.com/mods/175170) | Metal Gear Solid 3 |
+| c05 | [Kira Yoshikage](https://gamebanana.com/mods/175163) | JoJo's Bizarre Adventure |
+| c06 | [Green Goblin over Snake](https://gamebanana.com/mods/378187) | Marvel (Duende Verde) |
+| c07 | [Lethal Company Employee](https://gamebanana.com/mods/489905) | Lethal Company |
+
+## Ike
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Darth Vader](https://gamebanana.com/mods/372605) | Star Wars |
+| c01 | [Black Knight Over Ike](https://gamebanana.com/mods/460607) | Fire Emblem |
+| c02 | [Skull - Persona 5 Royal](https://gamebanana.com/mods/328597) | Persona 5 |
+| c03 | [Death Knight](https://gamebanana.com/mods/174888) | World of Warcraft |
+| c04 | [Sol Badguy](https://gamebanana.com/mods/400268) | Guilty Gear |
+| c05 | [Joseph Joestar](https://gamebanana.com/mods/174885) | JoJo's Bizarre Adventure |
+| c06 | [GUTS](https://gamebanana.com/mods/174875) | Berserk |
+| c07 | [Malos](https://gamebanana.com/mods/323152) | Xenoblade Chronicles 2 |
+
+## Pokémon Trainer
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Diddy Kong
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Lucas
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Sonic
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Hyrule Champion Sonic](https://gamebanana.com/mods/444921) | Zelda: Breath of the Wild |
+| c01 | [Metal Sonic](https://gamebanana.com/mods/175208) | Sonic (Metal Sonic) |
+| c02 | [Blaze the Cat](https://gamebanana.com/mods/324614) | Sonic |
+| c03 | [Silver](https://gamebanana.com/mods/303287) | Sonic (Silver) |
+| c04 | [Steamboat Willie skin for sonic](https://gamebanana.com/mods/606502) | Disney (Steamboat Willie) |
+| c05 | [Mecha Sonic](https://gamebanana.com/mods/330687) | Sonic |
+| c06 | [Riders Sonic](https://gamebanana.com/mods/335268) | Sonic Riders |
+| c07 | [Ultimate Shadow the Hedgehog (Skin + Echo option)](https://gamebanana.com/mods/425829) | Sonic (Shadow) |
+
+## King Dedede
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Olimar
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Lucario
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## R.O.B.
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Toon Link
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Wolf
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Loona (Helluva Boss)](https://gamebanana.com/mods/459143) | Helluva Boss |
+| c01 | [Vegeta over Wolf](https://gamebanana.com/mods/421286) | Dragon Ball |
+| c02 | [Classy Wolf](https://gamebanana.com/mods/475788) | Star Fox |
+| c03 | [Black Panther](https://gamebanana.com/mods/424519) | Marvel (Black Panther) |
+| c04 | [Wolverine - X-Men Mod](https://gamebanana.com/mods/390659) | Marvel (Lobezno) |
+| c05 | [Wolf White Outfit v2](https://gamebanana.com/mods/174570) | Star Fox |
+| c06 | [Foxy the Pirate](https://gamebanana.com/mods/436761) | Five Nights at Freddy's |
+| c07 | [Amaterasu Wolf](https://gamebanana.com/mods/367115) | Okami |
+
+## Villager
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Mega Man
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Wii Fit Trainer
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Rosalina & Luma
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Little Mac
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Doc Louis (Punch-Out!!)](https://gamebanana.com/mods/370674) | Punch-Out!! |
+| c01 | [Gon Freecss](https://gamebanana.com/mods/175095) | Hunter x Hunter |
+| c02 | [Akihiko Sanada - Persona 3 & Persona 4 Arena](https://gamebanana.com/mods/377919) | Persona 3 |
+| c03 | [Freddy Fazbear & Golden Freddy](https://gamebanana.com/mods/175100) | Five Nights at Freddy's |
+| c04 | [Freddy Fazbear & Golden Freddy](https://gamebanana.com/mods/175100) | Five Nights at Freddy's |
+| c05 | [Deku](https://gamebanana.com/mods/175102) | My Hero Academia |
+| c06 | [Monkey D. Luffy](https://gamebanana.com/mods/331431) | One Piece |
+| c07 | [Glass Joe (Punch-Out!!)](https://gamebanana.com/mods/377347) | Punch-Out!! |
+
+## Greninja
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Mii Brawler
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Mii Swordfighter
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [The Knight (Hollow Knight) Deluxe Mii Costume](https://gamebanana.com/mods/329304) | Hollow Knight |
+| c01 | — traje original — | |
+| c02 | — traje original — | |
+| c03 | — traje original — | |
+| c04 | — traje original — | |
+| c05 | — traje original — | |
+| c06 | — traje original — | |
+| c07 | — traje original — | |
+
+## Mii Gunner
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Palutena
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Pac-Man
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Robin
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Shulk
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Bowser Jr.
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Duck Hunt
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Ryu
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Masahiro Sakurai over Ryu](https://gamebanana.com/mods/595320) | Masahiro Sakurai (creador de Smash) |
+| c01 | [Joe Biden](https://gamebanana.com/mods/442937) | Joe Biden |
+| c02 | [Alpha Ryu](https://gamebanana.com/mods/672946) | Street Fighter Alpha |
+| c03 | [Sakura (Street Fighter V)](https://gamebanana.com/mods/358545) | Street Fighter V |
+| c04 | [John Cena](https://gamebanana.com/mods/463629) | John Cena |
+| c05 | [Konata Izumi](https://gamebanana.com/mods/387656) | Lucky Star |
+| c06 | [Travis Scott](https://gamebanana.com/mods/689755) | Travis Scott |
+| c07 | [Anuel AA (old)](https://gamebanana.com/mods/175277) | Anuel AA |
+
+## Ken
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Chun-Li (Street Fighter 6 / Fatal Fury)](https://gamebanana.com/mods/667379) | Street Fighter 6 |
+| c01 | [Juri](https://gamebanana.com/mods/513744) | Street Fighter 6 |
+| c02 | [Eustace Bagge](https://gamebanana.com/mods/372800) | Coraje, el perro cobarde |
+| c03 | [Homer Simpson over Ken](https://gamebanana.com/mods/631945) | Los Simpson |
+| c04 | [Shaq](https://gamebanana.com/mods/419841) | Shaquille O'Neal |
+| c05 | [Goro Majima Ken](https://gamebanana.com/mods/305425) | Yakuza |
+| c06 | [Portgas D. Ace](https://gamebanana.com/mods/331585) | One Piece |
+| c07 | [Chie over Ken](https://gamebanana.com/mods/349008) | Persona 4 |
+
+## Cloud
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Cloud Tetsuya Nomura Style](https://gamebanana.com/mods/500234) | Final Fantasy VII |
+| c01 | [Ichigo](https://gamebanana.com/mods/175338) | Bleach |
+| c02 | [Inuyasha](https://gamebanana.com/mods/442349) | Inuyasha |
+| c03 | [Arctic Trooper Cloud](https://gamebanana.com/mods/401298) | Final Fantasy VII |
+| c04 | [Dante](https://gamebanana.com/mods/323088) | Devil May Cry |
+| c05 | [Colonel Sanders over Cloud](https://gamebanana.com/mods/349262) | KFC (Coronel Sanders) |
+| c06 | [Zack Fair, 1st & 2nd Class (+Echo Fighter Option)](https://gamebanana.com/mods/439447) | Final Fantasy VII |
+| c07 | [Zack Fair, 1st & 2nd Class (+Echo Fighter Option)](https://gamebanana.com/mods/439447) | Final Fantasy VII |
+| c08 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c09 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c10 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c11 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c12 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c13 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c14 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+| c15 | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+
+## Corrin
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Bayonetta
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Inkling
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Ridley
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Simon
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Richter
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Richter Dante](https://gamebanana.com/mods/442282) | Devil May Cry |
+| c01 | [Herlock Sholmes](https://gamebanana.com/mods/353688) | The Great Ace Attorney |
+| c02 | [Michelangelo (TMNT: Smash Up)](https://gamebanana.com/mods/464515) | Tortugas Ninja |
+| c03 | [Drip Richter](https://gamebanana.com/mods/426653) | Meme de internet (drip) |
+| c04 | [Quevedo](https://gamebanana.com/mods/466296) | Quevedo |
+| c05 | [Joseph Joestar (JoJo: Battle Tendency)](https://gamebanana.com/mods/534928) | JoJo's Bizarre Adventure |
+| c06 | [Mr. Tweedy [Chicken Run] (Richter c06)](https://gamebanana.com/mods/506119) | Chicken Run |
+| c07 | [Trevor Belmont over Richter](https://gamebanana.com/mods/330652) | Castlevania |
+
+## King K. Rool
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Winnie the Pooh](https://gamebanana.com/mods/375500) | Winnie the Pooh |
+| c01 | [Kaptain K Rool](https://gamebanana.com/mods/322328) | Donkey Kong Country 2 |
+| c02 | [The Peter Griffin Pack](https://gamebanana.com/mods/368223) | Padre de familia |
+| c03 | [Kaptain K Rool](https://gamebanana.com/mods/322328) | Donkey Kong Country 2 |
+| c04 | [Master Kohga](https://gamebanana.com/mods/457786) | Zelda: Breath of the Wild |
+| c05 | [Kaptain K Rool](https://gamebanana.com/mods/322328) | Donkey Kong Country 2 |
+| c06 | [PS1 Hagrid](https://gamebanana.com/mods/364899) | Meme de internet (Harry Potter PS1) |
+| c07 | [Kaptain K Rool](https://gamebanana.com/mods/322328) | Donkey Kong Country 2 |
+
+## Isabelle
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Incineroar
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Tony the Tiger Shows His Stripes!](https://gamebanana.com/mods/175486) | Frosties (Tigre Toño) |
+| c01 | [Big The Cat](https://gamebanana.com/mods/378401) | Sonic |
+| c02 | [Mr. Incredible (The Incredibles)](https://gamebanana.com/mods/347581) | Los Increíbles |
+| c03 | [Alex the Lion](https://gamebanana.com/mods/376243) | Madagascar |
+| c04 | [Garfield](https://gamebanana.com/mods/343879) | Garfield |
+| c05 | [The Rock](https://gamebanana.com/mods/394593) | Dwayne Johnson (The Rock) |
+| c06 | — traje original — | |
+| c07 | [Machamp](https://gamebanana.com/mods/473909) | Pokémon |
+
+## Piranha Plant
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Joker
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Michael Jackson Instead of Arsene](https://gamebanana.com/mods/356497) | Michael Jackson |
+| c01 | [Crow + Black Mask](https://gamebanana.com/mods/369392) | Persona 5 (Akechi) |
+| c02 | [Crow + Black Mask](https://gamebanana.com/mods/369392) | Persona 5 (Akechi) |
+| c03 | [Seto Kaiba](https://gamebanana.com/mods/175706) | Yu-Gi-Oh! |
+| c04 | [Kokichi Oma (Danganronpa)](https://gamebanana.com/mods/693171) | Danganronpa V3 |
+| c05 | [DIO](https://gamebanana.com/mods/175703) | JoJo's Bizarre Adventure |
+| c06 | [Giorno Giovanna](https://gamebanana.com/mods/325255) | JoJo's Bizarre Adventure |
+| c07 | [Rantaro Amami (Danganronpa)](https://gamebanana.com/mods/755869) | Danganronpa V3 |
+
+## Hero
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
+| c01 | [Avatar Aang](https://gamebanana.com/mods/175732) | Avatar: la leyenda de Aang |
+| c02 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
+| c03 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
+| c04 | [Frisk (The Human)](https://gamebanana.com/mods/358266) | Undertale |
+| c05 | [Herotsune Miku](https://gamebanana.com/mods/695542) | Hatsune Miku (Vocaloid) |
+| c06 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
+| c07 | [Ichiban Kasuga](https://gamebanana.com/mods/374203) | Yakuza: Like a Dragon |
+
+## Banjo & Kazooie
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Terry
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Jerma](https://gamebanana.com/mods/551063) | Jerma985 |
+| c01 | [KOF XIV Terry Bogard](https://gamebanana.com/mods/175797) | The King of Fighters XIV |
+| c02 | [Jolyne Cujoh](https://gamebanana.com/mods/403962) | JoJo's Bizarre Adventure |
+| c03 | [Garou Terry](https://gamebanana.com/mods/175794) | Garou: Mark of the Wolves |
+| c04 | [Jotaro](https://gamebanana.com/mods/175807) | JoJo's Bizarre Adventure |
+| c05 | [Heavy Weapons Guy (Team Fortress 2)](https://gamebanana.com/mods/361758) | Team Fortress 2 |
+| c06 | [Michael Jackson](https://gamebanana.com/mods/377600) | Michael Jackson |
+| c07 | [Vegeta](https://gamebanana.com/mods/175799) | Dragon Ball |
+
+## Byleth
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Captain Byleth](https://gamebanana.com/mods/415710) | Fire Emblem |
+| c01 | [Winter Byleth](https://gamebanana.com/mods/412504) | Fire Emblem: Three Houses |
+| c02 | [BOTW Link over Byleth](https://gamebanana.com/mods/441536) | Zelda: Breath of the Wild |
+| c03 | [Edelgard:The Girl of Hresvelg](https://gamebanana.com/mods/175823) | Fire Emblem: Three Houses |
+| c04 | [Noctis Caelum](https://gamebanana.com/mods/175843) | Final Fantasy XV |
+| c05 | [Noir - Persona 5 Royal](https://gamebanana.com/mods/318216) | Persona 5 Royal |
+| c06 | [May (Guilty Gear Strive)](https://gamebanana.com/mods/409095) | Guilty Gear Strive |
+| c07 | [Sothis Regalia Byleth](https://gamebanana.com/mods/402990) | Fire Emblem: Three Houses |
+
+## Min Min
+
+Sin skins todavía: los 8 trajes son los originales.
+
+## Steve
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Technoblade](https://gamebanana.com/mods/175929) | Technoblade |
+| c01 | [Vegetta777 skin for Steve](https://gamebanana.com/mods/175913) | Vegetta777 |
+| c02 | [Skeleton](https://gamebanana.com/mods/175942) | Minecraft |
+| c03 | [Roblox Noob](https://gamebanana.com/mods/175944) | Roblox |
+| c04 | [Jack Black](https://gamebanana.com/mods/541113) | Jack Black (película de Minecraft) |
+| c05 | [Creeper](https://gamebanana.com/mods/317177) | Minecraft |
+| c06 | [Fighting Stick Figures (Animator vs. Animation)](https://gamebanana.com/mods/482876) | Animator vs. Animation |
+| c07 | [Dababy!](https://gamebanana.com/mods/175936) | DaBaby |
+
+## Sephiroth
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ronald McDonald](https://gamebanana.com/mods/175982) | McDonald's (meme) |
+| c01 | [Vergil](https://gamebanana.com/mods/175981) | Devil May Cry |
+| c02 | [The Skeleton Appears](https://gamebanana.com/mods/369315) | Meme de internet |
+| c03 | [Sephiroth Tetsuya Nomura Style](https://gamebanana.com/mods/505805) | Final Fantasy VII |
+| c04 | [Cynthia](https://gamebanana.com/mods/344731) | Pokémon |
+| c05 | [Madara Uchiha (Naruto)](https://gamebanana.com/mods/451319) | Naruto |
+| c06 | [Safer Sephiroth](https://gamebanana.com/mods/358758) | Final Fantasy VII |
+| c07 | [Safer Sephiroth](https://gamebanana.com/mods/358758) | Final Fantasy VII |
+| c08 | [Kingdom Hearts Sephiroth (Smash Ultimate styled)](https://gamebanana.com/mods/288917) | Kingdom Hearts |
+| c09 | [Kingdom Hearts Sephiroth (Smash Ultimate styled)](https://gamebanana.com/mods/288917) | Kingdom Hearts |
+
+## Pyra / Mythra
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Crewmate Pyra and Mythra](https://gamebanana.com/mods/391822) | Among Us |
+| c01 | [Pneuma](https://gamebanana.com/mods/315561) | Xenoblade Chronicles 2 |
+| c02 | [Evangelion Aegis](https://gamebanana.com/mods/381345) | Evangelion |
+| c03 | — traje original — | |
+| c04 | — traje original — | |
+| c05 | [Strive Valentine Aegis](https://gamebanana.com/mods/484134) | Guilty Gear Strive |
+| c06 | [Super Aegis Sisters](https://gamebanana.com/mods/388731) | Super Mario |
+| c07 | [A2/2B/9S](https://gamebanana.com/mods/291700) | NieR: Automata |
+
+## Kazuya
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Naruto Uzumaki](https://gamebanana.com/mods/426461) | Naruto |
+| c01 | [Naruto Uzumaki](https://gamebanana.com/mods/426461) | Naruto |
+| c02 | [Frieza](https://gamebanana.com/mods/316043) | Dragon Ball |
+| c03 | [Kazuma Kiryu (Yakuza)](https://gamebanana.com/mods/381405) | Yakuza |
+| c04 | [L4D2 Coach](https://gamebanana.com/mods/364051) | Left 4 Dead 2 |
+| c05 | [Perfect Cell](https://gamebanana.com/mods/303197) | Dragon Ball |
+| c06 | [Jin Kazama](https://gamebanana.com/mods/335512) | Tekken |
+| c07 | [Jin Kazama](https://gamebanana.com/mods/335512) | Tekken |
+
+## Sora
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Sora with a Shotgun](https://gamebanana.com/mods/339281) | Meme de internet |
+| c01 | [Vanitas](https://gamebanana.com/mods/334311) | Kingdom Hearts |
+| c02 | [Monster Sora](https://gamebanana.com/mods/384401) | Kingdom Hearts |
+| c03 | [Toy Sora](https://gamebanana.com/mods/330323) | Kingdom Hearts III |
+| c04 | [Ventus over Sora](https://gamebanana.com/mods/384079) | Kingdom Hearts |
+| c05 | [Sir Galahad (Sonic & the Black Knight)](https://gamebanana.com/mods/483982) | Sonic and the Black Knight |
+| c06 | [Mickey Mouse over Sora (C06)](https://gamebanana.com/mods/365314) | Disney (Mickey) |
+| c07 | [Klonoa over Sora](https://gamebanana.com/mods/456581) | Klonoa |
+| c08 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c09 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c10 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c11 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c12 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c13 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c14 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |
+| c15 | [Roxas (Smash Ultimate Styled)](https://gamebanana.com/mods/365949) | Kingdom Hearts |

@@ -8,7 +8,7 @@ Este repositorio **no contiene ningún archivo del juego ni de los mods**. Solo 
 - `modpack.py`: el instalador. Usa el gestor de mods que trae OpenSmash para descargar cada skin desde GameBanana, activarla y aplicarla.
 - `Instalar modpack.bat` y `Añadir skin.bat`: accesos directos para Windows.
 
-La lista completa está en [SKINS.md](SKINS.md).
+Qué skin hay en cada traje de cada personaje (y cuáles siguen sin tocar): [PERSONAJES.md](PERSONAJES.md). La lista de skins por saga, en [SKINS.md](SKINS.md).
 
 ## Requisitos
 
