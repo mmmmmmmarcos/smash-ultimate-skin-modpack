@@ -229,15 +229,17 @@ def strip_slots(folder, fighter, slots, paths=()):
             shutil.rmtree(p)
         elif os.path.exists(p):
             os.remove(p)
+    # Pyra/Mythra son tres carpetas (eflame, elight y element, la de Rex) y sus retratos llevan _first/_only.
+    alt = "eflame|elight|element" if fighter in ("eflame", "elight", "element") else re.escape(fighter)
     k = 0
     for dp, dirs, files in os.walk(folder, topdown=True):
         for d in list(dirs):
-            if re.fullmatch(r"(?i)c\d\d", d) and d[1:] in nums and f"/{fighter}/" in dp.replace("\\", "/").lower() + "/":
+            if re.fullmatch(r"(?i)c\d\d", d) and d[1:] in nums and re.search(rf"/(?:{alt})/", dp.replace("\\", "/").lower() + "/"):
                 shutil.rmtree(os.path.join(dp, d))
                 dirs.remove(d)
                 k += 1
         for f in files:
-            m_ = re.search(rf"(?i)(?:chara_\d+_{fighter}_|_{fighter}_c)(\d\d)\.", f)
+            m_ = re.search(rf"(?i)(?:chara_\d+_(?:{alt})(?:_first|_only)?_|_(?:{alt})_c)(\d\d)\.", f)
             if m_ and m_.group(1) in nums:
                 os.remove(os.path.join(dp, f))
                 k += 1

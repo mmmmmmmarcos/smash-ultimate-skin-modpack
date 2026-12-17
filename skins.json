@@ -1,7 +1,7 @@
 {
  "format": "opensmash-mod-list",
  "version": 1,
- "pack": "Modpack de skins - tandas 1 a 9",
+ "pack": "Modpack de skins - tandas 1 a 11",
  "mods": [
   {
    "name": "Shadow Mario",
@@ -571,7 +571,10 @@
    "saga": "crossover",
    "franchise": "Deltarune",
    "slots": "c00",
-   "url": "https://gamebanana.com/mods/336477"
+   "url": "https://gamebanana.com/mods/336477",
+   "names": {
+    "c00": "Spamton"
+   }
   },
   {
    "name": "Bart Simpson",
@@ -3459,6 +3462,71 @@
    "url": "https://gamebanana.com/mods/175582",
    "tanda": 10,
    "reslot": "c07>c00"
+  },
+  {
+   "name": "Transformers | Optimus Prime over Samus",
+   "enabled": true,
+   "title": "Transformers | Optimus Prime over Samus",
+   "gamebanana": 525962,
+   "file_id": 1229871,
+   "fighter": "Samus",
+   "saga": "crossover",
+   "franchise": "Transformers",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/525962",
+   "tanda": 11
+  },
+  {
+   "name": "Tigger",
+   "enabled": true,
+   "title": "Tigger",
+   "gamebanana": 349779,
+   "file_id": 865157,
+   "fighter": "Incineroar",
+   "saga": "crossover",
+   "franchise": "Winnie the Pooh",
+   "slots": "c06",
+   "url": "https://gamebanana.com/mods/349779",
+   "tanda": 11,
+   "reslot": "c00>c06"
+  },
+  {
+   "name": "Jessie & James",
+   "enabled": true,
+   "title": "Jessie & James",
+   "gamebanana": 616109,
+   "file_id": 1505398,
+   "fighter": "Pyra / Mythra",
+   "saga": "crossover",
+   "franchise": "Pokémon (Team Rocket)",
+   "slots": "c03",
+   "url": "https://gamebanana.com/mods/616109",
+   "tanda": 11,
+   "strip": [
+    "c01",
+    "c02",
+    "c04",
+    "c05",
+    "c06"
+   ],
+   "strip_paths": [
+    "effect/fighter/eflame",
+    "effect/fighter/elight"
+   ],
+   "note": "El mod trae Jessie y James en c01-c06: el instalador deja solo c03 y quita sus efectos de espada, que cambiaban a todas las Pyra/Mythra"
+  },
+  {
+   "name": "Crash and Cortex over Pyra and Mythra",
+   "enabled": true,
+   "title": "Crash and Cortex over Pyra and Mythra",
+   "gamebanana": 582800,
+   "file_id": 1404430,
+   "fighter": "Pyra / Mythra",
+   "saga": "crossover",
+   "franchise": "Crash Bandicoot",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/582800",
+   "tanda": 11
   }
  ],
  "retired": [

@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 266 skins en 37 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 270 skins en 37 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -14,7 +14,7 @@ Qué hay en cada traje de cada personaje. 266 skins en 37 de los 86 personajes.
 | [Mario](#mario) | 8/8 | Completo |
 | [Donkey Kong](#donkey-kong) | 8/8 | Completo |
 | [Link](#link) | 8/8 | Completo |
-| [Samus](#samus) | 7/8 | A medias |
+| [Samus](#samus) | 8/8 | Completo |
 | [Dark Samus](#dark-samus) | 0/8 | Sin modificar |
 | [Yoshi](#yoshi) | 0/8 | Sin modificar |
 | [Kirby](#kirby) | 8/8 | Completo |
@@ -84,7 +84,7 @@ Qué hay en cada traje de cada personaje. 266 skins en 37 de los 86 personajes.
 | [Richter](#richter) | 8/8 | Completo |
 | [King K. Rool](#king-k-rool) | 8/8 | Completo |
 | [Isabelle](#isabelle) | 0/8 | Sin modificar |
-| [Incineroar](#incineroar) | 7/8 | A medias |
+| [Incineroar](#incineroar) | 8/8 | Completo |
 | [Piranha Plant](#piranha-plant) | 0/8 | Sin modificar |
 | [Joker](#joker) | 8/8 | Completo |
 | [Hero](#hero) | 8/8 | Completo |
@@ -94,7 +94,7 @@ Qué hay en cada traje de cada personaje. 266 skins en 37 de los 86 personajes.
 | [Min Min](#min-min) | 0/8 | Sin modificar |
 | [Steve](#steve) | 8/8 | Completo |
 | [Sephiroth](#sephiroth) | 8/8 + 2 extra | Completo |
-| [Pyra / Mythra](#pyra--mythra) | 6/8 | A medias |
+| [Pyra / Mythra](#pyra--mythra) | 8/8 | Completo |
 | [Kazuya](#kazuya) | 8/8 | Completo |
 | [Sora](#sora) | 8/8 + 8 extra | Completo |
 
@@ -141,7 +141,7 @@ Qué hay en cada traje de cada personaje. 266 skins en 37 de los 86 personajes.
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00 | — traje original — | |
+| c00 | [Transformers | Optimus Prime over Samus](https://gamebanana.com/mods/525962) | Transformers |
 | c01 | [Mega Man X over Samus](https://gamebanana.com/mods/521826) | Mega Man X |
 | c02 | [Vi-O-La suit Samus - c02 *with custom effect*](https://gamebanana.com/mods/724509) | Metroid |
 | c03 | [Dark Suit Samus](https://gamebanana.com/mods/475027) | Metroid Prime 2 |
@@ -672,7 +672,7 @@ Sin skins todavía: los 8 trajes son los originales.
 | c03 | [Alex the Lion](https://gamebanana.com/mods/376243) | Madagascar |
 | c04 | [Garfield](https://gamebanana.com/mods/343879) | Garfield |
 | c05 | [The Rock](https://gamebanana.com/mods/394593) | Dwayne Johnson (The Rock) |
-| c06 | — traje original — | |
+| c06 | [Tigger](https://gamebanana.com/mods/349779) | Winnie the Pooh |
 | c07 | [Machamp](https://gamebanana.com/mods/473909) | Pokémon |
 
 ## Piranha Plant
@@ -774,8 +774,8 @@ Sin skins todavía: los 8 trajes son los originales.
 | c00 | [Crewmate Pyra and Mythra](https://gamebanana.com/mods/391822) | Among Us |
 | c01 | [Pneuma](https://gamebanana.com/mods/315561) | Xenoblade Chronicles 2 |
 | c02 | [Evangelion Aegis](https://gamebanana.com/mods/381345) | Evangelion |
-| c03 | — traje original — | |
-| c04 | — traje original — | |
+| c03 | [Jessie & James](https://gamebanana.com/mods/616109) | Pokémon (Team Rocket) |
+| c04 | [Crash and Cortex over Pyra and Mythra](https://gamebanana.com/mods/582800) | Crash Bandicoot |
 | c05 | [Strive Valentine Aegis](https://gamebanana.com/mods/484134) | Guilty Gear Strive |
 | c06 | [Super Aegis Sisters](https://gamebanana.com/mods/388731) | Super Mario |
 | c07 | [A2/2B/9S](https://gamebanana.com/mods/291700) | NieR: Automata |

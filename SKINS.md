@@ -1,6 +1,6 @@
 # Lista de skins
 
-266 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+270 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -43,6 +43,7 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
+| c00 | [Transformers | Optimus Prime over Samus](https://gamebanana.com/mods/525962) | Transformers |
 | c01 | [Mega Man X over Samus](https://gamebanana.com/mods/521826) | Mega Man X |
 | c02 | [Vi-O-La suit Samus - c02 *with custom effect*](https://gamebanana.com/mods/724509) | Metroid |
 | c03 | [Dark Suit Samus](https://gamebanana.com/mods/475027) | Metroid Prime 2 |
@@ -339,6 +340,7 @@
 | c03 | [Alex the Lion](https://gamebanana.com/mods/376243) | Madagascar |
 | c04 | [Garfield](https://gamebanana.com/mods/343879) | Garfield |
 | c05 | [The Rock](https://gamebanana.com/mods/394593) | Dwayne Johnson (The Rock) |
+| c06 | [Tigger](https://gamebanana.com/mods/349779) | Winnie the Pooh |
 | c07 | [Machamp](https://gamebanana.com/mods/473909) | Pokémon |
 
 ## Joker
@@ -423,6 +425,8 @@
 | c00 | [Crewmate Pyra and Mythra](https://gamebanana.com/mods/391822) | Among Us |
 | c01 | [Pneuma](https://gamebanana.com/mods/315561) | Xenoblade Chronicles 2 |
 | c02 | [Evangelion Aegis](https://gamebanana.com/mods/381345) | Evangelion |
+| c03 | [Jessie & James](https://gamebanana.com/mods/616109) | Pokémon (Team Rocket) |
+| c04 | [Crash and Cortex over Pyra and Mythra](https://gamebanana.com/mods/582800) | Crash Bandicoot |
 | c05 | [Strive Valentine Aegis](https://gamebanana.com/mods/484134) | Guilty Gear Strive |
 | c06 | [Super Aegis Sisters](https://gamebanana.com/mods/388731) | Super Mario |
 | c07 | [A2/2B/9S](https://gamebanana.com/mods/291700) | NieR: Automata |
