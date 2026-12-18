@@ -1,7 +1,7 @@
 {
  "format": "opensmash-mod-list",
  "version": 1,
- "pack": "Modpack de skins - tandas 1 a 16",
+ "pack": "Modpack de skins - tandas 1 a 17",
  "mods": [
   {
    "name": "Shadow Mario",
@@ -2104,9 +2104,13 @@
    "fighter": "Hero",
    "saga": "crossover",
    "franchise": "Dragon Ball",
-   "slots": "c02,c06",
+   "slots": "c02",
    "url": "https://gamebanana.com/mods/175735",
-   "tanda": 5
+   "tanda": 5,
+   "strip": [
+    "c06"
+   ],
+   "note": "El mod trae Trunks en c02 y c06: el instalador deja solo c02"
   },
   {
    "name": "Frisk (The Human)",
@@ -5566,6 +5570,279 @@
    "url": "https://gamebanana.com/mods/369035",
    "tanda": 16,
    "reslot": "c01>c07"
+  },
+  {
+   "name": "HERO (OMORI)",
+   "enabled": true,
+   "title": "HERO (OMORI)",
+   "gamebanana": 328555,
+   "file_id": 675386,
+   "fighter": "Hero",
+   "saga": "crossover",
+   "franchise": "Omori",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/328555",
+   "tanda": 17,
+   "reslot": "c03>c00"
+  },
+  {
+   "name": "Armored Heroes",
+   "enabled": true,
+   "title": "Armored Heroes",
+   "gamebanana": 369414,
+   "file_id": 778323,
+   "fighter": "Hero",
+   "saga": "propia",
+   "franchise": "Dragon Quest",
+   "slots": "c06",
+   "url": "https://gamebanana.com/mods/369414",
+   "tanda": 17,
+   "strip": [
+    "c04",
+    "c05",
+    "c07"
+   ],
+   "note": "El mod trae c04 a c07: el instalador deja solo c06"
+  },
+  {
+   "name": "PAC-MAN (Pac-Man 2: The New Adventures)",
+   "enabled": true,
+   "title": "PAC-MAN (Pac-Man 2: The New Adventures)",
+   "gamebanana": 358499,
+   "file_id": 750117,
+   "fighter": "Pac-Man",
+   "saga": "propia",
+   "franchise": "Pac-Man 2: The New Adventures",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/358499",
+   "tanda": 17
+  },
+  {
+   "name": "Vibe Check over Pacman",
+   "enabled": true,
+   "title": "Vibe Check over Pacman",
+   "gamebanana": 378179,
+   "file_id": 800908,
+   "fighter": "Pac-Man",
+   "saga": "crossover",
+   "franchise": "Meme de internet",
+   "slots": "c01",
+   "url": "https://gamebanana.com/mods/378179",
+   "tanda": 17
+  },
+  {
+   "name": "Emotiguy (Daz3D)",
+   "enabled": true,
+   "title": "Emotiguy (Daz3D)",
+   "gamebanana": 370858,
+   "file_id": 783031,
+   "fighter": "Pac-Man",
+   "saga": "crossover",
+   "franchise": "Meme de internet",
+   "slots": "c02",
+   "url": "https://gamebanana.com/mods/370858",
+   "tanda": 17,
+   "strip": [
+    "c01"
+   ],
+   "reslot": "c00>c02",
+   "note": "El mod trae c00 y c01: el instalador deja c00 y lo pasa a c02"
+  },
+  {
+   "name": "Mr. Pringles",
+   "enabled": true,
+   "title": "Mr. Pringles",
+   "gamebanana": 313368,
+   "file_id": 635438,
+   "fighter": "Pac-Man",
+   "saga": "crossover",
+   "franchise": "Pringles",
+   "slots": "c03",
+   "url": "https://gamebanana.com/mods/313368",
+   "tanda": 17,
+   "reslot": "c00>c03"
+  },
+  {
+   "name": "Professor PAC-Man",
+   "enabled": true,
+   "title": "Professor PAC-Man",
+   "gamebanana": 175257,
+   "file_id": 504513,
+   "fighter": "Pac-Man",
+   "saga": "propia",
+   "franchise": "Pac-Man",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/175257",
+   "tanda": 17
+  },
+  {
+   "name": "Kazuya Mishi-MAN",
+   "enabled": true,
+   "title": "Kazuya Mishi-MAN",
+   "gamebanana": 388866,
+   "file_id": 829232,
+   "fighter": "Pac-Man",
+   "saga": "crossover",
+   "franchise": "Meme de internet (Tekken)",
+   "slots": "c05",
+   "url": "https://gamebanana.com/mods/388866",
+   "tanda": 17
+  },
+  {
+   "name": "The Dealer (Buckshot Roulette)",
+   "enabled": true,
+   "title": "The Dealer (Buckshot Roulette)",
+   "gamebanana": 520149,
+   "file_id": 1213818,
+   "fighter": "Pac-Man",
+   "saga": "crossover",
+   "franchise": "Buckshot Roulette",
+   "slots": "c06",
+   "url": "https://gamebanana.com/mods/520149",
+   "tanda": 17,
+   "strip": [
+    "c04"
+   ],
+   "reslot": "c00>c06",
+   "note": "El mod trae c00 y c04: el instalador deja c00 y lo pasa a c06"
+  },
+  {
+   "name": "Jimbo",
+   "enabled": true,
+   "title": "Jimbo",
+   "gamebanana": 629403,
+   "file_id": 1547288,
+   "fighter": "Pac-Man",
+   "saga": "crossover",
+   "franchise": "Balatro",
+   "slots": "c07",
+   "url": "https://gamebanana.com/mods/629403",
+   "tanda": 17,
+   "strip": [
+    "c00"
+   ],
+   "names": {
+    "c07": "Jimbo"
+   },
+   "note": "El mod trae c00 y c07: el instalador deja solo c07"
+  },
+  {
+   "name": "Dr. Wily",
+   "enabled": true,
+   "title": "Dr. Wily",
+   "gamebanana": 174220,
+   "file_id": 508247,
+   "fighter": "Bowser Jr.",
+   "saga": "crossover",
+   "franchise": "Mega Man",
+   "slots": "c00",
+   "url": "https://gamebanana.com/mods/174220",
+   "tanda": 17
+  },
+  {
+   "name": "Bluey",
+   "enabled": true,
+   "title": "Bluey",
+   "gamebanana": 436228,
+   "file_id": 960880,
+   "fighter": "Bowser Jr.",
+   "saga": "crossover",
+   "franchise": "Bluey",
+   "slots": "c01",
+   "url": "https://gamebanana.com/mods/436228",
+   "tanda": 17
+  },
+  {
+   "name": "Wonder Bowser Jr.",
+   "enabled": true,
+   "title": "Wonder Bowser Jr.",
+   "gamebanana": 485341,
+   "file_id": 1106802,
+   "fighter": "Bowser Jr.",
+   "saga": "propia",
+   "franchise": "Super Mario Bros. Wonder",
+   "slots": "c02",
+   "url": "https://gamebanana.com/mods/485341",
+   "tanda": 17,
+   "strip_paths": [
+    "sound/bgm",
+    "stream;/sound/bgm"
+   ],
+   "note": "Sin la música que el mod cambiaba para todo el juego"
+  },
+  {
+   "name": "Skibidi Toilet",
+   "enabled": true,
+   "title": "Skibidi Toilet",
+   "gamebanana": 454913,
+   "file_id": 1080330,
+   "fighter": "Bowser Jr.",
+   "saga": "crossover",
+   "franchise": "Meme de internet",
+   "slots": "c03",
+   "url": "https://gamebanana.com/mods/454913",
+   "tanda": 17
+  },
+  {
+   "name": "Super Mario Maker 2 Koopalings",
+   "enabled": true,
+   "title": "Super Mario Maker 2 Koopalings",
+   "gamebanana": 417582,
+   "file_id": 911916,
+   "fighter": "Bowser Jr.",
+   "saga": "propia",
+   "franchise": "Super Mario Maker 2",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/417582",
+   "tanda": 17,
+   "strip": [
+    "c01",
+    "c02",
+    "c03",
+    "c05",
+    "c06",
+    "c07"
+   ],
+   "note": "El mod trae los 7 Koopalings: el instalador deja solo a Iggy (c04)"
+  },
+  {
+   "name": "Big Mouth Koopa - Morton from TAOSMB3",
+   "enabled": true,
+   "title": "Big Mouth Koopa - Morton from TAOSMB3",
+   "gamebanana": 394244,
+   "file_id": 843464,
+   "fighter": "Bowser Jr.",
+   "saga": "propia",
+   "franchise": "The Adventures of Super Mario Bros. 3",
+   "slots": "c05",
+   "url": "https://gamebanana.com/mods/394244",
+   "tanda": 17
+  },
+  {
+   "name": "Imp (PvZ)",
+   "enabled": true,
+   "title": "Imp (PvZ)",
+   "gamebanana": 314560,
+   "file_id": 1284582,
+   "fighter": "Bowser Jr.",
+   "saga": "crossover",
+   "franchise": "Plants vs. Zombies",
+   "slots": "c06",
+   "url": "https://gamebanana.com/mods/314560",
+   "tanda": 17
+  },
+  {
+   "name": "Dr. Zomboss",
+   "enabled": true,
+   "title": "Dr. Zomboss",
+   "gamebanana": 469280,
+   "file_id": 1057628,
+   "fighter": "Bowser Jr.",
+   "saga": "crossover",
+   "franchise": "Plants vs. Zombies",
+   "slots": "c07",
+   "url": "https://gamebanana.com/mods/469280",
+   "tanda": 17
   }
  ],
  "retired": [

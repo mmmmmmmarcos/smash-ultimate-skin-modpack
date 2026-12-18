@@ -1,6 +1,6 @@
 # Lista de skins
 
-405 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+423 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -483,6 +483,32 @@
 |---|---|---|
 | c00 | [The Knight (Hollow Knight) Deluxe Mii Costume](https://gamebanana.com/mods/329304) | Hollow Knight |
 
+## Pac-Man
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [PAC-MAN (Pac-Man 2: The New Adventures)](https://gamebanana.com/mods/358499) | Pac-Man 2: The New Adventures |
+| c01 | [Vibe Check over Pacman](https://gamebanana.com/mods/378179) | Meme de internet |
+| c02 | [Emotiguy (Daz3D)](https://gamebanana.com/mods/370858) | Meme de internet |
+| c03 | [Mr. Pringles](https://gamebanana.com/mods/313368) | Pringles |
+| c04 | [Professor PAC-Man](https://gamebanana.com/mods/175257) | Pac-Man |
+| c05 | [Kazuya Mishi-MAN](https://gamebanana.com/mods/388866) | Meme de internet (Tekken) |
+| c06 | [The Dealer (Buckshot Roulette)](https://gamebanana.com/mods/520149) | Buckshot Roulette |
+| c07 | [Jimbo](https://gamebanana.com/mods/629403) | Balatro |
+
+## Bowser Jr.
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Dr. Wily](https://gamebanana.com/mods/174220) | Mega Man |
+| c01 | [Bluey](https://gamebanana.com/mods/436228) | Bluey |
+| c02 | [Wonder Bowser Jr.](https://gamebanana.com/mods/485341) | Super Mario Bros. Wonder |
+| c03 | [Skibidi Toilet](https://gamebanana.com/mods/454913) | Meme de internet |
+| c04 | [Super Mario Maker 2 Koopalings](https://gamebanana.com/mods/417582) | Super Mario Maker 2 |
+| c05 | [Big Mouth Koopa - Morton from TAOSMB3](https://gamebanana.com/mods/394244) | The Adventures of Super Mario Bros. 3 |
+| c06 | [Imp (PvZ)](https://gamebanana.com/mods/314560) | Plants vs. Zombies |
+| c07 | [Dr. Zomboss](https://gamebanana.com/mods/469280) | Plants vs. Zombies |
+
 ## Ryu
 
 | Traje | Skin | Saga |
@@ -574,11 +600,13 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
+| c00 | [HERO (OMORI)](https://gamebanana.com/mods/328555) | Omori |
 | c01 | [Avatar Aang](https://gamebanana.com/mods/175732) | Avatar: la leyenda de Aang |
-| c02,c06 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
+| c02 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
 | c03 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
 | c04 | [Frisk (The Human)](https://gamebanana.com/mods/358266) | Undertale |
 | c05 | [Herotsune Miku](https://gamebanana.com/mods/695542) | Hatsune Miku (Vocaloid) |
+| c06 | [Armored Heroes](https://gamebanana.com/mods/369414) | Dragon Quest |
 | c07 | [Ichiban Kasuga](https://gamebanana.com/mods/374203) | Yakuza: Like a Dragon |
 
 ## Terry

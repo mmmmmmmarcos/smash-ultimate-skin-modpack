@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 405 skins en 53 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 423 skins en 55 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -68,10 +68,10 @@ Qué hay en cada traje de cada personaje. 405 skins en 53 de los 86 personajes.
 | [Mii Swordfighter](#mii-swordfighter) | 1/8 | A medias |
 | [Mii Gunner](#mii-gunner) | 0/8 | Sin modificar |
 | [Palutena](#palutena) | 0/8 | Sin modificar |
-| [Pac-Man](#pac-man) | 0/8 | Sin modificar |
+| [Pac-Man](#pac-man) | 8/8 | Completo |
 | [Robin](#robin) | 0/8 | Sin modificar |
 | [Shulk](#shulk) | 0/8 | Sin modificar |
-| [Bowser Jr.](#bowser-jr) | 0/8 | Sin modificar |
+| [Bowser Jr.](#bowser-jr) | 8/8 | Completo |
 | [Duck Hunt](#duck-hunt) | 0/8 | Sin modificar |
 | [Ryu](#ryu) | 8/8 | Completo |
 | [Ken](#ken) | 8/8 | Completo |
@@ -87,7 +87,7 @@ Qué hay en cada traje de cada personaje. 405 skins en 53 de los 86 personajes.
 | [Incineroar](#incineroar) | 8/8 | Completo |
 | [Piranha Plant](#piranha-plant) | 0/8 | Sin modificar |
 | [Joker](#joker) | 8/8 | Completo |
-| [Hero](#hero) | 7/8 | A medias |
+| [Hero](#hero) | 8/8 | Completo |
 | [Banjo & Kazooie](#banjo--kazooie) | 0/8 | Sin modificar |
 | [Terry](#terry) | 8/8 | Completo |
 | [Byleth](#byleth) | 8/8 | Completo |
@@ -691,7 +691,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Pac-Man
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [PAC-MAN (Pac-Man 2: The New Adventures)](https://gamebanana.com/mods/358499) | Pac-Man 2: The New Adventures |
+| c01 | [Vibe Check over Pacman](https://gamebanana.com/mods/378179) | Meme de internet |
+| c02 | [Emotiguy (Daz3D)](https://gamebanana.com/mods/370858) | Meme de internet |
+| c03 | [Mr. Pringles](https://gamebanana.com/mods/313368) | Pringles |
+| c04 | [Professor PAC-Man](https://gamebanana.com/mods/175257) | Pac-Man |
+| c05 | [Kazuya Mishi-MAN](https://gamebanana.com/mods/388866) | Meme de internet (Tekken) |
+| c06 | [The Dealer (Buckshot Roulette)](https://gamebanana.com/mods/520149) | Buckshot Roulette |
+| c07 | [Jimbo](https://gamebanana.com/mods/629403) | Balatro |
 
 ## Robin
 
@@ -703,7 +712,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Bowser Jr.
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Dr. Wily](https://gamebanana.com/mods/174220) | Mega Man |
+| c01 | [Bluey](https://gamebanana.com/mods/436228) | Bluey |
+| c02 | [Wonder Bowser Jr.](https://gamebanana.com/mods/485341) | Super Mario Bros. Wonder |
+| c03 | [Skibidi Toilet](https://gamebanana.com/mods/454913) | Meme de internet |
+| c04 | [Super Mario Maker 2 Koopalings](https://gamebanana.com/mods/417582) | Super Mario Maker 2 |
+| c05 | [Big Mouth Koopa - Morton from TAOSMB3](https://gamebanana.com/mods/394244) | The Adventures of Super Mario Bros. 3 |
+| c06 | [Imp (PvZ)](https://gamebanana.com/mods/314560) | Plants vs. Zombies |
+| c07 | [Dr. Zomboss](https://gamebanana.com/mods/469280) | Plants vs. Zombies |
 
 ## Duck Hunt
 
@@ -840,13 +858,13 @@ Sin skins todavía: los 8 trajes son los originales.
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00 | — traje original — | |
+| c00 | [HERO (OMORI)](https://gamebanana.com/mods/328555) | Omori |
 | c01 | [Avatar Aang](https://gamebanana.com/mods/175732) | Avatar: la leyenda de Aang |
 | c02 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
 | c03 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
 | c04 | [Frisk (The Human)](https://gamebanana.com/mods/358266) | Undertale |
 | c05 | [Herotsune Miku](https://gamebanana.com/mods/695542) | Hatsune Miku (Vocaloid) |
-| c06 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
+| c06 | [Armored Heroes](https://gamebanana.com/mods/369414) | Dragon Quest |
 | c07 | [Ichiban Kasuga](https://gamebanana.com/mods/374203) | Yakuza: Like a Dragon |
 
 ## Banjo & Kazooie
