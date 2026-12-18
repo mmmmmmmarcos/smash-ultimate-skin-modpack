@@ -2545,7 +2545,11 @@
    "franchise": "NieR: Automata",
    "slots": "c07",
    "url": "https://gamebanana.com/mods/291700",
-   "tanda": 6
+   "tanda": 6,
+   "strip": [
+    "c00"
+   ],
+   "note": "El mod trae un retrato de c00 que pisaba a Crewmate: el instalador lo quita"
   },
   {
    "name": "The Rock",
@@ -3513,6 +3517,7 @@
    "url": "https://gamebanana.com/mods/616109",
    "tanda": 11,
    "strip": [
+    "c00",
     "c01",
     "c02",
     "c04",
@@ -3691,7 +3696,17 @@
    "franchise": "Mario Smash Football",
    "slots": "c00",
    "url": "https://gamebanana.com/mods/174156",
-   "tanda": 12
+   "tanda": 12,
+   "strip": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+   ],
+   "note": "El mod trae también retratos de otros trajes que pisaban a Pauline: el instalador deja solo c00"
   },
   {
    "name": "Peachette",
@@ -4444,7 +4459,7 @@
    "note": "El mod trae 8 trajes: el instalador deja Rei en c03 y Akari en c07"
   },
   {
-   "name": "GSC Pokémon Trainer",
+   "name": "GSC Pokémon Trainer - GSCtrainer (Starter alts)",
    "enabled": true,
    "title": "GSC Pokémon Trainer",
    "gamebanana": 174656,
@@ -4460,7 +4475,7 @@
     "c02",
     "c06"
    ],
-   "note": "El mod trae c00, c02, c04 y c06: el instalador deja solo c04"
+   "note": "El mod trae c00, c02, c04 y c06, en dos versiones (Pokémon con colores de los iniciales o de las mascotas): el instalador deja solo la de los iniciales y solo c04"
   },
   {
    "name": "Hilda (Pokémon Black and White)",

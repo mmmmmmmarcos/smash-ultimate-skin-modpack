@@ -430,7 +430,7 @@ def cmd_install(m, tree):
             names = [have]
         else:
             say(f"[{i}/{len(todo)}] {e['title']} ({e.get('fighter', '')})")
-            names, err = install_one(tree, e["gamebanana"], e["file_id"])
+            names, err = install_with_retry(tree, e)
             if err:
                 say(f"   FALLO: {err}")
                 failed.append(e["title"])
@@ -465,8 +465,35 @@ def cmd_install(m, tree):
     say("\nListo. Abre el juego desde el launcher: las skins salen en sus slots al elegir personaje.")
 
 
+def install_with_retry(tree, e):
+    """install_one con reintentos. Si GameBanana corta por ir muy rápido, devuelve una página vacía o de
+    error en vez de JSON (JSONDecodeError, 429): se espera un rato y se vuelve a probar. Una descarga
+    incompleta (checksum) se repite enseguida."""
+    import time
+    waits = [60, 180]
+    for attempt in range(len(waits) + 1):
+        names, err = install_one(tree, e["gamebanana"], e["file_id"])
+        if not err or attempt == len(waits):
+            break
+        text = str(err)
+        if re.search(r"JSONDecodeError|Expecting value|429|Too Many|rate|temporar|timed? ?out|Connection", text, re.I):
+            wait = waits[attempt]
+            say(f"   GameBanana no responde bien ({text[:60]}): espero {wait} s y lo reintento...")
+            time.sleep(wait)
+        elif re.search(r"checksum|did not download whole", text, re.I):
+            say("   La descarga llegó incompleta: lo reintento.")
+            time.sleep(5)
+        else:
+            break
+    time.sleep(1)   # (un respiro entre descargas para que GameBanana no nos bloquee)
+    return names, err
+
+
+MERGED = (".xmsbt", ".prcxml", ".prcx")   # (parches pequeños que ARCropolis combina: no se pisan)
+
+
 def report_conflicts(m, tree):
-    found = m.conflicts(tree)
+    found = [c for c in m.conflicts(tree) if not str(c["path"]).lower().endswith(MERGED)]
     if not found:
         say("Sin choques: ninguna skin pisa a otra.")
         return
