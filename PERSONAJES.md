@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 381 skins en 50 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 405 skins en 53 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -31,7 +31,7 @@ Qué hay en cada traje de cada personaje. 381 skins en 50 de los 86 personajes.
 | [Sheik](#sheik) | 8/8 | Completo |
 | [Zelda](#zelda) | 0/8 | Sin modificar |
 | [Dr. Mario](#dr-mario) | 8/8 | Completo |
-| [Pichu](#pichu) | 0/8 | Sin modificar |
+| [Pichu](#pichu) | 8/8 | Completo |
 | [Falco](#falco) | 8/8 | Completo |
 | [Marth](#marth) | 8/8 | Completo |
 | [Lucina](#lucina) | 8/8 | Completo |
@@ -54,7 +54,7 @@ Qué hay en cada traje de cada personaje. 381 skins en 50 de los 86 personajes.
 | [Sonic](#sonic) | 8/8 | Completo |
 | [King Dedede](#king-dedede) | 8/8 | Completo |
 | [Olimar](#olimar) | 0/8 | Sin modificar |
-| [Lucario](#lucario) | 0/8 | Sin modificar |
+| [Lucario](#lucario) | 8/8 | Completo |
 | [R.O.B.](#rob) | 0/8 | Sin modificar |
 | [Toon Link](#toon-link) | 0/8 | Sin modificar |
 | [Wolf](#wolf) | 8/8 | Completo |
@@ -63,7 +63,7 @@ Qué hay en cada traje de cada personaje. 381 skins en 50 de los 86 personajes.
 | [Wii Fit Trainer](#wii-fit-trainer) | 0/8 | Sin modificar |
 | [Rosalina & Luma](#rosalina--luma) | 0/8 | Sin modificar |
 | [Little Mac](#little-mac) | 8/8 | Completo |
-| [Greninja](#greninja) | 0/8 | Sin modificar |
+| [Greninja](#greninja) | 8/8 | Completo |
 | [Mii Brawler](#mii-brawler) | 0/8 | Sin modificar |
 | [Mii Swordfighter](#mii-swordfighter) | 1/8 | A medias |
 | [Mii Gunner](#mii-gunner) | 0/8 | Sin modificar |
@@ -354,7 +354,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Pichu
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Pokemon | Emolga over Pichu](https://gamebanana.com/mods/495082) | Pokémon |
+| c01 | [Wooper](https://gamebanana.com/mods/299614) | Pokémon |
+| c02 | [Gir](https://gamebanana.com/mods/460376) | Invasor Zim |
+| c03 | [Azumarill over Pichu](https://gamebanana.com/mods/393701) | Pokémon |
+| c04 | [Skitty over Pichu](https://gamebanana.com/mods/452039) | Pokémon |
+| c05 | [Chiikawa](https://gamebanana.com/mods/598082) | Chiikawa |
+| c06 | [Satoru Gojo Pichu](https://gamebanana.com/mods/488436) | Jujutsu Kaisen |
+| c07 | [Usagi](https://gamebanana.com/mods/598082) | Chiikawa |
 
 ## Falco
 
@@ -581,7 +590,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Lucario
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Danny Phantom](https://gamebanana.com/mods/475930) | Danny Phantom |
+| c01 | [Zenyatta over Lucario (Overwatch)](https://gamebanana.com/mods/456489) | Overwatch |
+| c02 | [Darkrai](https://gamebanana.com/mods/174686) | Pokémon |
+| c03 | [Chick Hicks](https://gamebanana.com/mods/539703) | Cars |
+| c04 | [Zoroark over Lucario](https://gamebanana.com/mods/390970) | Pokémon |
+| c05 | [Mega Lucario](https://gamebanana.com/mods/497848) | Pokémon |
+| c06 | [Ori](https://gamebanana.com/mods/395506) | Ori and the Blind Forest |
+| c07 | [Aaron's Lucario](https://gamebanana.com/mods/421116) | Pokémon: Lucario y el misterio de Mew |
 
 ## R.O.B.
 
@@ -635,7 +653,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Greninja
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ash-Greninja (Final)](https://gamebanana.com/mods/371933) | Pokémon (anime) |
+| c01 | [Frogadier](https://gamebanana.com/mods/414098) | Pokémon |
+| c02 | [Kermit (Muppet Party Cruise)](https://gamebanana.com/mods/611518) | Los Teleñecos |
+| c03 | [Le Frog](https://gamebanana.com/mods/548179) | Meme de internet |
+| c04 | [Mega Greninja](https://gamebanana.com/mods/627241) | Pokémon |
+| c05 | [Inteleon](https://gamebanana.com/mods/376496) | Pokémon |
+| c06 | [Genji Shimada](https://gamebanana.com/mods/357126) | Overwatch |
+| c07 | [Squidward Tentacles](https://gamebanana.com/mods/369035) | Bob Esponja |
 
 ## Mii Brawler
 

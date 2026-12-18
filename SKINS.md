@@ -1,6 +1,6 @@
 # Lista de skins
 
-381 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+405 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -223,6 +223,19 @@
 | c06 | [Robo Mario](https://gamebanana.com/mods/623754) | Super Mario |
 | c07 | [Bomberman](https://gamebanana.com/mods/349335) | Bomberman |
 
+## Pichu
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Pokemon | Emolga over Pichu](https://gamebanana.com/mods/495082) | Pokémon |
+| c01 | [Wooper](https://gamebanana.com/mods/299614) | Pokémon |
+| c02 | [Gir](https://gamebanana.com/mods/460376) | Invasor Zim |
+| c03 | [Azumarill over Pichu](https://gamebanana.com/mods/393701) | Pokémon |
+| c04 | [Skitty over Pichu](https://gamebanana.com/mods/452039) | Pokémon |
+| c05 | [Chiikawa](https://gamebanana.com/mods/598082) | Chiikawa |
+| c06 | [Satoru Gojo Pichu](https://gamebanana.com/mods/488436) | Jujutsu Kaisen |
+| c07 | [Usagi](https://gamebanana.com/mods/598082) | Chiikawa |
+
 ## Falco
 
 | Traje | Skin | Saga |
@@ -413,6 +426,19 @@
 | c06 | [REAL Kirby Discovery/Forgotten Land Dedede](https://gamebanana.com/mods/369446) | Kirby y la Tierra Olvidada |
 | c07 | [Club Penguin](https://gamebanana.com/mods/454908) | Club Penguin |
 
+## Lucario
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Danny Phantom](https://gamebanana.com/mods/475930) | Danny Phantom |
+| c01 | [Zenyatta over Lucario (Overwatch)](https://gamebanana.com/mods/456489) | Overwatch |
+| c02 | [Darkrai](https://gamebanana.com/mods/174686) | Pokémon |
+| c03 | [Chick Hicks](https://gamebanana.com/mods/539703) | Cars |
+| c04 | [Zoroark over Lucario](https://gamebanana.com/mods/390970) | Pokémon |
+| c05 | [Mega Lucario](https://gamebanana.com/mods/497848) | Pokémon |
+| c06 | [Ori](https://gamebanana.com/mods/395506) | Ori and the Blind Forest |
+| c07 | [Aaron's Lucario](https://gamebanana.com/mods/421116) | Pokémon: Lucario y el misterio de Mew |
+
 ## Wolf
 
 | Traje | Skin | Saga |
@@ -437,6 +463,19 @@
 | c05 | [Deku](https://gamebanana.com/mods/175102) | My Hero Academia |
 | c06 | [Monkey D. Luffy](https://gamebanana.com/mods/331431) | One Piece |
 | c07 | [Glass Joe (Punch-Out!!)](https://gamebanana.com/mods/377347) | Punch-Out!! |
+
+## Greninja
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ash-Greninja (Final)](https://gamebanana.com/mods/371933) | Pokémon (anime) |
+| c01 | [Frogadier](https://gamebanana.com/mods/414098) | Pokémon |
+| c02 | [Kermit (Muppet Party Cruise)](https://gamebanana.com/mods/611518) | Los Teleñecos |
+| c03 | [Le Frog](https://gamebanana.com/mods/548179) | Meme de internet |
+| c04 | [Mega Greninja](https://gamebanana.com/mods/627241) | Pokémon |
+| c05 | [Inteleon](https://gamebanana.com/mods/376496) | Pokémon |
+| c06 | [Genji Shimada](https://gamebanana.com/mods/357126) | Overwatch |
+| c07 | [Squidward Tentacles](https://gamebanana.com/mods/369035) | Bob Esponja |
 
 ## Mii Swordfighter
 
