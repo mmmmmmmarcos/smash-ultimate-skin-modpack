@@ -1,6 +1,6 @@
 # Lista de skins
 
-349 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+381 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -210,6 +210,19 @@
 | c06 | [Ryu Hayabusa](https://gamebanana.com/mods/316106) | Ninja Gaiden |
 | c07 | [Yiga Footsoldier](https://gamebanana.com/mods/174334) | Zelda: Breath of the Wild |
 
+## Dr. Mario
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Chargin' Chuck](https://gamebanana.com/mods/426294) | Super Mario World |
+| c01 | [Nabbit Over Doctor Mario](https://gamebanana.com/mods/579413) | New Super Mario Bros. U |
+| c02 | [Sunshine Dr. Mario](https://gamebanana.com/mods/174197) | Super Mario Sunshine |
+| c03 | [Dr. WhatsApp](https://gamebanana.com/mods/491091) | Meme de internet |
+| c04 | [Hammer Mario (Super Mario Bros. 3)](https://gamebanana.com/mods/373199) | Super Mario Bros. 3 |
+| c05 | [MIKE WAZOWSKI](https://gamebanana.com/mods/622046) | Monstruos S.A. |
+| c06 | [Robo Mario](https://gamebanana.com/mods/623754) | Super Mario |
+| c07 | [Bomberman](https://gamebanana.com/mods/349335) | Bomberman |
+
 ## Falco
 
 | Traje | Skin | Saga |
@@ -222,6 +235,19 @@
 | c05 | [Daffy Duck (Falco c06)](https://gamebanana.com/mods/503660) | Looney Tunes |
 | c06 | [Jet the Hawk (Falco)](https://gamebanana.com/mods/546634) | Sonic (Jet) |
 | c07 | [Peppy over Falco](https://gamebanana.com/mods/460621) | Star Fox (Peppy) |
+
+## Marth
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ranger Marth](https://gamebanana.com/mods/327606) | Fire Emblem |
+| c01 | [Ezio Auditore (Assassin's Creed)](https://gamebanana.com/mods/338127) | Assassin's Creed |
+| c02 | [Lyn](https://gamebanana.com/mods/323008) | Fire Emblem 7 |
+| c03 | [Papyrus](https://gamebanana.com/mods/376483) | Undertale |
+| c04 | [Marth (Brawl Era)](https://gamebanana.com/mods/382497) | Smash Bros. Brawl |
+| c05 | [Shanks](https://gamebanana.com/mods/426218) | One Piece |
+| c06 | [Samurai Jack](https://gamebanana.com/mods/439332) | Samurai Jack |
+| c07 | [Dr. House [House M.D.]](https://gamebanana.com/mods/602300) | House |
 
 ## Lucina
 
@@ -334,6 +360,32 @@
 | c04 | [GSC Pokémon Trainer](https://gamebanana.com/mods/174656) | Pokémon Oro y Plata |
 | c05 | [Hilda (Pokémon Black and White)](https://gamebanana.com/mods/354305) | Pokémon Blanco y Negro |
 | c06 | [Tai Kamiya](https://gamebanana.com/mods/318822) | Digimon |
+
+## Diddy Kong
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Mankey over Diddy Kong!](https://gamebanana.com/mods/380480) | Pokémon |
+| c01 | [Stitch](https://gamebanana.com/mods/315317) | Lilo y Stitch |
+| c02 | [Cranky Kong (Over Diddy Kong)](https://gamebanana.com/mods/453000) | Donkey Kong Country |
+| c03 | [Dixie Kong](https://gamebanana.com/mods/328629) | Donkey Kong Country 2 |
+| c04 | [DK64 Diddy Kong](https://gamebanana.com/mods/653326) | Donkey Kong 64 |
+| c05 | [Hoodie Diddy Kong](https://gamebanana.com/mods/320734) | Donkey Kong |
+| c06 | [D-800 (Terminator Diddy Kong skin)](https://gamebanana.com/mods/493786) | Terminator |
+| c07 | [CURIOUS GEORGE](https://gamebanana.com/mods/471006) | Jorge el Curioso |
+
+## Lucas
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Omori in Smash](https://gamebanana.com/mods/322018) | Omori |
+| c01 | [Vivi Ortinier (FF9)](https://gamebanana.com/mods/336773) | Final Fantasy IX |
+| c02 | [Kumatora](https://gamebanana.com/mods/487303) | MOTHER 3 |
+| c03 | [Poo over Lucas](https://gamebanana.com/mods/383955) | EarthBound |
+| c04 | [Claus](https://gamebanana.com/mods/174799) | MOTHER 3 |
+| c05 | [PaRappa the Rapper](https://gamebanana.com/mods/321896) | PaRappa the Rapper |
+| c06 | [Skull Kid AT](https://gamebanana.com/mods/398683) | Zelda: Majora's Mask |
+| c07 | [Jack Frost - SMT](https://gamebanana.com/mods/368442) | Shin Megami Tensei |
 
 ## Sonic
 

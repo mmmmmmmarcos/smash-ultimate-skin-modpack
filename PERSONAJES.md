@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 349 skins en 46 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 381 skins en 50 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -30,10 +30,10 @@ Qué hay en cada traje de cada personaje. 349 skins en 46 de los 86 personajes.
 | [Ice Climbers](#ice-climbers) | 0/8 | Sin modificar |
 | [Sheik](#sheik) | 8/8 | Completo |
 | [Zelda](#zelda) | 0/8 | Sin modificar |
-| [Dr. Mario](#dr-mario) | 0/8 | Sin modificar |
+| [Dr. Mario](#dr-mario) | 8/8 | Completo |
 | [Pichu](#pichu) | 0/8 | Sin modificar |
 | [Falco](#falco) | 8/8 | Completo |
-| [Marth](#marth) | 0/8 | Sin modificar |
+| [Marth](#marth) | 8/8 | Completo |
 | [Lucina](#lucina) | 8/8 | Completo |
 | [Young Link](#young-link) | 0/8 | Sin modificar |
 | [Ganondorf](#ganondorf) | 8/8 | Completo |
@@ -49,8 +49,8 @@ Qué hay en cada traje de cada personaje. 349 skins en 46 de los 86 personajes.
 | [Snake](#snake) | 8/8 | Completo |
 | [Ike](#ike) | 8/8 | Completo |
 | [Pokémon Trainer](#pokmon-trainer) | 8/8 | Completo |
-| [Diddy Kong](#diddy-kong) | 0/8 | Sin modificar |
-| [Lucas](#lucas) | 0/8 | Sin modificar |
+| [Diddy Kong](#diddy-kong) | 8/8 | Completo |
+| [Lucas](#lucas) | 8/8 | Completo |
 | [Sonic](#sonic) | 8/8 | Completo |
 | [King Dedede](#king-dedede) | 8/8 | Completo |
 | [Olimar](#olimar) | 0/8 | Sin modificar |
@@ -341,7 +341,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Dr. Mario
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Chargin' Chuck](https://gamebanana.com/mods/426294) | Super Mario World |
+| c01 | [Nabbit Over Doctor Mario](https://gamebanana.com/mods/579413) | New Super Mario Bros. U |
+| c02 | [Sunshine Dr. Mario](https://gamebanana.com/mods/174197) | Super Mario Sunshine |
+| c03 | [Dr. WhatsApp](https://gamebanana.com/mods/491091) | Meme de internet |
+| c04 | [Hammer Mario (Super Mario Bros. 3)](https://gamebanana.com/mods/373199) | Super Mario Bros. 3 |
+| c05 | [MIKE WAZOWSKI](https://gamebanana.com/mods/622046) | Monstruos S.A. |
+| c06 | [Robo Mario](https://gamebanana.com/mods/623754) | Super Mario |
+| c07 | [Bomberman](https://gamebanana.com/mods/349335) | Bomberman |
 
 ## Pichu
 
@@ -362,7 +371,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Marth
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ranger Marth](https://gamebanana.com/mods/327606) | Fire Emblem |
+| c01 | [Ezio Auditore (Assassin's Creed)](https://gamebanana.com/mods/338127) | Assassin's Creed |
+| c02 | [Lyn](https://gamebanana.com/mods/323008) | Fire Emblem 7 |
+| c03 | [Papyrus](https://gamebanana.com/mods/376483) | Undertale |
+| c04 | [Marth (Brawl Era)](https://gamebanana.com/mods/382497) | Smash Bros. Brawl |
+| c05 | [Shanks](https://gamebanana.com/mods/426218) | One Piece |
+| c06 | [Samurai Jack](https://gamebanana.com/mods/439332) | Samurai Jack |
+| c07 | [Dr. House [House M.D.]](https://gamebanana.com/mods/602300) | House |
 
 ## Lucina
 
@@ -507,11 +525,29 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Diddy Kong
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Mankey over Diddy Kong!](https://gamebanana.com/mods/380480) | Pokémon |
+| c01 | [Stitch](https://gamebanana.com/mods/315317) | Lilo y Stitch |
+| c02 | [Cranky Kong (Over Diddy Kong)](https://gamebanana.com/mods/453000) | Donkey Kong Country |
+| c03 | [Dixie Kong](https://gamebanana.com/mods/328629) | Donkey Kong Country 2 |
+| c04 | [DK64 Diddy Kong](https://gamebanana.com/mods/653326) | Donkey Kong 64 |
+| c05 | [Hoodie Diddy Kong](https://gamebanana.com/mods/320734) | Donkey Kong |
+| c06 | [D-800 (Terminator Diddy Kong skin)](https://gamebanana.com/mods/493786) | Terminator |
+| c07 | [CURIOUS GEORGE](https://gamebanana.com/mods/471006) | Jorge el Curioso |
 
 ## Lucas
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Omori in Smash](https://gamebanana.com/mods/322018) | Omori |
+| c01 | [Vivi Ortinier (FF9)](https://gamebanana.com/mods/336773) | Final Fantasy IX |
+| c02 | [Kumatora](https://gamebanana.com/mods/487303) | MOTHER 3 |
+| c03 | [Poo over Lucas](https://gamebanana.com/mods/383955) | EarthBound |
+| c04 | [Claus](https://gamebanana.com/mods/174799) | MOTHER 3 |
+| c05 | [PaRappa the Rapper](https://gamebanana.com/mods/321896) | PaRappa the Rapper |
+| c06 | [Skull Kid AT](https://gamebanana.com/mods/398683) | Zelda: Majora's Mask |
+| c07 | [Jack Frost - SMT](https://gamebanana.com/mods/368442) | Shin Megami Tensei |
 
 ## Sonic
 

@@ -295,10 +295,14 @@ def apply_fixes(m, tree, data):
             folder = os.path.join(tree.mods, n)
             if not os.path.isdir(folder):
                 continue
-            if e.get("strip") and st.get("modpack_strip") != e["strip"]:
-                k = strip_slots(folder, fighter, e["strip"], e.get("strip_paths", ()))
-                st["modpack_strip"] = e["strip"]
-                say(f"{e['title']}: quitados los trajes {', '.join(e['strip'])} ({k} archivos).")
+            want = e.get("strip") or e.get("strip_paths")   # (solo rutas: p. ej. efectos o música globales)
+            if want and st.get("modpack_strip") != want:
+                k = strip_slots(folder, fighter, e.get("strip", ()), e.get("strip_paths", ()))
+                st["modpack_strip"] = want
+                if e.get("strip"):
+                    say(f"{e['title']}: quitados los trajes {', '.join(e['strip'])} ({k} archivos).")
+                else:
+                    say(f"{e['title']}: quitados los archivos que cambiaban a todos los trajes.")
             spec = e.get("reslot")
             if spec and st.get("modpack_reslot") != spec:
                 old, new = spec.split(">")
