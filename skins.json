@@ -1,7 +1,7 @@
 {
  "format": "opensmash-mod-list",
  "version": 1,
- "pack": "Modpack de skins - tandas 1 a 13",
+ "pack": "Modpack de skins - tandas 1 a 14",
  "mods": [
   {
    "name": "Shadow Mario",
@@ -2394,9 +2394,19 @@
    "fighter": "Lucina",
    "saga": "crossover",
    "franchise": "Hollow Knight: Silksong",
-   "slots": "c00,c01,c02,c03,c04,c05,c06,c07",
+   "slots": "c00",
    "url": "https://gamebanana.com/mods/587801",
-   "tanda": 6
+   "tanda": 6,
+   "strip": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+   ],
+   "note": "El mod pone a Hornet en los 8 trajes: el instalador la deja solo en c00"
   },
   {
    "name": "The Knight (Hollow Knight) Deluxe Mii Costume",
@@ -4594,6 +4604,114 @@
    "slots": "c07",
    "url": "https://gamebanana.com/mods/174626",
    "tanda": 13
+  },
+  {
+   "name": "Rukia",
+   "enabled": true,
+   "title": "Rukia",
+   "gamebanana": 534061,
+   "file_id": 1254337,
+   "fighter": "Lucina",
+   "saga": "crossover",
+   "franchise": "Bleach",
+   "slots": "c01",
+   "url": "https://gamebanana.com/mods/534061",
+   "tanda": 14,
+   "reslot": "c00>c01"
+  },
+  {
+   "name": "Marceline",
+   "enabled": true,
+   "title": "Marceline",
+   "gamebanana": 522921,
+   "file_id": 1220179,
+   "fighter": "Lucina",
+   "saga": "crossover",
+   "franchise": "Hora de aventuras",
+   "slots": "c02",
+   "url": "https://gamebanana.com/mods/522921",
+   "tanda": 14
+  },
+  {
+   "name": "Caeda Lucina",
+   "enabled": true,
+   "title": "Caeda Lucina",
+   "gamebanana": 444847,
+   "file_id": 985767,
+   "fighter": "Lucina",
+   "saga": "propia",
+   "franchise": "Fire Emblem",
+   "slots": "c03",
+   "url": "https://gamebanana.com/mods/444847",
+   "tanda": 14
+  },
+  {
+   "name": "Mikasa Lucina",
+   "enabled": true,
+   "title": "Mikasa Lucina",
+   "gamebanana": 174915,
+   "file_id": 466069,
+   "fighter": "Lucina",
+   "saga": "crossover",
+   "franchise": "Ataque a los Titanes",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/174915",
+   "tanda": 14
+  },
+  {
+   "name": "Pegasus Knight Lucina",
+   "enabled": true,
+   "title": "Pegasus Knight Lucina",
+   "gamebanana": 503190,
+   "file_id": 1162842,
+   "fighter": "Lucina",
+   "saga": "propia",
+   "franchise": "Fire Emblem",
+   "slots": "c05",
+   "url": "https://gamebanana.com/mods/503190",
+   "tanda": 14,
+   "strip": [
+    "c02",
+    "c03",
+    "c07"
+   ],
+   "note": "El mod trae c02, c03, c05 y c07: el instalador deja solo c05"
+  },
+  {
+   "name": "Masked Lucina",
+   "enabled": true,
+   "title": "Masked Lucina",
+   "gamebanana": 174927,
+   "file_id": 820373,
+   "fighter": "Lucina",
+   "saga": "propia",
+   "franchise": "Fire Emblem Awakening",
+   "slots": "c06",
+   "url": "https://gamebanana.com/mods/174927",
+   "tanda": 14,
+   "strip": [
+    "c00",
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c07"
+   ],
+   "note": "El mod trae 8 colores: el instalador deja solo c06"
+  },
+  {
+   "name": "FEW Lucina (Bride)",
+   "enabled": true,
+   "title": "FEW Lucina (Bride)",
+   "gamebanana": 357658,
+   "file_id": 763321,
+   "fighter": "Lucina",
+   "saga": "propia",
+   "franchise": "Fire Emblem Warriors",
+   "slots": "c07",
+   "url": "https://gamebanana.com/mods/357658",
+   "tanda": 14
   }
  ],
  "retired": [

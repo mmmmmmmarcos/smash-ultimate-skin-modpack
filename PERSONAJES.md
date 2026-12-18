@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 342 skins en 46 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 349 skins en 46 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -369,13 +369,13 @@ Sin skins todavía: los 8 trajes son los originales.
 | Traje | Skin | Saga |
 |---|---|---|
 | c00 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c01 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c02 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c03 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c04 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c05 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c06 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
-| c07 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c01 | [Rukia](https://gamebanana.com/mods/534061) | Bleach |
+| c02 | [Marceline](https://gamebanana.com/mods/522921) | Hora de aventuras |
+| c03 | [Caeda Lucina](https://gamebanana.com/mods/444847) | Fire Emblem |
+| c04 | [Mikasa Lucina](https://gamebanana.com/mods/174915) | Ataque a los Titanes |
+| c05 | [Pegasus Knight Lucina](https://gamebanana.com/mods/503190) | Fire Emblem |
+| c06 | [Masked Lucina](https://gamebanana.com/mods/174927) | Fire Emblem Awakening |
+| c07 | [FEW Lucina (Bride)](https://gamebanana.com/mods/357658) | Fire Emblem Warriors |
 
 ## Young Link
 

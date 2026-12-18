@@ -1,6 +1,6 @@
 # Lista de skins
 
-342 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+349 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -227,7 +227,14 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00,c01,c02,c03,c04,c05,c06,c07 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c00 | [Hornet](https://gamebanana.com/mods/587801) | Hollow Knight: Silksong |
+| c01 | [Rukia](https://gamebanana.com/mods/534061) | Bleach |
+| c02 | [Marceline](https://gamebanana.com/mods/522921) | Hora de aventuras |
+| c03 | [Caeda Lucina](https://gamebanana.com/mods/444847) | Fire Emblem |
+| c04 | [Mikasa Lucina](https://gamebanana.com/mods/174915) | Ataque a los Titanes |
+| c05 | [Pegasus Knight Lucina](https://gamebanana.com/mods/503190) | Fire Emblem |
+| c06 | [Masked Lucina](https://gamebanana.com/mods/174927) | Fire Emblem Awakening |
+| c07 | [FEW Lucina (Bride)](https://gamebanana.com/mods/357658) | Fire Emblem Warriors |
 
 ## Ganondorf
 
