@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 423 skins en 55 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 455 skins en 59 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -39,7 +39,7 @@ Qué hay en cada traje de cada personaje. 423 skins en 55 de los 86 personajes.
 | [Ganondorf](#ganondorf) | 8/8 | Completo |
 | [Mewtwo](#mewtwo) | 8/8 | Completo |
 | [Roy](#roy) | 8/8 | Completo |
-| [Chrom](#chrom) | 0/8 | Sin modificar |
+| [Chrom](#chrom) | 8/8 | Completo |
 | [Mr. Game & Watch](#mr-game--watch) | 0/8 | Sin modificar |
 | [Meta Knight](#meta-knight) | 8/8 | Completo |
 | [Pit](#pit) | 0/8 | Sin modificar |
@@ -58,8 +58,8 @@ Qué hay en cada traje de cada personaje. 423 skins en 55 de los 86 personajes.
 | [R.O.B.](#rob) | 0/8 | Sin modificar |
 | [Toon Link](#toon-link) | 0/8 | Sin modificar |
 | [Wolf](#wolf) | 8/8 | Completo |
-| [Villager](#villager) | 0/8 | Sin modificar |
-| [Mega Man](#mega-man) | 0/8 | Sin modificar |
+| [Villager](#villager) | 8/8 | Completo |
+| [Mega Man](#mega-man) | 8/8 | Completo |
 | [Wii Fit Trainer](#wii-fit-trainer) | 0/8 | Sin modificar |
 | [Rosalina & Luma](#rosalina--luma) | 0/8 | Sin modificar |
 | [Little Mac](#little-mac) | 8/8 | Completo |
@@ -79,7 +79,7 @@ Qué hay en cada traje de cada personaje. 423 skins en 55 de los 86 personajes.
 | [Corrin](#corrin) | 0/8 | Sin modificar |
 | [Bayonetta](#bayonetta) | 0/8 | Sin modificar |
 | [Inkling](#inkling) | 0/8 | Sin modificar |
-| [Ridley](#ridley) | 0/8 | Sin modificar |
+| [Ridley](#ridley) | 8/8 | Completo |
 | [Simon](#simon) | 0/8 | Sin modificar |
 | [Richter](#richter) | 8/8 | Completo |
 | [King K. Rool](#king-k-rool) | 8/8 | Completo |
@@ -449,7 +449,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Chrom
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [[COMMISSION] NOBARA KUGISAKI](https://gamebanana.com/mods/557497) | Jujutsu Kaisen |
+| c01 | [Chrom (Fallen Prince)](https://gamebanana.com/mods/414872) | Fire Emblem Awakening |
+| c02 | [Raiden (Metal Gear Rising)](https://gamebanana.com/mods/387553) | Metal Gear Rising |
+| c03 | [Google Chrom](https://gamebanana.com/mods/175502) | Meme de internet |
+| c04 | [Jetstream Sam](https://gamebanana.com/mods/404807) | Metal Gear Rising |
+| c05 | [Exalt Chrom](https://gamebanana.com/mods/365004) | Fire Emblem Awakening |
+| c06 | [Great Knight Chrom](https://gamebanana.com/mods/467270) | Fire Emblem Awakening |
+| c07 | [TMS Chrom (Great Lord)](https://gamebanana.com/mods/478272) | Tokyo Mirage Sessions #FE |
 
 ## Mr. Game & Watch
 
@@ -624,11 +633,29 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Villager
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Aiai](https://gamebanana.com/mods/324328) | Super Monkey Ball |
+| c01 | [ACNL/MK8 Pink Villager](https://gamebanana.com/mods/371504) | Animal Crossing / Mario Kart 8 |
+| c02 | [Duolingo Owl](https://gamebanana.com/mods/592310) | Meme de internet (Duolingo) |
+| c03 | [Hat Kid (Complete)](https://gamebanana.com/mods/338525) | A Hat in Time |
+| c04 | [Shy Guy](https://gamebanana.com/mods/438389) | Super Mario |
+| c05 | [Henry Stickmin](https://gamebanana.com/mods/530413) | Henry Stickmin |
+| c06 | [Monokuma over Villager](https://gamebanana.com/mods/330812) | Danganronpa |
+| c07 | [Classic Villager](https://gamebanana.com/mods/175074) | Animal Crossing |
 
 ## Mega Man
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Keiji Inafune Inspired Mega Man](https://gamebanana.com/mods/391793) | Mega Man |
+| c01 | [Rush Armor Mega Man](https://gamebanana.com/mods/469943) | Mega Man 6 |
+| c02 | [Bass from Mega Man](https://gamebanana.com/mods/175232) | Mega Man 7 |
+| c03 | [Tankman](https://gamebanana.com/mods/286414) | Newgrounds / Friday Night Funkin' |
+| c04 | [Mega Man 11](https://gamebanana.com/mods/635573) | Mega Man 11 |
+| c05 | [Uravity Man](https://gamebanana.com/mods/423656) | My Hero Academia |
+| c06 | [Astro Boy over Mega Man](https://gamebanana.com/mods/538842) | Astro Boy |
+| c07 | [BTD6 Dart Monkey](https://gamebanana.com/mods/346209) | Bloons TD 6 |
 
 ## Wii Fit Trainer
 
@@ -788,7 +815,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Ridley
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Super Smash Bros. Brawl Ridley](https://gamebanana.com/mods/309272) | Smash Bros. Brawl |
+| c01 | [Toothless](https://gamebanana.com/mods/558124) | Cómo entrenar a tu dragón |
+| c02 | [SCP-096](https://gamebanana.com/mods/341841) | SCP (creepypasta) |
+| c03 | [Yu-Gi-Oh | Blue Eyes White Dragon over Ridley](https://gamebanana.com/mods/525961) | Yu-Gi-Oh! |
+| c04 | [Ender Dragon Ridley](https://gamebanana.com/mods/424496) | Minecraft |
+| c05 | [Xenomorph Import For Ridley](https://gamebanana.com/mods/617651) | Alien |
+| c06 | [Huggy Wuggy](https://gamebanana.com/mods/384305) | Poppy Playtime |
+| c07 | [Phazon Suit Meta Ridley](https://gamebanana.com/mods/175445) | Metroid Prime |
 
 ## Simon
 

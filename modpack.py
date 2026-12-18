@@ -163,7 +163,7 @@ def reslot_folder(folder, fighter, old, new):
 
 # Índice de cada luchador en la base de datos de personajes del juego (ui_chara_db): lo usan los parches
 # de nombres. Sacado de los parches de mods instalados que apuntan a cada uno.
-DB_INDEX = {"samus": 4, "fox": 8, "luigi": 10, "ness": 11, "koopa": 16, "sheik": 18, "ganon": 26,
+DB_INDEX = {"chrom": 29, "pacman": 58, "samus": 4, "fox": 8, "luigi": 10, "ness": 11, "koopa": 16, "sheik": 18, "ganon": 26,
             "metaknight": 31, "ike": 37, "wolf": 50, "ryu": 63, "cloud": 65, "krool": 71, "gaogaen": 74,
             "jack": 106, "master": 110, "pickel": 112, "edge": 113, "trail": 120}
 NAME_BASE = 20   # (índices de nombre propios del pack: 20 + traje, lejos de los del juego y de otros mods)
