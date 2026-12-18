@@ -87,7 +87,7 @@ Qué hay en cada traje de cada personaje. 405 skins en 53 de los 86 personajes.
 | [Incineroar](#incineroar) | 8/8 | Completo |
 | [Piranha Plant](#piranha-plant) | 0/8 | Sin modificar |
 | [Joker](#joker) | 8/8 | Completo |
-| [Hero](#hero) | 8/8 | Completo |
+| [Hero](#hero) | 7/8 | A medias |
 | [Banjo & Kazooie](#banjo--kazooie) | 0/8 | Sin modificar |
 | [Terry](#terry) | 8/8 | Completo |
 | [Byleth](#byleth) | 8/8 | Completo |
@@ -840,7 +840,7 @@ Sin skins todavía: los 8 trajes son los originales.
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
+| c00 | — traje original — | |
 | c01 | [Avatar Aang](https://gamebanana.com/mods/175732) | Avatar: la leyenda de Aang |
 | c02 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
 | c03 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |

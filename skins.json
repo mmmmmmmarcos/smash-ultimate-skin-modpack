@@ -73,7 +73,11 @@
    "saga": "propia",
    "franchise": "Zelda: Twilight Princess",
    "slots": "c05",
-   "url": "https://gamebanana.com/mods/434704"
+   "url": "https://gamebanana.com/mods/434704",
+   "strip_paths": [
+    "item/linkbomb/model/body/c00"
+   ],
+   "note": "Sin la bomba de c00, que no es su traje"
   },
   {
    "name": "Fierce Deity Link",
@@ -547,7 +551,11 @@
    "saga": "propia",
    "franchise": "MOTHER / EarthBound Beginnings",
    "slots": "c01",
-   "url": "https://gamebanana.com/mods/174777"
+   "url": "https://gamebanana.com/mods/174777",
+   "strip_paths": [
+    "stream;/sound/bgm"
+   ],
+   "note": "Sin su música de victoria: gana la de Spamton"
   },
   {
    "name": "Robot Ness",
@@ -1282,7 +1290,11 @@
    "reslot": "c00>c04",
    "names": {
     "c04": "Shrek"
-   }
+   },
+   "strip_paths": [
+    "sound/bank/narration"
+   ],
+   "note": "Sin su voz del narrador (choque con otros mods)"
   },
   {
    "name": "Omni-Man Ganondorf",
@@ -1558,7 +1570,11 @@
    "franchise": "Pokémon",
    "slots": "c04",
    "url": "https://gamebanana.com/mods/344731",
-   "tanda": 5
+   "tanda": 5,
+   "strip_paths": [
+    "stream;/sound/bgm"
+   ],
+   "note": "Sin su música de victoria: gana la de The Skeleton Appears"
   },
   {
    "name": "Madara Uchiha (Naruto)",
@@ -1985,7 +2001,11 @@
    "slots": "c03",
    "url": "https://gamebanana.com/mods/424519",
    "tanda": 5,
-   "reslot": "c07>c03"
+   "reslot": "c07>c03",
+   "strip_paths": [
+    "camera/fighter/wolf/c00"
+   ],
+   "note": "Sin la cámara de victoria de c00, que no es su traje"
   },
   {
    "name": "Wolverine - X-Men Mod",
@@ -2025,7 +2045,11 @@
    "franchise": "Five Nights at Freddy's",
    "slots": "c06",
    "url": "https://gamebanana.com/mods/436761",
-   "tanda": 5
+   "tanda": 5,
+   "strip_paths": [
+    "camera/fighter/wolf/c00"
+   ],
+   "note": "Sin la cámara de victoria de c00, que no es su traje"
   },
   {
    "name": "Amaterasu Wolf",
@@ -2049,9 +2073,13 @@
    "fighter": "Hero",
    "saga": "crossover",
    "franchise": "Hora de aventuras",
-   "slots": "c00,c03",
+   "slots": "c03",
    "url": "https://gamebanana.com/mods/320132",
-   "tanda": 5
+   "tanda": 5,
+   "strip": [
+    "c00"
+   ],
+   "note": "Finn está en c03; el mod traía además un objeto suelto de c00 (en dos versiones) que se quita"
   },
   {
    "name": "Avatar Aang",
@@ -2214,7 +2242,11 @@
    "tanda": 5,
    "names": {
     "c00": "Darth Vader"
-   }
+   },
+   "strip_paths": [
+    "sound/bank/narration"
+   ],
+   "note": "Sin su voz del narrador (choque con otros mods)"
   },
   {
    "name": "Black Knight Over Ike",
@@ -2566,7 +2598,12 @@
    "reslot": "c00>c05",
    "names": {
     "c05": "The Rock"
-   }
+   },
+   "strip_paths": [
+    "effect/fighter/gaogaen/ef_gaogaen.eff",
+    "sound/bank/narration"
+   ],
+   "note": "Sin su efecto global ni su voz del narrador (choque con Tony el Tigre y otros)"
   },
   {
    "name": "Michael Jackson Instead of Arsene",
@@ -4307,7 +4344,11 @@
    "franchise": "Pokémon",
    "slots": "c01",
    "url": "https://gamebanana.com/mods/372446",
-   "tanda": 13
+   "tanda": 13,
+   "strip_paths": [
+    "sound/bank/narration"
+   ],
+   "note": "Sin su voz del narrador (choque con otros mods)"
   },
   {
    "name": "Wooloo",

@@ -574,9 +574,9 @@
 
 | Traje | Skin | Saga |
 |---|---|---|
-| c00,c03 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
 | c01 | [Avatar Aang](https://gamebanana.com/mods/175732) | Avatar: la leyenda de Aang |
 | c02,c06 | [Trunks](https://gamebanana.com/mods/175735) | Dragon Ball |
+| c03 | [Finn The Human](https://gamebanana.com/mods/320132) | Hora de aventuras |
 | c04 | [Frisk (The Human)](https://gamebanana.com/mods/358266) | Undertale |
 | c05 | [Herotsune Miku](https://gamebanana.com/mods/695542) | Hatsune Miku (Vocaloid) |
 | c07 | [Ichiban Kasuga](https://gamebanana.com/mods/374203) | Yakuza: Like a Dragon |
