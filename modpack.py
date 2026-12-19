@@ -117,6 +117,16 @@ for _k, _v in FIGHTERS.items():
     INTERNAL.setdefault(_v, _k)
 
 
+def _alias(fighter):
+    """Nombres con que un luchador aparece en las rutas: Pyra/Mythra son tres (eflame, elight y element, con
+    retratos _first/_only) y los Ice Climbers dos (popo, nana; retratos ice_climber)."""
+    if fighter in ("eflame", "elight", "element"):
+        return r"(?:eflame|elight|element)(?:_first|_only)?"
+    if fighter in ("popo", "nana", "ice_climber"):
+        return r"(?:popo|nana|ice_climber)"
+    return re.escape(fighter)
+
+
 def reslot_folder(folder, fighter, old, new):
     """Pasa una skin del traje `old` (c01) al `new` (c04) renombrando sus archivos: carpetas cXX, la UI
     (chara_N_<fighter>_XX) y los archivos de voz/efectos (_cXX.). Devuelve cuántos archivos ha movido."""
@@ -127,8 +137,9 @@ def reslot_folder(folder, fighter, old, new):
             rel = os.path.relpath(os.path.join(dp, f), folder).replace("\\", "/")
             parts = rel.split("/")
             parts = [new if p.lower() == old else p for p in parts[:-1]] + [parts[-1]]
-            name = re.sub(rf"(?i)(chara_\d+_{fighter}_){o}(\.)", rf"\g<1>{n}\2", parts[-1])
-            name = re.sub(rf"(?i)(_{fighter}_c){o}(\.)", rf"\g<1>{n}\2", name)
+            al = _alias(fighter)
+            name = re.sub(rf"(?i)(chara_\d+_{al}_){o}(\.)", rf"\g<1>{n}\2", parts[-1])
+            name = re.sub(rf"(?i)(_{al}_c){o}(\.)", rf"\g<1>{n}\2", name)
             new_rel = "/".join(parts[:-1] + [name])
             if new_rel != rel:
                 moves.append((rel, new_rel))
@@ -153,9 +164,10 @@ def reslot_folder(folder, fighter, old, new):
     if os.path.exists(cfg):
         with open(cfg, encoding="utf-8-sig") as f:
             text = f.read()
-        text = re.sub(rf"(?i)(/{fighter}/(?:[^\"]*/)?){old}(?=[/\"])", rf"\g<1>{new}", text)
-        text = re.sub(rf"(?i)(_{fighter}_c){o}(\.)", rf"\g<1>{n}\2", text)
-        text = re.sub(rf"(?i)(chara_\d+_{fighter}_){o}(\.)", rf"\g<1>{n}\2", text)
+        al = _alias(fighter)
+        text = re.sub(rf"(?i)(/{al}/(?:[^\"]*/)?){old}(?=[/\"])", rf"\g<1>{new}", text)
+        text = re.sub(rf"(?i)(_{al}_c){o}(\.)", rf"\g<1>{n}\2", text)
+        text = re.sub(rf"(?i)(chara_\d+_{al}_){o}(\.)", rf"\g<1>{n}\2", text)
         with open(cfg, "w", encoding="utf-8") as f:
             f.write(text)
     return len(moves)
@@ -163,7 +175,7 @@ def reslot_folder(folder, fighter, old, new):
 
 # Índice de cada luchador en la base de datos de personajes del juego (ui_chara_db): lo usan los parches
 # de nombres. Sacado de los parches de mods instalados que apuntan a cada uno.
-DB_INDEX = {"pitb": 33, "younglink": 25, "chrom": 29, "pacman": 58, "samus": 4, "fox": 8, "luigi": 10, "ness": 11, "koopa": 16, "sheik": 18, "ganon": 26,
+DB_INDEX = {"zelda": 19, "pitb": 33, "younglink": 25, "chrom": 29, "pacman": 58, "samus": 4, "fox": 8, "luigi": 10, "ness": 11, "koopa": 16, "sheik": 18, "ganon": 26,
             "metaknight": 31, "ike": 37, "wolf": 50, "ryu": 63, "cloud": 65, "krool": 71, "gaogaen": 74,
             "jack": 106, "master": 110, "pickel": 112, "edge": 113, "trail": 120}
 NAME_BASE = 20   # (índices de nombre propios del pack: 20 + traje, lejos de los del juego y de otros mods)
@@ -230,16 +242,16 @@ def strip_slots(folder, fighter, slots, paths=()):
         elif os.path.exists(p):
             os.remove(p)
     # Pyra/Mythra son tres carpetas (eflame, elight y element, la de Rex) y sus retratos llevan _first/_only.
-    alt = "eflame|elight|element" if fighter in ("eflame", "elight", "element") else re.escape(fighter)
+    alt = _alias(fighter)
     k = 0
     for dp, dirs, files in os.walk(folder, topdown=True):
         for d in list(dirs):
-            if re.fullmatch(r"(?i)c\d\d", d) and d[1:] in nums and re.search(rf"/(?:{alt})/", dp.replace("\\", "/").lower() + "/"):
+            if re.fullmatch(r"(?i)c\d\d", d) and d[1:] in nums and re.search(rf"/{alt.replace('(?:_first|_only)?', '')}/", dp.replace("\\", "/").lower() + "/"):
                 shutil.rmtree(os.path.join(dp, d))
                 dirs.remove(d)
                 k += 1
         for f in files:
-            m_ = re.search(rf"(?i)(?:chara_\d+_(?:{alt})(?:_first|_only)?_|_(?:{alt})_c)(\d\d)\.", f)
+            m_ = re.search(rf"(?i)(?:chara_\d+_{alt}_|_{alt}_c)(\d\d)\.", f)
             if m_ and m_.group(1) in nums:
                 os.remove(os.path.join(dp, f))
                 k += 1

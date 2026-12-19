@@ -1,6 +1,6 @@
 # Lista de skins
 
-583 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+678 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -51,6 +51,19 @@
 | c05 | [Super Battle Droid over Samus](https://gamebanana.com/mods/551014) | Star Wars |
 | c06 | [Light Suit Samus](https://gamebanana.com/mods/472533) | Metroid Prime 2 |
 | c07 | [Phazon Suit Samus](https://gamebanana.com/mods/174425) | Metroid Prime 3 |
+
+## Dark Samus
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Raven Beak](https://gamebanana.com/mods/329142) | Metroid Dread |
+| c01 | [Sylux (Metroid Prime Hunters)](https://gamebanana.com/mods/484100) | Metroid Prime Hunters |
+| c02 | [True Form Dark Samus](https://gamebanana.com/mods/404832) | Metroid Prime 3 |
+| c03 | [Morbius](https://gamebanana.com/mods/545808) | Meme de internet (Morbius) |
+| c04 | [Pokemon | Deoxys over Dark Samus](https://gamebanana.com/mods/506291) | Pokémon |
+| c05 | [Ultimate Echo Echo (Ben 10)](https://gamebanana.com/mods/646058) | Ben 10 |
+| c06 | [Dark Samus as The SA-X](https://gamebanana.com/mods/691875) | Metroid Fusion |
+| c07 | [EVA-01 Dark Samus](https://gamebanana.com/mods/175464) | Evangelion |
 
 ## Yoshi
 
@@ -197,6 +210,19 @@
 | c07 | [Meowser](https://gamebanana.com/mods/399156) | Bowser's Fury |
 | c08-c16 (slots extra) | [Dry Bowser](https://gamebanana.com/mods/174180) | Super Mario (Bowsitos) |
 
+## Ice Climbers
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Adult Swim | Smiling Friends over Ice Climbers!](https://gamebanana.com/mods/515075) | Smiling Friends |
+| c01 | [NES Ice Climbers](https://gamebanana.com/mods/550780) | Ice Climber (NES) |
+| c02 | [Madeline Climbers (Celeste)](https://gamebanana.com/mods/388137) | Celeste |
+| c03 | [Kat and Ana (WarioWare)](https://gamebanana.com/mods/457617) | WarioWare |
+| c04 | [Minions](https://gamebanana.com/mods/286826) | Gru, mi villano favorito (Minions) |
+| c05 | [Polar Bear Climbers](https://gamebanana.com/mods/405331) | Ice Climber |
+| c06 | [Daft Punk Ice Climbers](https://gamebanana.com/mods/494990) | Daft Punk |
+| c07 | [Condor and Polar Bear Ice Climbers](https://gamebanana.com/mods/385705) | Ice Climber |
+
 ## Sheik
 
 | Traje | Skin | Saga |
@@ -209,6 +235,19 @@
 | c05 | [Spiderman](https://gamebanana.com/mods/319243) | Marvel (Spider-Man) |
 | c06 | [Ryu Hayabusa](https://gamebanana.com/mods/316106) | Ninja Gaiden |
 | c07 | [Yiga Footsoldier](https://gamebanana.com/mods/174334) | Zelda: Breath of the Wild |
+
+## Zelda
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [A Link To The Past Zelda (Casual Wear)](https://gamebanana.com/mods/367370) | Zelda: A Link to the Past |
+| c01 | [Shantae](https://gamebanana.com/mods/470017) | Shantae |
+| c02 | [Breath of the Wild Princess Zelda](https://gamebanana.com/mods/174315) | Zelda: Breath of the Wild |
+| c03 | [Twili Midna](https://gamebanana.com/mods/464780) | Zelda: Twilight Princess |
+| c04 | [Aerith Zelda](https://gamebanana.com/mods/355560) | Final Fantasy VII |
+| c05 | [TOTK Zelda](https://gamebanana.com/mods/476675) | Zelda: Tears of the Kingdom |
+| c06 | [Twilight Princess/Smash 4 Zelda](https://gamebanana.com/mods/451785) | Zelda: Twilight Princess |
+| c07 | [Iono](https://gamebanana.com/mods/416174) | Pokémon Escarlata y Púrpura |
 
 ## Dr. Mario
 
@@ -388,6 +427,19 @@
 | c06 | [Takumi (Fire Emblem Fates)](https://gamebanana.com/mods/583766) | Fire Emblem Fates |
 | c07 | [Zant over Dark Pit](https://gamebanana.com/mods/567633) | Zelda: Twilight Princess |
 
+## Zero Suit Samus
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Jill Valentine](https://gamebanana.com/mods/637464) | Resident Evil |
+| c01 | [Zero Suit Samus (Cadet)](https://gamebanana.com/mods/399027) | Metroid |
+| c02 | [Jinx](https://gamebanana.com/mods/397431) | Arcane / League of Legends |
+| c03 | [Gru (Despicable Me)](https://gamebanana.com/mods/350368) | Gru, mi villano favorito |
+| c04 | [Brawl ZSS](https://gamebanana.com/mods/491475) | Smash Bros. Brawl |
+| c05 | [Half Suit Samus](https://gamebanana.com/mods/174455) | Metroid |
+| c06 | [KOS-MOS](https://gamebanana.com/mods/174463) | Xenosaga |
+| c07 | [Varia Jacket ZSS](https://gamebanana.com/mods/453935) | Metroid |
+
 ## Wario
 
 | Traje | Skin | Saga |
@@ -517,6 +569,19 @@
 | c06 | [Ori](https://gamebanana.com/mods/395506) | Ori and the Blind Forest |
 | c07 | [Aaron's Lucario](https://gamebanana.com/mods/421116) | Pokémon: Lucario y el misterio de Mew |
 
+## R.O.B.
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Wall-E on R.O.B.](https://gamebanana.com/mods/175064) | WALL·E (Pixar) |
+| c01 | [Fallout New Vegas Securitron](https://gamebanana.com/mods/518910) | Fallout: New Vegas |
+| c02 | [Windows XP](https://gamebanana.com/mods/504662) | Meme de internet (Windows XP) |
+| c03 | [ROB 64](https://gamebanana.com/mods/351355) | R.O.B. |
+| c04 | [Nintendo Consoles R.O.B.](https://gamebanana.com/mods/380140) | Consolas de Nintendo |
+| c05 | [Ancient Minister (Brawl)](https://gamebanana.com/mods/379686) | Smash Bros. Brawl (Emisario Subespacial) |
+| c06 | [Gamecube Rob](https://gamebanana.com/mods/175062) | Nintendo GameCube |
+| c07 | [Hector Salamanca](https://gamebanana.com/mods/422872) | Breaking Bad |
+
 ## Toon Link
 
 | Traje | Skin | Saga |
@@ -569,6 +634,32 @@
 | c06 | [Astro Boy over Mega Man](https://gamebanana.com/mods/538842) | Astro Boy |
 | c07 | [BTD6 Dart Monkey](https://gamebanana.com/mods/346209) | Bloons TD 6 |
 
+## Wii Fit Trainer
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Chell Wii Fit Trainer (Portal)](https://gamebanana.com/mods/364678) | Portal |
+| c01 | [L over Wii Fit Trainer](https://gamebanana.com/mods/558410) | Death Note |
+| c02 | [Boot Camp Trainer](https://gamebanana.com/mods/175110) | Wii Fit |
+| c03 | [Pink Guy (TVFilthyFrank)](https://gamebanana.com/mods/377254) | Meme de internet (Filthy Frank) |
+| c04 | [Wii Fit Trainer Workout Outfits](https://gamebanana.com/mods/175111) | Wii Fit |
+| c05 | [Ring Fit Trainee Over Wii Fit Trainer](https://gamebanana.com/mods/703801) | Ring Fit Adventure |
+| c06 | [Wii Fit Trainer (Love is War: Chika Fujiwara)](https://gamebanana.com/mods/534515) | Kaguya-sama: Love is War |
+| c07 | [Reckless Safety Notice Guy](https://gamebanana.com/mods/175109) | Meme de internet (Wii Fit) |
+
+## Rosalina & Luma
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Disney | Elsa and Olaf over Rosalina and Luma](https://gamebanana.com/mods/478503) | Frozen |
+| c01 | [Nights](https://gamebanana.com/mods/368947) | NiGHTS into Dreams |
+| c02 | [Detective Rosalina & Dr. Luma](https://gamebanana.com/mods/412148) | Super Mario |
+| c03 | [Ashley Rosalina](https://gamebanana.com/mods/495068) | WarioWare |
+| c04 | [Rosalina (Oddysey)](https://gamebanana.com/mods/414869) | Super Mario Odyssey |
+| c05 | [Rosalina - Fanboy and Chum Chum](https://gamebanana.com/mods/515588) | Fanboy y Chum Chum |
+| c06 | [Rosalina (Striker Charged)](https://gamebanana.com/mods/469858) | Mario Strikers Charged |
+| c07 | [Rosalina (Starry Night)](https://gamebanana.com/mods/426997) | Super Mario Galaxy |
+
 ## Little Mac
 
 | Traje | Skin | Saga |
@@ -594,11 +685,44 @@
 | c06 | [Genji Shimada](https://gamebanana.com/mods/357126) | Overwatch |
 | c07 | [Squidward Tentacles](https://gamebanana.com/mods/369035) | Bob Esponja |
 
+## Mii Brawler
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Fall Guy Deluxe Mii Costume](https://gamebanana.com/mods/326093) | Fall Guys |
+| c01 | [Madeline (Celeste)](https://gamebanana.com/mods/420059) | Celeste |
+| c02 | [Pomni (The Amazing Digital Circus) Mii Costume](https://gamebanana.com/mods/517642) | The Amazing Digital Circus |
+| c03 | [Mortal Kombat | Sub Zero over Mii Brawler](https://gamebanana.com/mods/523998) | Mortal Kombat |
+| c04 | [456 - Brawler](https://gamebanana.com/mods/567369) | El juego del calamar |
+| c05 | [Waluigi Mii Outfit](https://gamebanana.com/mods/631222) | Super Mario |
+| c06 | [King (The Owl House) Mii Costume](https://gamebanana.com/mods/380215) | The Owl House |
+| c07 | [Conan + Detective Boys Pack](https://gamebanana.com/mods/438795) | Detective Conan |
+
 ## Mii Swordfighter
 
 | Traje | Skin | Saga |
 |---|---|---|
 | c00 | [The Knight (Hollow Knight) Deluxe Mii Costume](https://gamebanana.com/mods/329304) | Hollow Knight |
+| c01 | [Goemon Deluxe Mii Costume](https://gamebanana.com/mods/175390) | Goemon (Konami) |
+| c02 | [Arthur Deluxe Mii Costume](https://gamebanana.com/mods/361992) | Ghosts 'n Goblins |
+| c03 | [Professor Layton Mii Outfit](https://gamebanana.com/mods/638053) | Profesor Layton |
+| c04 | [Jacket (Hotline Miami) Deluxe Mii Costume](https://gamebanana.com/mods/342781) | Hotline Miami |
+| c05 | [Flint Mii Costume](https://gamebanana.com/mods/307098) | MOTHER 3 |
+| c06 | [Takamaru](https://gamebanana.com/mods/360743) | The Mysterious Murasame Castle |
+| c07 | [Gilius Thunderhead Mii Swordfighter](https://gamebanana.com/mods/683916) | Golden Axe |
+
+## Mii Gunner
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Geno Deluxe Mii Costume](https://gamebanana.com/mods/175400) | Super Mario RPG |
+| c01 | [Mugman Mii Costume (with Own Slot)](https://gamebanana.com/mods/175399) | Cuphead |
+| c02 | [Quote & Curly (Cave Story) Deluxe Mii Costumes](https://gamebanana.com/mods/330431) | Cave Story |
+| c03 | [Doomslayer Mii Costume Recolors (MK III)](https://gamebanana.com/mods/431243) | DOOM |
+| c04 | [Jazz & Spaz Jackrabbit (Deluxe Mii)](https://gamebanana.com/mods/509186) | Jazz Jackrabbit |
+| c05 | [Marco Rossi (Metal Slug) Deluxe Mii](https://gamebanana.com/mods/509652) | Metal Slug |
+| c06 | [Squid Game's Guards - Gunner](https://gamebanana.com/mods/567372) | El juego del calamar |
+| c07 | [Doraemon Mii Costume](https://gamebanana.com/mods/603499) | Doraemon |
 
 ## Palutena
 
@@ -730,6 +854,19 @@
 | c06 | [Nohr Noble Corrin](https://gamebanana.com/mods/174941) | Fire Emblem Fates |
 | c07 | [Chainsaw Man over Corrin](https://gamebanana.com/mods/485009) | Chainsaw Man |
 
+## Bayonetta
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Tingle](https://gamebanana.com/mods/396400) | Zelda (Tingle) |
+| c01 | [Teen Titans/Fortnite | Rebirth Raven on Bayonetta](https://gamebanana.com/mods/546868) | Teen Titans |
+| c02 | [Kirbayonetta](https://gamebanana.com/mods/472009) | Kirby (meme) |
+| c03 | [Kat](https://gamebanana.com/mods/175371) | Gravity Rush |
+| c04 | [Bayonetta (3 Design)](https://gamebanana.com/mods/409042) | Bayonetta 3 |
+| c05 | [Casual Bayonetta 3](https://gamebanana.com/mods/475945) | Bayonetta 3 |
+| c06 | [Umbran Gekka Bayonetta](https://gamebanana.com/mods/486851) | Bayonetta |
+| c07 | [Jeanne (Biker) + Effects](https://gamebanana.com/mods/463962) | Bayonetta 2 |
+
 ## Inkling
 
 | Traje | Skin | Saga |
@@ -755,6 +892,19 @@
 | c05 | [Xenomorph Import For Ridley](https://gamebanana.com/mods/617651) | Alien |
 | c06 | [Huggy Wuggy](https://gamebanana.com/mods/384305) | Poppy Playtime |
 | c07 | [Phazon Suit Meta Ridley](https://gamebanana.com/mods/175445) | Metroid Prime |
+
+## Simon
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Ghost Rider](https://gamebanana.com/mods/388490) | Marvel (Ghost Rider) |
+| c01 | [Gabriel Belmont](https://gamebanana.com/mods/351735) | Castlevania: Lords of Shadow |
+| c02 | [Dracula](https://gamebanana.com/mods/536301) | Castlevania |
+| c03 | [Dr. Doofenshmirtz](https://gamebanana.com/mods/422195) | Phineas y Ferb |
+| c04 | [Scorpion](https://gamebanana.com/mods/386522) | Mortal Kombat |
+| c05 | [The Phantom of the Bwahpera (Diva)](https://gamebanana.com/mods/501139) | Super Mario (Bwahpera) |
+| c06 | [Chronicles Simon](https://gamebanana.com/mods/175575) | Castlevania Chronicles |
+| c07 | [Assist Trophy - Alucard](https://gamebanana.com/mods/554040) | Castlevania: Symphony of the Night |
 
 ## Richter
 
