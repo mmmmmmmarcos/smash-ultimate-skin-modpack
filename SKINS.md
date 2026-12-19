@@ -1,6 +1,6 @@
 # Lista de skins
 
-543 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+583 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -362,6 +362,32 @@
 | c06 | [Galacta Knight (Smash Ultimate Style)](https://gamebanana.com/mods/434162) | Kirby |
 | c07 | [Escargoon](https://gamebanana.com/mods/374853) | Kirby: Right Back at Ya! |
 
+## Pit
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Classic Pit](https://gamebanana.com/mods/358398) | Kid Icarus (NES) |
+| c01 | [Thorfinn Pit](https://gamebanana.com/mods/174974) | Vinland Saga |
+| c02 | [Bobby Hill over Pit](https://gamebanana.com/mods/390928) | Meme de internet (El rey de la colina) |
+| c03 | [Three Sacred Treasures Pit](https://gamebanana.com/mods/347535) | Kid Icarus: Uprising |
+| c04 | [Zidane over Pit](https://gamebanana.com/mods/429175) | Final Fantasy IX |
+| c05 | [Zoro](https://gamebanana.com/mods/451181) | One Piece |
+| c06 | [Brawl Pit](https://gamebanana.com/mods/629877) | Smash Bros. Brawl |
+| c07 | [Kratos Pit](https://gamebanana.com/mods/609849) | God of War |
+
+## Dark Pit
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Hades Dark Pit](https://gamebanana.com/mods/388578) | Kid Icarus: Uprising |
+| c01 | [Decidueye](https://gamebanana.com/mods/432837) | Pokémon |
+| c02 | [Iron Valiant](https://gamebanana.com/mods/416575) | Pokémon |
+| c03 | [Brawl Dark Pit](https://gamebanana.com/mods/629880) | Smash Bros. Brawl |
+| c04 | [Zagreus Dark Pit](https://gamebanana.com/mods/175014) | Hades |
+| c05 | [Kutlass Pack (Donkey Kong Country 2)](https://gamebanana.com/mods/459510) | Donkey Kong Country 2 |
+| c06 | [Takumi (Fire Emblem Fates)](https://gamebanana.com/mods/583766) | Fire Emblem Fates |
+| c07 | [Zant over Dark Pit](https://gamebanana.com/mods/567633) | Zelda: Twilight Princess |
+
 ## Wario
 
 | Traje | Skin | Saga |
@@ -574,6 +600,19 @@
 |---|---|---|
 | c00 | [The Knight (Hollow Knight) Deluxe Mii Costume](https://gamebanana.com/mods/329304) | Hollow Knight |
 
+## Palutena
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Cia (Hyrule Warriors)](https://gamebanana.com/mods/437402) | Hyrule Warriors |
+| c01 | [Viridi Palutena](https://gamebanana.com/mods/175001) | Kid Icarus: Uprising |
+| c02 | [Melia](https://gamebanana.com/mods/308105) | Xenoblade Chronicles |
+| c03 | [Dark Magician Girl](https://gamebanana.com/mods/301853) | Yu-Gi-Oh! |
+| c04 | [Pseudo Palutena](https://gamebanana.com/mods/481782) | Kid Icarus: Uprising |
+| c05 | [Greek Skies Palutena](https://gamebanana.com/mods/509696) | Kid Icarus |
+| c06 | [Monika over Palutena (DDLC)](https://gamebanana.com/mods/351164) | Doki Doki Literature Club |
+| c07 | [Mercy from overwatch](https://gamebanana.com/mods/350253) | Overwatch |
+
 ## Pac-Man
 
 | Traje | Skin | Saga |
@@ -586,6 +625,19 @@
 | c05 | [Kazuya Mishi-MAN](https://gamebanana.com/mods/388866) | Meme de internet (Tekken) |
 | c06 | [The Dealer (Buckshot Roulette)](https://gamebanana.com/mods/520149) | Buckshot Roulette |
 | c07 | [Jimbo](https://gamebanana.com/mods/629403) | Balatro |
+
+## Robin
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Yugi](https://gamebanana.com/mods/331848) | Yu-Gi-Oh! |
+| c01 | [Lysithea](https://gamebanana.com/mods/326315) | Fire Emblem: Three Houses |
+| c02 | [Grandmaster Robin](https://gamebanana.com/mods/354958) | Fire Emblem Awakening |
+| c03 | [Gremory Robin](https://gamebanana.com/mods/463826) | Fire Emblem |
+| c04 | [Light Yagami](https://gamebanana.com/mods/498296) | Death Note |
+| c05 | [Sōsō no Frieren Robin](https://gamebanana.com/mods/476542) | Frieren |
+| c06 | [Neku Sakuraba (NEO: TWEWY)](https://gamebanana.com/mods/388125) | The World Ends with You |
+| c07 | [Clippy, Microsoft Virtual Assistant](https://gamebanana.com/mods/635462) | Meme de internet (Microsoft Office) |
 
 ## Shulk
 
@@ -664,6 +716,19 @@
 | c05 | [Colonel Sanders over Cloud](https://gamebanana.com/mods/349262) | KFC (Coronel Sanders) |
 | c06,c07 | [Zack Fair, 1st & 2nd Class (+Echo Fighter Option)](https://gamebanana.com/mods/439447) | Final Fantasy VII |
 | c08-c15 (slots extra) | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
+
+## Corrin
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Dreamworks | Hiccup Over Corrin](https://gamebanana.com/mods/525955) | Cómo entrenar a tu dragón |
+| c01 | [Azura Corrin](https://gamebanana.com/mods/340785) | Fire Emblem Fates |
+| c02 | [Xander Corrin](https://gamebanana.com/mods/174944) | Fire Emblem Fates |
+| c03 | [Avatar Korra](https://gamebanana.com/mods/174942) | La leyenda de Korra |
+| c04 | [Hoshido Noble Corrin](https://gamebanana.com/mods/459408) | Fire Emblem Fates |
+| c05 | [D.Va Corrin](https://gamebanana.com/mods/378051) | Overwatch |
+| c06 | [Nohr Noble Corrin](https://gamebanana.com/mods/174941) | Fire Emblem Fates |
+| c07 | [Chainsaw Man over Corrin](https://gamebanana.com/mods/485009) | Chainsaw Man |
 
 ## Inkling
 

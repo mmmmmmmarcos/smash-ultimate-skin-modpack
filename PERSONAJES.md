@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 543 skins en 70 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 583 skins en 75 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -42,8 +42,8 @@ Qué hay en cada traje de cada personaje. 543 skins en 70 de los 86 personajes.
 | [Chrom](#chrom) | 8/8 | Completo |
 | [Mr. Game & Watch](#mr-game--watch) | 8/8 | Completo |
 | [Meta Knight](#meta-knight) | 8/8 | Completo |
-| [Pit](#pit) | 0/8 | Sin modificar |
-| [Dark Pit](#dark-pit) | 0/8 | Sin modificar |
+| [Pit](#pit) | 8/8 | Completo |
+| [Dark Pit](#dark-pit) | 8/8 | Completo |
 | [Zero Suit Samus](#zero-suit-samus) | 0/8 | Sin modificar |
 | [Wario](#wario) | 8/8 | Completo |
 | [Snake](#snake) | 8/8 | Completo |
@@ -67,16 +67,16 @@ Qué hay en cada traje de cada personaje. 543 skins en 70 de los 86 personajes.
 | [Mii Brawler](#mii-brawler) | 0/8 | Sin modificar |
 | [Mii Swordfighter](#mii-swordfighter) | 1/8 | A medias |
 | [Mii Gunner](#mii-gunner) | 0/8 | Sin modificar |
-| [Palutena](#palutena) | 0/8 | Sin modificar |
+| [Palutena](#palutena) | 8/8 | Completo |
 | [Pac-Man](#pac-man) | 8/8 | Completo |
-| [Robin](#robin) | 0/8 | Sin modificar |
+| [Robin](#robin) | 8/8 | Completo |
 | [Shulk](#shulk) | 8/8 | Completo |
 | [Bowser Jr.](#bowser-jr) | 8/8 | Completo |
 | [Duck Hunt](#duck-hunt) | 8/8 | Completo |
 | [Ryu](#ryu) | 8/8 | Completo |
 | [Ken](#ken) | 8/8 | Completo |
 | [Cloud](#cloud) | 8/8 + 8 extra | Completo |
-| [Corrin](#corrin) | 0/8 | Sin modificar |
+| [Corrin](#corrin) | 8/8 | Completo |
 | [Bayonetta](#bayonetta) | 0/8 | Sin modificar |
 | [Inkling](#inkling) | 8/8 | Completo |
 | [Ridley](#ridley) | 8/8 | Completo |
@@ -497,11 +497,29 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Pit
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Classic Pit](https://gamebanana.com/mods/358398) | Kid Icarus (NES) |
+| c01 | [Thorfinn Pit](https://gamebanana.com/mods/174974) | Vinland Saga |
+| c02 | [Bobby Hill over Pit](https://gamebanana.com/mods/390928) | Meme de internet (El rey de la colina) |
+| c03 | [Three Sacred Treasures Pit](https://gamebanana.com/mods/347535) | Kid Icarus: Uprising |
+| c04 | [Zidane over Pit](https://gamebanana.com/mods/429175) | Final Fantasy IX |
+| c05 | [Zoro](https://gamebanana.com/mods/451181) | One Piece |
+| c06 | [Brawl Pit](https://gamebanana.com/mods/629877) | Smash Bros. Brawl |
+| c07 | [Kratos Pit](https://gamebanana.com/mods/609849) | God of War |
 
 ## Dark Pit
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Hades Dark Pit](https://gamebanana.com/mods/388578) | Kid Icarus: Uprising |
+| c01 | [Decidueye](https://gamebanana.com/mods/432837) | Pokémon |
+| c02 | [Iron Valiant](https://gamebanana.com/mods/416575) | Pokémon |
+| c03 | [Brawl Dark Pit](https://gamebanana.com/mods/629880) | Smash Bros. Brawl |
+| c04 | [Zagreus Dark Pit](https://gamebanana.com/mods/175014) | Hades |
+| c05 | [Kutlass Pack (Donkey Kong Country 2)](https://gamebanana.com/mods/459510) | Donkey Kong Country 2 |
+| c06 | [Takumi (Fire Emblem Fates)](https://gamebanana.com/mods/583766) | Fire Emblem Fates |
+| c07 | [Zant over Dark Pit](https://gamebanana.com/mods/567633) | Zelda: Twilight Princess |
 
 ## Zero Suit Samus
 
@@ -750,7 +768,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Palutena
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Cia (Hyrule Warriors)](https://gamebanana.com/mods/437402) | Hyrule Warriors |
+| c01 | [Viridi Palutena](https://gamebanana.com/mods/175001) | Kid Icarus: Uprising |
+| c02 | [Melia](https://gamebanana.com/mods/308105) | Xenoblade Chronicles |
+| c03 | [Dark Magician Girl](https://gamebanana.com/mods/301853) | Yu-Gi-Oh! |
+| c04 | [Pseudo Palutena](https://gamebanana.com/mods/481782) | Kid Icarus: Uprising |
+| c05 | [Greek Skies Palutena](https://gamebanana.com/mods/509696) | Kid Icarus |
+| c06 | [Monika over Palutena (DDLC)](https://gamebanana.com/mods/351164) | Doki Doki Literature Club |
+| c07 | [Mercy from overwatch](https://gamebanana.com/mods/350253) | Overwatch |
 
 ## Pac-Man
 
@@ -767,7 +794,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Robin
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Yugi](https://gamebanana.com/mods/331848) | Yu-Gi-Oh! |
+| c01 | [Lysithea](https://gamebanana.com/mods/326315) | Fire Emblem: Three Houses |
+| c02 | [Grandmaster Robin](https://gamebanana.com/mods/354958) | Fire Emblem Awakening |
+| c03 | [Gremory Robin](https://gamebanana.com/mods/463826) | Fire Emblem |
+| c04 | [Light Yagami](https://gamebanana.com/mods/498296) | Death Note |
+| c05 | [Sōsō no Frieren Robin](https://gamebanana.com/mods/476542) | Frieren |
+| c06 | [Neku Sakuraba (NEO: TWEWY)](https://gamebanana.com/mods/388125) | The World Ends with You |
+| c07 | [Clippy, Microsoft Virtual Assistant](https://gamebanana.com/mods/635462) | Meme de internet (Microsoft Office) |
 
 ## Shulk
 
@@ -857,7 +893,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Corrin
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Dreamworks | Hiccup Over Corrin](https://gamebanana.com/mods/525955) | Cómo entrenar a tu dragón |
+| c01 | [Azura Corrin](https://gamebanana.com/mods/340785) | Fire Emblem Fates |
+| c02 | [Xander Corrin](https://gamebanana.com/mods/174944) | Fire Emblem Fates |
+| c03 | [Avatar Korra](https://gamebanana.com/mods/174942) | La leyenda de Korra |
+| c04 | [Hoshido Noble Corrin](https://gamebanana.com/mods/459408) | Fire Emblem Fates |
+| c05 | [D.Va Corrin](https://gamebanana.com/mods/378051) | Overwatch |
+| c06 | [Nohr Noble Corrin](https://gamebanana.com/mods/174941) | Fire Emblem Fates |
+| c07 | [Chainsaw Man over Corrin](https://gamebanana.com/mods/485009) | Chainsaw Man |
 
 ## Bayonetta
 
