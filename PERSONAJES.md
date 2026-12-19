@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 455 skins en 59 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 487 skins en 63 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -40,7 +40,7 @@ Qué hay en cada traje de cada personaje. 455 skins en 59 de los 86 personajes.
 | [Mewtwo](#mewtwo) | 8/8 | Completo |
 | [Roy](#roy) | 8/8 | Completo |
 | [Chrom](#chrom) | 8/8 | Completo |
-| [Mr. Game & Watch](#mr-game--watch) | 0/8 | Sin modificar |
+| [Mr. Game & Watch](#mr-game--watch) | 8/8 | Completo |
 | [Meta Knight](#meta-knight) | 8/8 | Completo |
 | [Pit](#pit) | 0/8 | Sin modificar |
 | [Dark Pit](#dark-pit) | 0/8 | Sin modificar |
@@ -56,7 +56,7 @@ Qué hay en cada traje de cada personaje. 455 skins en 59 de los 86 personajes.
 | [Olimar](#olimar) | 0/8 | Sin modificar |
 | [Lucario](#lucario) | 8/8 | Completo |
 | [R.O.B.](#rob) | 0/8 | Sin modificar |
-| [Toon Link](#toon-link) | 0/8 | Sin modificar |
+| [Toon Link](#toon-link) | 8/8 | Completo |
 | [Wolf](#wolf) | 8/8 | Completo |
 | [Villager](#villager) | 8/8 | Completo |
 | [Mega Man](#mega-man) | 8/8 | Completo |
@@ -78,12 +78,12 @@ Qué hay en cada traje de cada personaje. 455 skins en 59 de los 86 personajes.
 | [Cloud](#cloud) | 8/8 + 8 extra | Completo |
 | [Corrin](#corrin) | 0/8 | Sin modificar |
 | [Bayonetta](#bayonetta) | 0/8 | Sin modificar |
-| [Inkling](#inkling) | 0/8 | Sin modificar |
+| [Inkling](#inkling) | 8/8 | Completo |
 | [Ridley](#ridley) | 8/8 | Completo |
 | [Simon](#simon) | 0/8 | Sin modificar |
 | [Richter](#richter) | 8/8 | Completo |
 | [King K. Rool](#king-k-rool) | 8/8 | Completo |
-| [Isabelle](#isabelle) | 0/8 | Sin modificar |
+| [Isabelle](#isabelle) | 8/8 | Completo |
 | [Incineroar](#incineroar) | 8/8 | Completo |
 | [Piranha Plant](#piranha-plant) | 0/8 | Sin modificar |
 | [Joker](#joker) | 8/8 | Completo |
@@ -462,7 +462,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Mr. Game & Watch
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [AOL Guy Mr. Game & Watch](https://gamebanana.com/mods/378191) | Meme de internet (AOL) |
+| c01 | [Ms. Game & Watch](https://gamebanana.com/mods/491494) | Game & Watch |
+| c02 | [Arcade Floor Game & Watch](https://gamebanana.com/mods/174965) | Meme de internet |
+| c03 | [W E E G E E](https://gamebanana.com/mods/456701) | Meme de internet (Weegee) |
+| c04 | [Porygon-Z over Mr. Game and Watch](https://gamebanana.com/mods/532853) | Pokémon |
+| c05 | [Mr. Baked and Bean](https://gamebanana.com/mods/174966) | Meme de internet |
+| c06 | [Bus Seat Game & Watch](https://gamebanana.com/mods/378516) | Meme de internet |
+| c07 | [Valve's Missing Textures Mr.G&W](https://gamebanana.com/mods/471765) | Meme de internet (Valve) |
 
 ## Meta Knight
 
@@ -616,7 +625,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Toon Link
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Wind-Waker Art Style Toon Link](https://gamebanana.com/mods/407438) | Zelda: The Wind Waker |
+| c01 | [Royal Engineer Toon Link](https://gamebanana.com/mods/174415) | Zelda: Spirit Tracks |
+| c02 | [Tetra](https://gamebanana.com/mods/366757) | Zelda: The Wind Waker |
+| c03 | [Scrooge Mcduck](https://gamebanana.com/mods/583403) | Patoaventuras (Tío Gilito) |
+| c04 | [Anya Forger ToonLink](https://gamebanana.com/mods/411430) | Spy x Family |
+| c05 | [Basil from OMORI](https://gamebanana.com/mods/377211) | Omori |
+| c06 | [LEGO Yoda (LEGO Star Wars)](https://gamebanana.com/mods/365249) | LEGO Star Wars |
+| c07 | [Megumin Toon Link](https://gamebanana.com/mods/174413) | KonoSuba |
 
 ## Wolf
 
@@ -811,7 +829,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Inkling
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [SMG4 Human Meggy](https://gamebanana.com/mods/473884) | SMG4 (YouTube) |
+| c01 | [Arale Inkling](https://gamebanana.com/mods/504828) | Dr. Slump |
+| c02 | [Squid Girl Inkling](https://gamebanana.com/mods/369955) | Ika Musume (Squid Girl) |
+| c03 | [Marie](https://gamebanana.com/mods/175541) | Splatoon |
+| c04 | [Pearl over Inkling](https://gamebanana.com/mods/450939) | Splatoon 2 |
+| c05 | [Aubrey inspired Inkling](https://gamebanana.com/mods/352957) | Omori |
+| c06 | [Callie](https://gamebanana.com/mods/175538) | Splatoon |
+| c07 | [Bendy](https://gamebanana.com/mods/400150) | Bendy and the Ink Machine |
 
 ## Ridley
 
@@ -858,7 +885,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Isabelle
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [K.K. Slider](https://gamebanana.com/mods/292803) | Animal Crossing |
+| c01 | [Makima over Isabelle](https://gamebanana.com/mods/430973) | Chainsaw Man |
+| c02 | [Blathers](https://gamebanana.com/mods/614058) | Animal Crossing |
+| c03 | [Peanuts | Snoopy over Isabelle](https://gamebanana.com/mods/495080) | Peanuts (Carlitos y Snoopy) |
+| c04 | [Marin from Link's Awakening](https://gamebanana.com/mods/304314) | Zelda: Link's Awakening |
+| c05 | [Tom Nook](https://gamebanana.com/mods/317003) | Animal Crossing |
+| c06 | [Doom Isabelle](https://gamebanana.com/mods/395833) | Meme de internet (Doom) |
+| c07 | [Neco Arc](https://gamebanana.com/mods/331219) | Meme de internet (Tsukihime) |
 
 ## Incineroar
 

@@ -1,6 +1,6 @@
 # Lista de skins
 
-455 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+487 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -323,6 +323,19 @@
 | c06 | [Great Knight Chrom](https://gamebanana.com/mods/467270) | Fire Emblem Awakening |
 | c07 | [TMS Chrom (Great Lord)](https://gamebanana.com/mods/478272) | Tokyo Mirage Sessions #FE |
 
+## Mr. Game & Watch
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [AOL Guy Mr. Game & Watch](https://gamebanana.com/mods/378191) | Meme de internet (AOL) |
+| c01 | [Ms. Game & Watch](https://gamebanana.com/mods/491494) | Game & Watch |
+| c02 | [Arcade Floor Game & Watch](https://gamebanana.com/mods/174965) | Meme de internet |
+| c03 | [W E E G E E](https://gamebanana.com/mods/456701) | Meme de internet (Weegee) |
+| c04 | [Porygon-Z over Mr. Game and Watch](https://gamebanana.com/mods/532853) | Pokémon |
+| c05 | [Mr. Baked and Bean](https://gamebanana.com/mods/174966) | Meme de internet |
+| c06 | [Bus Seat Game & Watch](https://gamebanana.com/mods/378516) | Meme de internet |
+| c07 | [Valve's Missing Textures Mr.G&W](https://gamebanana.com/mods/471765) | Meme de internet (Valve) |
+
 ## Meta Knight
 
 | Traje | Skin | Saga |
@@ -451,6 +464,19 @@
 | c05 | [Mega Lucario](https://gamebanana.com/mods/497848) | Pokémon |
 | c06 | [Ori](https://gamebanana.com/mods/395506) | Ori and the Blind Forest |
 | c07 | [Aaron's Lucario](https://gamebanana.com/mods/421116) | Pokémon: Lucario y el misterio de Mew |
+
+## Toon Link
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Wind-Waker Art Style Toon Link](https://gamebanana.com/mods/407438) | Zelda: The Wind Waker |
+| c01 | [Royal Engineer Toon Link](https://gamebanana.com/mods/174415) | Zelda: Spirit Tracks |
+| c02 | [Tetra](https://gamebanana.com/mods/366757) | Zelda: The Wind Waker |
+| c03 | [Scrooge Mcduck](https://gamebanana.com/mods/583403) | Patoaventuras (Tío Gilito) |
+| c04 | [Anya Forger ToonLink](https://gamebanana.com/mods/411430) | Spy x Family |
+| c05 | [Basil from OMORI](https://gamebanana.com/mods/377211) | Omori |
+| c06 | [LEGO Yoda (LEGO Star Wars)](https://gamebanana.com/mods/365249) | LEGO Star Wars |
+| c07 | [Megumin Toon Link](https://gamebanana.com/mods/174413) | KonoSuba |
 
 ## Wolf
 
@@ -587,6 +613,19 @@
 | c06,c07 | [Zack Fair, 1st & 2nd Class (+Echo Fighter Option)](https://gamebanana.com/mods/439447) | Final Fantasy VII |
 | c08-c15 (slots extra) | [Kingdom Hearts Cloud (KH1&2 Designs Smash Styled)](https://gamebanana.com/mods/175343) | Kingdom Hearts |
 
+## Inkling
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [SMG4 Human Meggy](https://gamebanana.com/mods/473884) | SMG4 (YouTube) |
+| c01 | [Arale Inkling](https://gamebanana.com/mods/504828) | Dr. Slump |
+| c02 | [Squid Girl Inkling](https://gamebanana.com/mods/369955) | Ika Musume (Squid Girl) |
+| c03 | [Marie](https://gamebanana.com/mods/175541) | Splatoon |
+| c04 | [Pearl over Inkling](https://gamebanana.com/mods/450939) | Splatoon 2 |
+| c05 | [Aubrey inspired Inkling](https://gamebanana.com/mods/352957) | Omori |
+| c06 | [Callie](https://gamebanana.com/mods/175538) | Splatoon |
+| c07 | [Bendy](https://gamebanana.com/mods/400150) | Bendy and the Ink Machine |
+
 ## Ridley
 
 | Traje | Skin | Saga |
@@ -622,6 +661,19 @@
 | c02 | [The Peter Griffin Pack](https://gamebanana.com/mods/368223) | Padre de familia |
 | c04 | [Master Kohga](https://gamebanana.com/mods/457786) | Zelda: Breath of the Wild |
 | c06 | [PS1 Hagrid](https://gamebanana.com/mods/364899) | Meme de internet (Harry Potter PS1) |
+
+## Isabelle
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [K.K. Slider](https://gamebanana.com/mods/292803) | Animal Crossing |
+| c01 | [Makima over Isabelle](https://gamebanana.com/mods/430973) | Chainsaw Man |
+| c02 | [Blathers](https://gamebanana.com/mods/614058) | Animal Crossing |
+| c03 | [Peanuts | Snoopy over Isabelle](https://gamebanana.com/mods/495080) | Peanuts (Carlitos y Snoopy) |
+| c04 | [Marin from Link's Awakening](https://gamebanana.com/mods/304314) | Zelda: Link's Awakening |
+| c05 | [Tom Nook](https://gamebanana.com/mods/317003) | Animal Crossing |
+| c06 | [Doom Isabelle](https://gamebanana.com/mods/395833) | Meme de internet (Doom) |
+| c07 | [Neco Arc](https://gamebanana.com/mods/331219) | Meme de internet (Tsukihime) |
 
 ## Incineroar
 
