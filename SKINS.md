@@ -1,6 +1,6 @@
 # Lista de skins
 
-487 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+511 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -274,6 +274,19 @@
 | c05 | [Pegasus Knight Lucina](https://gamebanana.com/mods/503190) | Fire Emblem |
 | c06 | [Masked Lucina](https://gamebanana.com/mods/174927) | Fire Emblem Awakening |
 | c07 | [FEW Lucina (Bride)](https://gamebanana.com/mods/357658) | Fire Emblem Warriors |
+
+## Young Link
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Shovel Knight](https://gamebanana.com/mods/174387) | Shovel Knight |
+| c01 | [Kafei over Young Link](https://gamebanana.com/mods/574838) | Zelda: Majora's Mask |
+| c02 | [Link (Majora's Mask)](https://gamebanana.com/mods/443079) | Zelda: Majora's Mask |
+| c03 | [Saria over Young Link](https://gamebanana.com/mods/433616) | Zelda: Ocarina of Time |
+| c04 | [Young Link to the Past](https://gamebanana.com/mods/174385) | Zelda: A Link to the Past |
+| c05 | [Gromit](https://gamebanana.com/mods/404795) | Wallace y Gromit |
+| c06 | [Dreamworks | Master Oogway over Young Link](https://gamebanana.com/mods/503276) | Kung Fu Panda |
+| c07 | [Monster Energy can for Young Link](https://gamebanana.com/mods/391748) | Meme de internet (Monster Energy) |
 
 ## Ganondorf
 
@@ -561,6 +574,19 @@
 | c06 | [The Dealer (Buckshot Roulette)](https://gamebanana.com/mods/520149) | Buckshot Roulette |
 | c07 | [Jimbo](https://gamebanana.com/mods/629403) | Balatro |
 
+## Shulk
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Beat](https://gamebanana.com/mods/472814) | Jet Set Radio |
+| c01 | [Xenoblade DE: Shulk](https://gamebanana.com/mods/175147) | Xenoblade Chronicles: Definitive Edition |
+| c02 | [Luigi over Shulk](https://gamebanana.com/mods/353129) | Meme de internet |
+| c03 | [Alvis (XC3)](https://gamebanana.com/mods/448619) | Xenoblade Chronicles 3 |
+| c04 | [Rex](https://gamebanana.com/mods/175148) | Xenoblade Chronicles 2 |
+| c05 | [Noah](https://gamebanana.com/mods/403338) | Xenoblade Chronicles 3 |
+| c06 | [Moe Szyslak (Request)](https://gamebanana.com/mods/455604) | Los Simpson |
+| c07 | [Demi-fiend (Shin Megami Tensei 3) as Shulk](https://gamebanana.com/mods/175145) | Shin Megami Tensei III |
+
 ## Bowser Jr.
 
 | Traje | Skin | Saga |
@@ -687,6 +713,19 @@
 | c05 | [The Rock](https://gamebanana.com/mods/394593) | Dwayne Johnson (The Rock) |
 | c06 | [Tigger](https://gamebanana.com/mods/349779) | Winnie the Pooh |
 | c07 | [Machamp](https://gamebanana.com/mods/473909) | Pokémon |
+
+## Piranha Plant
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Chain Chomp Sharpens Up!](https://gamebanana.com/mods/175626) | Super Mario |
+| c01 | [Ridley Plant](https://gamebanana.com/mods/456648) | Meme de internet |
+| c02 | [Piranha Sans](https://gamebanana.com/mods/665410) | Meme de internet (Undertale) |
+| c03 | [Proto Piranha (Super Mario Sunshine)](https://gamebanana.com/mods/490652) | Super Mario Sunshine |
+| c04 | [Flowey the Flower](https://gamebanana.com/mods/175625) | Undertale |
+| c05 | [Piranhamike Plantski (Cursed)](https://gamebanana.com/mods/373697) | Meme de internet |
+| c06 | [Chomper](https://gamebanana.com/mods/391738) | Plants vs. Zombies |
+| c07 | [Petey Piranha Plant](https://gamebanana.com/mods/390689) | Super Mario Sunshine |
 
 ## Joker
 

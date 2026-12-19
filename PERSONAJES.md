@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 487 skins en 63 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 511 skins en 66 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -35,7 +35,7 @@ Qué hay en cada traje de cada personaje. 487 skins en 63 de los 86 personajes.
 | [Falco](#falco) | 8/8 | Completo |
 | [Marth](#marth) | 8/8 | Completo |
 | [Lucina](#lucina) | 8/8 | Completo |
-| [Young Link](#young-link) | 0/8 | Sin modificar |
+| [Young Link](#young-link) | 8/8 | Completo |
 | [Ganondorf](#ganondorf) | 8/8 | Completo |
 | [Mewtwo](#mewtwo) | 8/8 | Completo |
 | [Roy](#roy) | 8/8 | Completo |
@@ -70,7 +70,7 @@ Qué hay en cada traje de cada personaje. 487 skins en 63 de los 86 personajes.
 | [Palutena](#palutena) | 0/8 | Sin modificar |
 | [Pac-Man](#pac-man) | 8/8 | Completo |
 | [Robin](#robin) | 0/8 | Sin modificar |
-| [Shulk](#shulk) | 0/8 | Sin modificar |
+| [Shulk](#shulk) | 8/8 | Completo |
 | [Bowser Jr.](#bowser-jr) | 8/8 | Completo |
 | [Duck Hunt](#duck-hunt) | 0/8 | Sin modificar |
 | [Ryu](#ryu) | 8/8 | Completo |
@@ -85,7 +85,7 @@ Qué hay en cada traje de cada personaje. 487 skins en 63 de los 86 personajes.
 | [King K. Rool](#king-k-rool) | 8/8 | Completo |
 | [Isabelle](#isabelle) | 8/8 | Completo |
 | [Incineroar](#incineroar) | 8/8 | Completo |
-| [Piranha Plant](#piranha-plant) | 0/8 | Sin modificar |
+| [Piranha Plant](#piranha-plant) | 8/8 | Completo |
 | [Joker](#joker) | 8/8 | Completo |
 | [Hero](#hero) | 8/8 | Completo |
 | [Banjo & Kazooie](#banjo--kazooie) | 0/8 | Sin modificar |
@@ -406,7 +406,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Young Link
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Shovel Knight](https://gamebanana.com/mods/174387) | Shovel Knight |
+| c01 | [Kafei over Young Link](https://gamebanana.com/mods/574838) | Zelda: Majora's Mask |
+| c02 | [Link (Majora's Mask)](https://gamebanana.com/mods/443079) | Zelda: Majora's Mask |
+| c03 | [Saria over Young Link](https://gamebanana.com/mods/433616) | Zelda: Ocarina of Time |
+| c04 | [Young Link to the Past](https://gamebanana.com/mods/174385) | Zelda: A Link to the Past |
+| c05 | [Gromit](https://gamebanana.com/mods/404795) | Wallace y Gromit |
+| c06 | [Dreamworks | Master Oogway over Young Link](https://gamebanana.com/mods/503276) | Kung Fu Panda |
+| c07 | [Monster Energy can for Young Link](https://gamebanana.com/mods/391748) | Meme de internet (Monster Energy) |
 
 ## Ganondorf
 
@@ -753,7 +762,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Shulk
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Beat](https://gamebanana.com/mods/472814) | Jet Set Radio |
+| c01 | [Xenoblade DE: Shulk](https://gamebanana.com/mods/175147) | Xenoblade Chronicles: Definitive Edition |
+| c02 | [Luigi over Shulk](https://gamebanana.com/mods/353129) | Meme de internet |
+| c03 | [Alvis (XC3)](https://gamebanana.com/mods/448619) | Xenoblade Chronicles 3 |
+| c04 | [Rex](https://gamebanana.com/mods/175148) | Xenoblade Chronicles 2 |
+| c05 | [Noah](https://gamebanana.com/mods/403338) | Xenoblade Chronicles 3 |
+| c06 | [Moe Szyslak (Request)](https://gamebanana.com/mods/455604) | Los Simpson |
+| c07 | [Demi-fiend (Shin Megami Tensei 3) as Shulk](https://gamebanana.com/mods/175145) | Shin Megami Tensei III |
 
 ## Bowser Jr.
 
@@ -911,7 +929,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Piranha Plant
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Chain Chomp Sharpens Up!](https://gamebanana.com/mods/175626) | Super Mario |
+| c01 | [Ridley Plant](https://gamebanana.com/mods/456648) | Meme de internet |
+| c02 | [Piranha Sans](https://gamebanana.com/mods/665410) | Meme de internet (Undertale) |
+| c03 | [Proto Piranha (Super Mario Sunshine)](https://gamebanana.com/mods/490652) | Super Mario Sunshine |
+| c04 | [Flowey the Flower](https://gamebanana.com/mods/175625) | Undertale |
+| c05 | [Piranhamike Plantski (Cursed)](https://gamebanana.com/mods/373697) | Meme de internet |
+| c06 | [Chomper](https://gamebanana.com/mods/391738) | Plants vs. Zombies |
+| c07 | [Petey Piranha Plant](https://gamebanana.com/mods/390689) | Super Mario Sunshine |
 
 ## Joker
 
