@@ -1,6 +1,6 @@
 # Lista de skins
 
-678 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+654 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -684,45 +684,6 @@
 | c05 | [Inteleon](https://gamebanana.com/mods/376496) | Pokémon |
 | c06 | [Genji Shimada](https://gamebanana.com/mods/357126) | Overwatch |
 | c07 | [Squidward Tentacles](https://gamebanana.com/mods/369035) | Bob Esponja |
-
-## Mii Brawler
-
-| Traje | Skin | Saga |
-|---|---|---|
-| c00 | [Fall Guy Deluxe Mii Costume](https://gamebanana.com/mods/326093) | Fall Guys |
-| c01 | [Madeline (Celeste)](https://gamebanana.com/mods/420059) | Celeste |
-| c02 | [Pomni (The Amazing Digital Circus) Mii Costume](https://gamebanana.com/mods/517642) | The Amazing Digital Circus |
-| c03 | [Mortal Kombat | Sub Zero over Mii Brawler](https://gamebanana.com/mods/523998) | Mortal Kombat |
-| c04 | [456 - Brawler](https://gamebanana.com/mods/567369) | El juego del calamar |
-| c05 | [Waluigi Mii Outfit](https://gamebanana.com/mods/631222) | Super Mario |
-| c06 | [King (The Owl House) Mii Costume](https://gamebanana.com/mods/380215) | The Owl House |
-| c07 | [Conan + Detective Boys Pack](https://gamebanana.com/mods/438795) | Detective Conan |
-
-## Mii Swordfighter
-
-| Traje | Skin | Saga |
-|---|---|---|
-| c00 | [The Knight (Hollow Knight) Deluxe Mii Costume](https://gamebanana.com/mods/329304) | Hollow Knight |
-| c01 | [Goemon Deluxe Mii Costume](https://gamebanana.com/mods/175390) | Goemon (Konami) |
-| c02 | [Arthur Deluxe Mii Costume](https://gamebanana.com/mods/361992) | Ghosts 'n Goblins |
-| c03 | [Professor Layton Mii Outfit](https://gamebanana.com/mods/638053) | Profesor Layton |
-| c04 | [Jacket (Hotline Miami) Deluxe Mii Costume](https://gamebanana.com/mods/342781) | Hotline Miami |
-| c05 | [Flint Mii Costume](https://gamebanana.com/mods/307098) | MOTHER 3 |
-| c06 | [Takamaru](https://gamebanana.com/mods/360743) | The Mysterious Murasame Castle |
-| c07 | [Gilius Thunderhead Mii Swordfighter](https://gamebanana.com/mods/683916) | Golden Axe |
-
-## Mii Gunner
-
-| Traje | Skin | Saga |
-|---|---|---|
-| c00 | [Geno Deluxe Mii Costume](https://gamebanana.com/mods/175400) | Super Mario RPG |
-| c01 | [Mugman Mii Costume (with Own Slot)](https://gamebanana.com/mods/175399) | Cuphead |
-| c02 | [Quote & Curly (Cave Story) Deluxe Mii Costumes](https://gamebanana.com/mods/330431) | Cave Story |
-| c03 | [Doomslayer Mii Costume Recolors (MK III)](https://gamebanana.com/mods/431243) | DOOM |
-| c04 | [Jazz & Spaz Jackrabbit (Deluxe Mii)](https://gamebanana.com/mods/509186) | Jazz Jackrabbit |
-| c05 | [Marco Rossi (Metal Slug) Deluxe Mii](https://gamebanana.com/mods/509652) | Metal Slug |
-| c06 | [Squid Game's Guards - Gunner](https://gamebanana.com/mods/567372) | El juego del calamar |
-| c07 | [Doraemon Mii Costume](https://gamebanana.com/mods/603499) | Doraemon |
 
 ## Palutena
 
