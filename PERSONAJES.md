@@ -1,6 +1,6 @@
 # Personajes y trajes del modpack
 
-Qué hay en cada traje de cada personaje. 511 skins en 66 de los 86 personajes.
+Qué hay en cada traje de cada personaje. 543 skins en 70 de los 86 personajes.
 
 - **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
@@ -53,7 +53,7 @@ Qué hay en cada traje de cada personaje. 511 skins en 66 de los 86 personajes.
 | [Lucas](#lucas) | 8/8 | Completo |
 | [Sonic](#sonic) | 8/8 | Completo |
 | [King Dedede](#king-dedede) | 8/8 | Completo |
-| [Olimar](#olimar) | 0/8 | Sin modificar |
+| [Olimar](#olimar) | 8/8 | Completo |
 | [Lucario](#lucario) | 8/8 | Completo |
 | [R.O.B.](#rob) | 0/8 | Sin modificar |
 | [Toon Link](#toon-link) | 8/8 | Completo |
@@ -72,7 +72,7 @@ Qué hay en cada traje de cada personaje. 511 skins en 66 de los 86 personajes.
 | [Robin](#robin) | 0/8 | Sin modificar |
 | [Shulk](#shulk) | 8/8 | Completo |
 | [Bowser Jr.](#bowser-jr) | 8/8 | Completo |
-| [Duck Hunt](#duck-hunt) | 0/8 | Sin modificar |
+| [Duck Hunt](#duck-hunt) | 8/8 | Completo |
 | [Ryu](#ryu) | 8/8 | Completo |
 | [Ken](#ken) | 8/8 | Completo |
 | [Cloud](#cloud) | 8/8 + 8 extra | Completo |
@@ -88,10 +88,10 @@ Qué hay en cada traje de cada personaje. 511 skins en 66 de los 86 personajes.
 | [Piranha Plant](#piranha-plant) | 8/8 | Completo |
 | [Joker](#joker) | 8/8 | Completo |
 | [Hero](#hero) | 8/8 | Completo |
-| [Banjo & Kazooie](#banjo--kazooie) | 0/8 | Sin modificar |
+| [Banjo & Kazooie](#banjo--kazooie) | 8/8 | Completo |
 | [Terry](#terry) | 8/8 | Completo |
 | [Byleth](#byleth) | 8/8 | Completo |
-| [Min Min](#min-min) | 0/8 | Sin modificar |
+| [Min Min](#min-min) | 8/8 | Completo |
 | [Steve](#steve) | 8/8 | Completo |
 | [Sephiroth](#sephiroth) | 8/8 + 2 extra | Completo |
 | [Pyra / Mythra](#pyra--mythra) | 8/8 | Completo |
@@ -613,7 +613,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Olimar
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Spinda over Olimar](https://gamebanana.com/mods/397009) | Pokémon |
+| c01 | [Olisaw (Jigsaw Olimar)](https://gamebanana.com/mods/516318) | Meme de internet (Saw) |
+| c02 | [The President](https://gamebanana.com/mods/381380) | Pikmin 4 |
+| c03 | [Louie](https://gamebanana.com/mods/381381) | Pikmin 2 |
+| c04 | [Dexter](https://gamebanana.com/mods/439633) | El laboratorio de Dexter |
+| c05 | [Captain Charlie](https://gamebanana.com/mods/381383) | Pikmin 3 |
+| c06 | [Brittany](https://gamebanana.com/mods/381384) | Pikmin 3 |
+| c07 | [Professor E. Gadd](https://gamebanana.com/mods/373521) | Luigi's Mansion |
 
 ## Lucario
 
@@ -788,7 +797,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Duck Hunt
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Rush - The Goodest Boy!](https://gamebanana.com/mods/474326) | Mega Man |
+| c01 | [Wii Dog (Wii Sports Resort)](https://gamebanana.com/mods/419817) | Wii Sports Resort |
+| c02 | [Pilgor & Goose over DuckHunt](https://gamebanana.com/mods/716333) | Goat Simulator / Untitled Goose Game |
+| c03 | [Spyro (Enter the Dragonfly)](https://gamebanana.com/mods/545853) | Spyro |
+| c04 | [Blues Clues](https://gamebanana.com/mods/651344) | Las pistas de Blue |
+| c05 | [Frogger](https://gamebanana.com/mods/678792) | Frogger |
+| c06 | [Scooby Doo DuckHunt Recolor](https://gamebanana.com/mods/423731) | Scooby-Doo |
+| c07 | [Wishbone](https://gamebanana.com/mods/650300) | Wishbone |
 
 ## Ryu
 
@@ -968,7 +986,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Banjo & Kazooie
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Sam & Max](https://gamebanana.com/mods/387492) | Sam & Max |
+| c01 | [N64 Banjo & Kazooie](https://gamebanana.com/mods/175752) | Banjo-Kazooie (N64) |
+| c02 | [Tuxedo Banjo & Kazooie](https://gamebanana.com/mods/175747) | Banjo-Kazooie |
+| c03 | [Wile E. Coyote & Roadrunner](https://gamebanana.com/mods/528327) | Looney Tunes |
+| c04 | [Disney | Timon and Pumbaa over Banjo and Kazooie](https://gamebanana.com/mods/600970) | El Rey León |
+| c05 | [Banjo And Kazooie (Cowboy Style)](https://gamebanana.com/mods/514151) | Banjo-Kazooie |
+| c06 | [Ursaring & Ho-Oh over Banjo & Kazooie](https://gamebanana.com/mods/429861) | Pokémon |
+| c07 | [Yooka-Laylee Banjo & Kazooie](https://gamebanana.com/mods/175739) | Yooka-Laylee |
 
 ## Terry
 
@@ -998,7 +1025,16 @@ Sin skins todavía: los 8 trajes son los originales.
 
 ## Min Min
 
-Sin skins todavía: los 8 trajes son los originales.
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Lola Pop (ARMS)](https://gamebanana.com/mods/377079) | ARMS |
+| c01 | [Lanky Kong (Over Min Min)](https://gamebanana.com/mods/451039) | Donkey Kong 64 |
+| c02 | [Elastigirl (The Incredibles)](https://gamebanana.com/mods/545625) | Los Increíbles |
+| c03 | [Twintelle (ARMS)](https://gamebanana.com/mods/392812) | ARMS |
+| c04 | [Queen Sectonia over Min-Min](https://gamebanana.com/mods/684270) | Kirby: Triple Deluxe |
+| c05 | [Spinel over Min Min](https://gamebanana.com/mods/431668) | Steven Universe |
+| c06 | [Spring Man](https://gamebanana.com/mods/363570) | ARMS |
+| c07 | [Mechanica (ARMS)](https://gamebanana.com/mods/461603) | ARMS |
 
 ## Steve
 

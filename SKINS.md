@@ -1,6 +1,6 @@
 # Lista de skins
 
-511 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
+543 skins de GameBanana, por personaje. Todo el mérito es de sus autores: cada nombre enlaza a la página del mod.
 
 ## Mario
 
@@ -465,6 +465,19 @@
 | c06 | [REAL Kirby Discovery/Forgotten Land Dedede](https://gamebanana.com/mods/369446) | Kirby y la Tierra Olvidada |
 | c07 | [Club Penguin](https://gamebanana.com/mods/454908) | Club Penguin |
 
+## Olimar
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Spinda over Olimar](https://gamebanana.com/mods/397009) | Pokémon |
+| c01 | [Olisaw (Jigsaw Olimar)](https://gamebanana.com/mods/516318) | Meme de internet (Saw) |
+| c02 | [The President](https://gamebanana.com/mods/381380) | Pikmin 4 |
+| c03 | [Louie](https://gamebanana.com/mods/381381) | Pikmin 2 |
+| c04 | [Dexter](https://gamebanana.com/mods/439633) | El laboratorio de Dexter |
+| c05 | [Captain Charlie](https://gamebanana.com/mods/381383) | Pikmin 3 |
+| c06 | [Brittany](https://gamebanana.com/mods/381384) | Pikmin 3 |
+| c07 | [Professor E. Gadd](https://gamebanana.com/mods/373521) | Luigi's Mansion |
+
 ## Lucario
 
 | Traje | Skin | Saga |
@@ -599,6 +612,19 @@
 | c05 | [Big Mouth Koopa - Morton from TAOSMB3](https://gamebanana.com/mods/394244) | The Adventures of Super Mario Bros. 3 |
 | c06 | [Imp (PvZ)](https://gamebanana.com/mods/314560) | Plants vs. Zombies |
 | c07 | [Dr. Zomboss](https://gamebanana.com/mods/469280) | Plants vs. Zombies |
+
+## Duck Hunt
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Rush - The Goodest Boy!](https://gamebanana.com/mods/474326) | Mega Man |
+| c01 | [Wii Dog (Wii Sports Resort)](https://gamebanana.com/mods/419817) | Wii Sports Resort |
+| c02 | [Pilgor & Goose over DuckHunt](https://gamebanana.com/mods/716333) | Goat Simulator / Untitled Goose Game |
+| c03 | [Spyro (Enter the Dragonfly)](https://gamebanana.com/mods/545853) | Spyro |
+| c04 | [Blues Clues](https://gamebanana.com/mods/651344) | Las pistas de Blue |
+| c05 | [Frogger](https://gamebanana.com/mods/678792) | Frogger |
+| c06 | [Scooby Doo DuckHunt Recolor](https://gamebanana.com/mods/423731) | Scooby-Doo |
+| c07 | [Wishbone](https://gamebanana.com/mods/650300) | Wishbone |
 
 ## Ryu
 
@@ -752,6 +778,19 @@
 | c06 | [Armored Heroes](https://gamebanana.com/mods/369414) | Dragon Quest |
 | c07 | [Ichiban Kasuga](https://gamebanana.com/mods/374203) | Yakuza: Like a Dragon |
 
+## Banjo & Kazooie
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Sam & Max](https://gamebanana.com/mods/387492) | Sam & Max |
+| c01 | [N64 Banjo & Kazooie](https://gamebanana.com/mods/175752) | Banjo-Kazooie (N64) |
+| c02 | [Tuxedo Banjo & Kazooie](https://gamebanana.com/mods/175747) | Banjo-Kazooie |
+| c03 | [Wile E. Coyote & Roadrunner](https://gamebanana.com/mods/528327) | Looney Tunes |
+| c04 | [Disney | Timon and Pumbaa over Banjo and Kazooie](https://gamebanana.com/mods/600970) | El Rey León |
+| c05 | [Banjo And Kazooie (Cowboy Style)](https://gamebanana.com/mods/514151) | Banjo-Kazooie |
+| c06 | [Ursaring & Ho-Oh over Banjo & Kazooie](https://gamebanana.com/mods/429861) | Pokémon |
+| c07 | [Yooka-Laylee Banjo & Kazooie](https://gamebanana.com/mods/175739) | Yooka-Laylee |
+
 ## Terry
 
 | Traje | Skin | Saga |
@@ -777,6 +816,19 @@
 | c05 | [Noir - Persona 5 Royal](https://gamebanana.com/mods/318216) | Persona 5 Royal |
 | c06 | [May (Guilty Gear Strive)](https://gamebanana.com/mods/409095) | Guilty Gear Strive |
 | c07 | [Sothis Regalia Byleth](https://gamebanana.com/mods/402990) | Fire Emblem: Three Houses |
+
+## Min Min
+
+| Traje | Skin | Saga |
+|---|---|---|
+| c00 | [Lola Pop (ARMS)](https://gamebanana.com/mods/377079) | ARMS |
+| c01 | [Lanky Kong (Over Min Min)](https://gamebanana.com/mods/451039) | Donkey Kong 64 |
+| c02 | [Elastigirl (The Incredibles)](https://gamebanana.com/mods/545625) | Los Increíbles |
+| c03 | [Twintelle (ARMS)](https://gamebanana.com/mods/392812) | ARMS |
+| c04 | [Queen Sectonia over Min-Min](https://gamebanana.com/mods/684270) | Kirby: Triple Deluxe |
+| c05 | [Spinel over Min Min](https://gamebanana.com/mods/431668) | Steven Universe |
+| c06 | [Spring Man](https://gamebanana.com/mods/363570) | ARMS |
+| c07 | [Mechanica (ARMS)](https://gamebanana.com/mods/461603) | ARMS |
 
 ## Steve
 
