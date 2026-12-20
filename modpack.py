@@ -377,17 +377,66 @@ def fill_from_vanilla(tree, folder, fighter, old, new):
         if not m_ or "model.numdlb" not in [f.lower() for f in files]:
             continue
         have = {f.lower() for f in files}
-        for name in VANILLA_PARTS:
-            if name in have:
-                continue
+        src = m_.group(1).lower() + old + "/"
+
+        def put(name):
             arc = open_arc(tree)
             if arc is None:
                 return None
-            data = arc.get(m_.group(1).lower() + old + "/" + name)
+            data = arc.get(src + name)
             if data:
                 with open(os.path.join(dp, name), "wb") as f:
                     f.write(data)
-                k += 1
+                have.add(name)
+                return 1
+            return 0
+        for name in VANILLA_PARTS:
+            if name not in have:
+                r = put(name)
+                if r is None:
+                    return None
+                k += r
+        # Y las texturas que nombran los materiales y la skin no trae: las del traje original (en el nuevo
+        # pueden no estar, o ser de otro color; con Giorno el cuerpo salía negro).
+        mats = [f for f in os.listdir(dp) if f.lower().endswith(".numatb")]
+        for mat in mats:
+            with open(os.path.join(dp, mat), "rb") as f:
+                raw = f.read()
+            for t in sorted(set(re.findall(rb"[A-Za-z0-9_]+_(?:col|nor|prm|emi|gao|bake|ink|spec)[A-Za-z0-9_]*", raw))):
+                name = t.decode().lower() + ".nutexb"
+                if name not in have:
+                    r = put(name)
+                    if r is None:
+                        return None
+                    k += r
+    return k
+
+
+def repair_configs(folder):
+    """Arregla los config.json de ARCropolis que no son JSON válido (comas sueltas, falta la llave final): si no,
+    ARCropolis se salta el archivo entero. Devuelve cuántos ha arreglado."""
+    k = 0
+    for dp, _dirs, files in os.walk(folder):
+        if "config.json" not in files:
+            continue
+        path = os.path.join(dp, "config.json")
+        with open(path, encoding="utf-8-sig") as f:
+            text = f.read()
+        try:
+            json.loads(text)
+            continue
+        except ValueError:
+            pass
+        loose = re.sub(r",\s*([}\]])", r"\1", text)
+        for t in (loose, loose.rstrip() + "}"):
+            try:
+                cfg = json.loads(t)
+            except ValueError:
+                continue
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(cfg, f, ensure_ascii=False, indent=2)
+            k += 1
+            break
     return k
 
 
@@ -427,17 +476,21 @@ def apply_fixes(m, tree, data):
                 st["modpack_reslot"] = spec
                 st["modpack_namefix"] = spec
                 say(f"{e['title']}: movida de {old} a {new} ({k} archivos).")
-            if spec and st.get("modpack_vanilla") != spec:   # (también las movidas antes de que esto existiera)
+            if spec and e.get("vanilla", True) and st.get("modpack_vanilla") != spec + "+tex":   # (también las movidas antes de que esto existiera)
                 old, new = spec.split(">")
                 k = fill_from_vanilla(tree, folder, fighter, old, new)
                 if k is not None:
-                    st["modpack_vanilla"] = spec
+                    st["modpack_vanilla"] = spec + "+tex"
                 if k:
                     say(f"{e['title']}: puestos {k} archivos del modelo original de {old} (materiales, esqueleto).")
             if spec and st.get("modpack_namefix") != spec:   # (movidas antes de que esto existiera)
                 old, new = spec.split(">")
                 fix_name_patches(folder, old, new)
                 st["modpack_namefix"] = spec
+            if not st.get("modpack_cfgok"):
+                if repair_configs(folder):
+                    say(f"{e['title']}: arreglado su config.json (no era JSON válido).")
+                st["modpack_cfgok"] = True
             if st.get("modpack_fix") != FIX_VERSION:
                 gone = sanitize_folder(folder)
                 if gone:

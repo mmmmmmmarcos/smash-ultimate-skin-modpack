@@ -6022,9 +6022,10 @@
     "c00"
    ],
    "strip_paths": [
-    "sound/bank/fighter/se_rockman.nus3audio"
+    "sound/bank/fighter/se_rockman.nus3audio",
+    "item/metalblade"
    ],
-   "note": "El mod trae c00 y c03: el instalador deja solo c03 y quita los sonidos que cambiaba para todos los Mega Man"
+   "note": "El mod trae c00 y c03: el instalador deja solo c03 y quita los sonidos que cambiaba para todos los Mega Man; también quita su cuchilla metálica (el objeto lo cambia BTD6 Dart Monkey)."
   },
   {
    "name": "Mega Man 11",
@@ -6593,7 +6594,10 @@
    "franchise": "Spy x Family",
    "slots": "c04",
    "url": "https://gamebanana.com/mods/411430",
-   "tanda": 19
+   "tanda": 19,
+   "reslot": "c00>c04",
+   "vanilla": false,
+   "note": "Sus retratos vienen como _00 (pisaban a Wind Waker Toon Link): el instalador los pasa a _04, donde está su modelo."
   },
   {
    "name": "Basil from OMORI",
@@ -7711,7 +7715,7 @@
    "tanda": 22
   },
   {
-   "name": "Xander Corrin",
+   "name": "Xander Corrin - mod",
    "enabled": true,
    "title": "Xander Corrin",
    "gamebanana": 174944,
@@ -7721,7 +7725,8 @@
    "franchise": "Fire Emblem Fates",
    "slots": "c02",
    "url": "https://gamebanana.com/mods/174944",
-   "tanda": 22
+   "tanda": 22,
+   "note": "El archivo trae dos versiones: se enciende solo esta."
   },
   {
    "name": "Avatar Korra",
@@ -7855,7 +7860,7 @@
    "reslot": "c01>c03"
   },
   {
-   "name": "Zidane over Pit",
+   "name": "Zidane over Pit - Zidane over Pit - ENG",
    "enabled": true,
    "title": "Zidane over Pit",
    "gamebanana": 429175,
@@ -7866,7 +7871,8 @@
    "slots": "c04",
    "url": "https://gamebanana.com/mods/429175",
    "tanda": 22,
-   "reslot": "c00>c04"
+   "reslot": "c00>c04",
+   "note": "El archivo trae dos versiones: se enciende solo esta."
   },
   {
    "name": "Zoro",
@@ -8825,7 +8831,7 @@
    "note": "El mod trae c00 y c01: el instalador deja c01 y lo pasa a c05"
   },
   {
-   "name": "Wii Fit Trainer (Love is War: Chika Fujiwara)",
+   "name": "Wii Fit Trainer (Love is War_ Chika Fujiwara) - Wii Fit Trainer (LIW - Chika Fujiwara",
    "enabled": true,
    "title": "Wii Fit Trainer (Love is War: Chika Fujiwara)",
    "gamebanana": 534515,
@@ -8835,7 +8841,8 @@
    "franchise": "Kaguya-sama: Love is War",
    "slots": "c06",
    "url": "https://gamebanana.com/mods/534515",
-   "tanda": 23
+   "tanda": 23,
+   "note": "El archivo trae dos versiones: se enciende solo esta."
   },
   {
    "name": "Reckless Safety Notice Guy",
@@ -8934,7 +8941,7 @@
    "tanda": 23
   },
   {
-   "name": "Rosalina (Striker Charged)",
+   "name": "Rosalina (Striker Charged) - Rosalina (Striker Charged Ponytail)",
    "enabled": true,
    "title": "Rosalina (Striker Charged)",
    "gamebanana": 469858,
@@ -8944,7 +8951,8 @@
    "franchise": "Mario Strikers Charged",
    "slots": "c06",
    "url": "https://gamebanana.com/mods/469858",
-   "tanda": 23
+   "tanda": 23,
+   "note": "El archivo trae dos versiones: se enciende solo esta."
   },
   {
    "name": "Rosalina (Starry Night)",
