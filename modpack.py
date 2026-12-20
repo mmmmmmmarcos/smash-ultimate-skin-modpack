@@ -346,6 +346,51 @@ def write_names(folder, fighter, names):
 FIX_VERSION = "2"   # (súbelo si cambian estos arreglos, para que se repitan en lo ya instalado)
 
 
+VANILLA_PARTS = ("model.numatb", "model.nusktb", "model.nuhlpb", "model.xmb", "model.numshexb")
+
+
+_ARC = []
+
+
+def open_arc(tree, cfg=None):
+    """El data.arc del juego, abierto con el lector de OpenSmash (tools/arc.py), o None si no se puede."""
+    if not _ARC:
+        try:
+            sys.path.insert(0, os.path.join(tree.root, "tools"))
+            import arc as arc_mod
+            _ARC.append(arc_mod.Arc(cfg or os.path.join(tree.root, "dump", "modules", "romfs.cfg")))
+        except Exception as x:   # (sin el juego preparado o sin las librerías: se deja para la próxima vez)
+            say(f"No he podido abrir los archivos del juego ({x}).")
+            _ARC.append(None)
+    return _ARC[0]
+
+
+def fill_from_vanilla(tree, folder, fighter, old, new):
+    """Una skin que solo trae malla y texturas usa el resto del modelo (materiales, esqueleto...) del traje
+    original del juego. Al moverla de traje cogería los del nuevo, que en muchos luchadores es otro modelo
+    (Giorno de c03 a c06 en Joker: solo se veían los ojos). Copia esos archivos del traje de origen sacándolos
+    del data.arc. Devuelve cuántos ha puesto, o None si no ha podido leer el juego."""
+    k = 0
+    for dp, _dirs, files in os.walk(folder):
+        rel = os.path.relpath(dp, folder).replace("\\", "/")
+        m_ = re.fullmatch(r"(?i)(fighter/[^/]+/model/[^/]+/)" + new, rel)
+        if not m_ or "model.numdlb" not in [f.lower() for f in files]:
+            continue
+        have = {f.lower() for f in files}
+        for name in VANILLA_PARTS:
+            if name in have:
+                continue
+            arc = open_arc(tree)
+            if arc is None:
+                return None
+            data = arc.get(m_.group(1).lower() + old + "/" + name)
+            if data:
+                with open(os.path.join(dp, name), "wb") as f:
+                    f.write(data)
+                k += 1
+    return k
+
+
 def apply_fixes(m, tree, data):
     """Arreglos de después de instalar, una vez por skin (quedan anotados en mods.json):
     recortar trajes ("strip"), mover de traje ("reslot"), quitar sustituciones completas que rompen los
@@ -382,7 +427,14 @@ def apply_fixes(m, tree, data):
                 st["modpack_reslot"] = spec
                 st["modpack_namefix"] = spec
                 say(f"{e['title']}: movida de {old} a {new} ({k} archivos).")
-            elif spec and st.get("modpack_namefix") != spec:   # (movidas antes de que esto existiera)
+            if spec and st.get("modpack_vanilla") != spec:   # (también las movidas antes de que esto existiera)
+                old, new = spec.split(">")
+                k = fill_from_vanilla(tree, folder, fighter, old, new)
+                if k is not None:
+                    st["modpack_vanilla"] = spec
+                if k:
+                    say(f"{e['title']}: puestos {k} archivos del modelo original de {old} (materiales, esqueleto).")
+            if spec and st.get("modpack_namefix") != spec:   # (movidas antes de que esto existiera)
                 old, new = spec.split(">")
                 fix_name_patches(folder, old, new)
                 st["modpack_namefix"] = spec
