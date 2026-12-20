@@ -9061,7 +9061,7 @@
    "tanda": 23
   },
   {
-   "name": "Umbran Gekka Bayonetta",
+   "name": "Umbran Gekka Bayonetta - Gekka- Red",
    "enabled": true,
    "title": "Umbran Gekka Bayonetta",
    "gamebanana": 486851,
@@ -9071,7 +9071,8 @@
    "franchise": "Bayonetta",
    "slots": "c06",
    "url": "https://gamebanana.com/mods/486851",
-   "tanda": 23
+   "tanda": 23,
+   "note": "El archivo trae tres colores para c06: se enciende solo el rojo."
   },
   {
    "name": "Jeanne (Biker) + Effects",
