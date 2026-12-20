@@ -6893,7 +6893,7 @@
     "c05",
     "c06"
    ],
-   "note": "El mod trae 8 colores: el instalador deja solo c07"
+   "note": "El mod trae 8 colores: el instalador deja solo c07; también quita de su config.json las rutas de esos trajes (y la coma suelta que lo rompía)."
   },
   {
    "name": "Chain Chomp Sharpens Up!",
@@ -8398,12 +8398,13 @@
     "c07"
    ],
    "strip_paths": [
-    "sound/bank/narration"
+    "sound/bank/narration",
+    "plugin.nro"
    ],
    "names": {
     "c01": "Shantae"
    },
-   "note": "El mod trae 8 colores y cambiaba el narrador: el instalador deja solo c01, sin el narrador"
+   "note": "El mod trae 8 colores y cambiaba el narrador: el instalador deja solo c01, sin el narrador Sin su plugin.nro: usa replace_acmd_script, que OpenSmash no tiene, y paraba el juego al arrancar."
   },
   {
    "name": "Breath of the Wild Princess Zelda",

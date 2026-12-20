@@ -258,6 +258,55 @@ def strip_slots(folder, fighter, slots, paths=()):
     return k
 
 
+def prune_config(folder, slots):
+    """Quita del config.json de ARCropolis las rutas de los trajes recortados: si sigue nombrando archivos que ya no
+    están (p. ej. "new-dir-files" de c00 a c07 en una skin que se ha quedado con uno), el mod da error al aplicarse.
+    Acepta las comas sueltas que traen algunos mods. Devuelve cuántas entradas ha quitado."""
+    path = os.path.join(folder, "config.json")
+    if not slots or not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8-sig") as f:
+        text = f.read()
+    try:
+        cfg = json.loads(text)
+    except ValueError:
+        try:
+            cfg = json.loads(re.sub(r",\s*([}\]])", r"\1", text))
+        except ValueError:
+            return 0
+    pat = re.compile(r"(?i)/c(%s)(?:/|$)" % "|".join(s[1:] for s in slots))
+    gone = [0]
+
+    def walk(v, keys=True):
+        if isinstance(v, dict):
+            out = {}
+            for k, x in v.items():
+                # En share-to-* la clave es el archivo original (puede ser de c00 aunque c00 se haya quitado):
+                # solo se filtran sus destinos, y se quita la clave si se queda sin ninguno.
+                share = keys and k.lower().startswith("share-to")
+                if keys and not share and pat.search(k) and v is not cfg:
+                    gone[0] += 1
+                    continue
+                y = walk(x, not share)
+                if not keys and isinstance(x, list) and x and not y:
+                    gone[0] += 1
+                    continue
+                out[k] = y
+            return out
+        if isinstance(v, list):
+            keep = [walk(x) for x in v if not (isinstance(x, str) and pat.search(x))]
+            gone[0] += len(v) - len(keep)
+            return keep
+        return v
+    cfg = walk(cfg)
+    if gone[0]:
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(cfg, f, ensure_ascii=False, indent=2)
+        os.replace(tmp, path)
+    return gone[0]
+
+
 def write_names(folder, fighter, names):
     """Nombre propio para los trajes de una skin, como lo hacen los mods bien hechos: un parche de
     texto de la base de datos (nXX_index) y las etiquetas en msg_name.xmsbt. `names`: {"c01": "Queen"}."""
@@ -307,7 +356,9 @@ def apply_fixes(m, tree, data):
             folder = os.path.join(tree.mods, n)
             if not os.path.isdir(folder):
                 continue
-            want = e.get("strip") or e.get("strip_paths")   # (solo rutas: p. ej. efectos o música globales)
+            # (solo rutas: p. ej. efectos o música globales; con trajes y rutas, cambiar las rutas lo repite)
+            want = ({"slots": e["strip"], "paths": e["strip_paths"]} if e.get("strip") and e.get("strip_paths")
+                    else e.get("strip") or e.get("strip_paths"))
             if want and st.get("modpack_strip") != want:
                 k = strip_slots(folder, fighter, e.get("strip", ()), e.get("strip_paths", ()))
                 st["modpack_strip"] = want
@@ -315,6 +366,10 @@ def apply_fixes(m, tree, data):
                     say(f"{e['title']}: quitados los trajes {', '.join(e['strip'])} ({k} archivos).")
                 else:
                     say(f"{e['title']}: quitados los archivos que cambiaban a todos los trajes.")
+            if e.get("strip") and st.get("modpack_cfgstrip") != e["strip"]:
+                if prune_config(folder, e["strip"]):
+                    say(f"{e['title']}: quitadas de su config.json las rutas de los trajes recortados.")
+                st["modpack_cfgstrip"] = e["strip"]
             spec = e.get("reslot")
             if spec and st.get("modpack_reslot") != spec:
                 old, new = spec.split(">")
