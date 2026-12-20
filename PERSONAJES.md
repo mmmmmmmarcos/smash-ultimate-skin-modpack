@@ -6,6 +6,8 @@ Qué hay en cada traje de cada personaje. 654 skins en 83 de los 86 personajes.
 - **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.
 - **— traje original —** significa que ese traje no está modificado: sale el del juego.
 - Cada skin enlaza a su página de GameBanana, con su autor.
+- El instalador crea dos presets en el launcher: **modpackskins** (todo el pack) y **online** (sin las skins
+  que no son seguras para jugar online, cambiadas por otras: las marcadas *(solo en el preset online)*).
 
 ## Resumen
 
@@ -371,7 +373,8 @@ Qué hay en cada traje de cada personaje. 654 skins en 83 de los 86 personajes.
 | Traje | Skin | Saga |
 |---|---|---|
 | c00 | [Chargin' Chuck](https://gamebanana.com/mods/426294) | Super Mario World |
-| c01 | [Nabbit Over Doctor Mario](https://gamebanana.com/mods/579413) | New Super Mario Bros. U |
+| c01 | [Nabbit Over Doctor Mario](https://gamebanana.com/mods/579413) *(no en el preset online)* | New Super Mario Bros. U |
+| c01 | [Dr. Simi](https://gamebanana.com/mods/503413) *(solo en el preset online)* | Meme de internet (Farmacias Similares) |
 | c02 | [Sunshine Dr. Mario](https://gamebanana.com/mods/174197) | Super Mario Sunshine |
 | c03 | [Dr. WhatsApp](https://gamebanana.com/mods/491091) | Meme de internet |
 | c04 | [Hammer Mario (Super Mario Bros. 3)](https://gamebanana.com/mods/373199) | Super Mario Bros. 3 |
@@ -504,7 +507,8 @@ Qué hay en cada traje de cada personaje. 654 skins en 83 de los 86 personajes.
 | c01 | [Ms. Game & Watch](https://gamebanana.com/mods/491494) | Game & Watch |
 | c02 | [Arcade Floor Game & Watch](https://gamebanana.com/mods/174965) | Meme de internet |
 | c03 | [W E E G E E](https://gamebanana.com/mods/456701) | Meme de internet (Weegee) |
-| c04 | [Porygon-Z over Mr. Game and Watch](https://gamebanana.com/mods/532853) | Pokémon |
+| c04 | [Porygon-Z over Mr. Game and Watch](https://gamebanana.com/mods/532853) *(no en el preset online)* | Pokémon |
+| c04 | [Matrix Game & Watch](https://gamebanana.com/mods/420591) *(solo en el preset online)* | Meme de internet (Matrix) |
 | c05 | [Mr. Baked and Bean](https://gamebanana.com/mods/174966) | Meme de internet |
 | c06 | [Bus Seat Game & Watch](https://gamebanana.com/mods/378516) | Meme de internet |
 | c07 | [Valve's Missing Textures Mr.G&W](https://gamebanana.com/mods/471765) | Meme de internet (Valve) |
@@ -647,7 +651,8 @@ Qué hay en cada traje de cada personaje. 654 skins en 83 de los 86 personajes.
 | c01 | [Metal Sonic](https://gamebanana.com/mods/175208) | Sonic (Metal Sonic) |
 | c02 | [Blaze the Cat](https://gamebanana.com/mods/324614) | Sonic |
 | c03 | [Silver](https://gamebanana.com/mods/303287) | Sonic (Silver) |
-| c04 | [Steamboat Willie skin for sonic](https://gamebanana.com/mods/606502) | Disney (Steamboat Willie) |
+| c04 | [Steamboat Willie skin for sonic](https://gamebanana.com/mods/606502) *(no en el preset online)* | Disney (Steamboat Willie) |
+| c04 | [Fall Guy Sonic](https://gamebanana.com/mods/397941) *(solo en el preset online)* | Fall Guys |
 | c05 | [Mecha Sonic](https://gamebanana.com/mods/330687) | Sonic |
 | c06 | [Riders Sonic](https://gamebanana.com/mods/335268) | Sonic Riders |
 | c07 | [Ultimate Shadow the Hedgehog (Skin + Echo option)](https://gamebanana.com/mods/425829) | Sonic (Shadow) |
@@ -684,7 +689,8 @@ Qué hay en cada traje de cada personaje. 654 skins en 83 de los 86 personajes.
 |---|---|---|
 | c00 | [Danny Phantom](https://gamebanana.com/mods/475930) | Danny Phantom |
 | c01 | [Zenyatta over Lucario (Overwatch)](https://gamebanana.com/mods/456489) | Overwatch |
-| c02 | [Darkrai](https://gamebanana.com/mods/174686) | Pokémon |
+| c02 | [Darkrai](https://gamebanana.com/mods/174686) *(no en el preset online)* | Pokémon |
+| c02 | [Medicham](https://gamebanana.com/mods/570650) *(solo en el preset online)* | Pokémon |
 | c03 | [Chick Hicks](https://gamebanana.com/mods/539703) | Cars |
 | c04 | [Zoroark over Lucario](https://gamebanana.com/mods/390970) | Pokémon |
 | c05 | [Mega Lucario](https://gamebanana.com/mods/497848) | Pokémon |
@@ -969,7 +975,8 @@ Sin skins todavía: los 8 trajes son los originales.
 | c04 | [Bayonetta (3 Design)](https://gamebanana.com/mods/409042) | Bayonetta 3 |
 | c05 | [Casual Bayonetta 3](https://gamebanana.com/mods/475945) | Bayonetta 3 |
 | c06 | [Umbran Gekka Bayonetta](https://gamebanana.com/mods/486851) | Bayonetta |
-| c07 | [Jeanne (Biker) + Effects](https://gamebanana.com/mods/463962) | Bayonetta 2 |
+| c07 | [Jeanne (Biker) + Effects](https://gamebanana.com/mods/463962) *(no en el preset online)* | Bayonetta 2 |
+| c07 | [Emporio Ivankov](https://gamebanana.com/mods/379769) *(solo en el preset online)* | One Piece |
 
 ## Inkling
 

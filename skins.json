@@ -187,7 +187,9 @@
    "saga": "crossover",
    "franchise": "Disney (Steamboat Willie)",
    "slots": "c04",
-   "url": "https://gamebanana.com/mods/606502"
+   "url": "https://gamebanana.com/mods/606502",
+   "online": false,
+   "note": "No es segura online: en el preset \"online\" la sustituye otra skin"
   },
   {
    "name": "Zack Fair_ 1st & 2nd Class (+Echo Fighter Option) - - Cloud (c06_ c07) Zack Fair 1st & 2nd",
@@ -4784,7 +4786,9 @@
    "franchise": "New Super Mario Bros. U",
    "slots": "c01",
    "url": "https://gamebanana.com/mods/579413",
-   "tanda": 15
+   "tanda": 15,
+   "online": false,
+   "note": "No es segura online: en el preset \"online\" la sustituye otra skin"
   },
   {
    "name": "Sunshine Dr. Mario",
@@ -5373,7 +5377,9 @@
    "slots": "c02",
    "url": "https://gamebanana.com/mods/174686",
    "tanda": 16,
-   "reslot": "c01>c02"
+   "reslot": "c01>c02",
+   "online": false,
+   "note": "No es segura online: en el preset \"online\" la sustituye otra skin"
   },
   {
    "name": "Chick Hicks",
@@ -6704,7 +6710,9 @@
    "slots": "c04",
    "url": "https://gamebanana.com/mods/532853",
    "tanda": 19,
-   "reslot": "c00>c04"
+   "reslot": "c00>c04",
+   "online": false,
+   "note": "No es segura online: en el preset \"online\" la sustituye otra skin"
   },
   {
    "name": "Mr. Baked and Bean",
@@ -9067,7 +9075,9 @@
    "franchise": "Bayonetta 2",
    "slots": "c07",
    "url": "https://gamebanana.com/mods/463962",
-   "tanda": 23
+   "tanda": 23,
+   "online": false,
+   "note": "No es segura online: en el preset \"online\" la sustituye otra skin"
   },
   {
    "name": "Ghost Rider",
@@ -9186,6 +9196,84 @@
     "c06"
    ],
    "note": "El mod trae c06 y c07: el instalador deja solo c07"
+  },
+  {
+   "name": "Emporio Ivankov",
+   "enabled": false,
+   "online_only": true,
+   "title": "Emporio Ivankov",
+   "gamebanana": 379769,
+   "file_id": 805084,
+   "fighter": "Bayonetta",
+   "saga": "crossover",
+   "franchise": "One Piece",
+   "slots": "c07",
+   "url": "https://gamebanana.com/mods/379769",
+   "tanda": 24,
+   "note": "Solo en el preset \"online\": sustituye a Jeanne (Biker), que no es segura online. Se instala apagada"
+  },
+  {
+   "name": "Matrix Game & Watch",
+   "enabled": false,
+   "online_only": true,
+   "title": "Matrix Game & Watch",
+   "gamebanana": 420591,
+   "file_id": 915772,
+   "fighter": "Mr. Game & Watch",
+   "saga": "crossover",
+   "franchise": "Meme de internet (Matrix)",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/420591",
+   "tanda": 24,
+   "note": "Solo en el preset \"online\": sustituye a Porygon-Z, que no es segura online. Se instala apagada",
+   "reslot": "c06>c04"
+  },
+  {
+   "name": "Medicham",
+   "enabled": false,
+   "online_only": true,
+   "title": "Medicham",
+   "gamebanana": 570650,
+   "file_id": 1368035,
+   "fighter": "Lucario",
+   "saga": "propia",
+   "franchise": "Pokémon",
+   "slots": "c02",
+   "url": "https://gamebanana.com/mods/570650",
+   "tanda": 24,
+   "note": "Solo en el preset \"online\": sustituye a Darkrai, que no es segura online. Se instala apagada",
+   "reslot": "c01>c02"
+  },
+  {
+   "name": "Dr. Simi",
+   "enabled": false,
+   "online_only": true,
+   "title": "Dr. Simi",
+   "gamebanana": 503413,
+   "file_id": 1163647,
+   "fighter": "Dr. Mario",
+   "saga": "crossover",
+   "franchise": "Meme de internet (Farmacias Similares)",
+   "slots": "c01",
+   "url": "https://gamebanana.com/mods/503413",
+   "tanda": 24,
+   "note": "Solo en el preset \"online\": sustituye a Nabbit, que no es segura online. Se instala apagada"
+  },
+  {
+   "name": "Fall Guy Sonic",
+   "enabled": false,
+   "online_only": true,
+   "title": "Fall Guy Sonic",
+   "gamebanana": 397941,
+   "file_id": 853824,
+   "fighter": "Sonic",
+   "saga": "crossover",
+   "franchise": "Fall Guys",
+   "slots": "c04",
+   "url": "https://gamebanana.com/mods/397941",
+   "tanda": 24,
+   "note": "Solo en el preset \"online\": sustituye a Steamboat Willie, que no es segura online. Se instala apagada",
+   "reslot": "c00>c04"
   }
  ],
  "retired": [

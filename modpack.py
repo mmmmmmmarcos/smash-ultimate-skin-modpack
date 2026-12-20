@@ -424,6 +424,64 @@ def install_one(tree, mid, fid):
     return names, None
 
 
+PRESET_FULL, PRESET_ONLINE = "modpackskins", "online"
+
+
+def write_presets(tree, data):
+    """Los presets del launcher (config/launch_presets.json, botón de jugar con mods): "modpackskins" con todo el
+    pack y "online" sin las skins que no son seguras online ("online": false) y con sus sustitutas ("online_only":
+    true, que el instalador deja apagadas). Se rehacen en cada instalación; los demás presets no se tocan."""
+    path = os.path.join(tree.root, "config", "launch_presets.json")
+    blank = {"schema": 1, "default": None, "last": None, "applied": None, "base": None, "presets": []}
+    try:
+        with open(path, encoding="utf-8-sig") as f:
+            cfg = json.load(f)
+    except FileNotFoundError:
+        cfg = blank
+    except (OSError, ValueError):
+        say("No he podido leer los presets del launcher (config/launch_presets.json): no los toco.")
+        return
+    if cfg.get("schema") != 1 or not isinstance(cfg.get("presets"), list):
+        say("Los presets del launcher son de otra versión: no los toco.")
+        return
+    state = tree.load()
+    order = state.get("order") or list(state["mods"])
+
+    def folders(e):
+        same = [n for n, st in state["mods"].items() if str(st.get("gamebanana")) == str(e.get("gamebanana")) and
+                str(st.get("file_id", "")) == str(e.get("file_id", ""))]
+        return [e["name"]] if e["name"] in same and len(same) > 1 else same
+
+    full, online = set(), set()
+    for e in data["mods"]:
+        f = folders(e)
+        if e.get("enabled", True) and not e.get("online_only"):
+            full.update(f)
+        if (e.get("enabled", True) or e.get("online_only")) and e.get("online", True) is not False:
+            online.update(f)
+    used = {p.get("id") for p in cfg["presets"]}
+    for name, want in ((PRESET_FULL, full), (PRESET_ONLINE, online)):
+        p = next((p for p in cfg["presets"] if p.get("name") == name), None)
+        if p is None:
+            i = 1
+            while f"p{i}" in used:
+                i += 1
+            p = {"id": f"p{i}", "name": name}
+            used.add(p["id"])
+            cfg["presets"].append(p)
+        p["mods"] = [n for n in order if n in want]
+        p["code_patches"] = None   # (los pone el juego cuando un mod los necesita)
+    ids = {p["id"] for p in cfg["presets"]}
+    if cfg.get("default") not in ids:
+        cfg["default"] = next(p["id"] for p in cfg["presets"] if p["name"] == PRESET_FULL)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, path)
+    say(f"Presets del launcher: \"{PRESET_FULL}\" ({len(full)} mods) y \"{PRESET_ONLINE}\" ({len(online)} mods).")
+
+
 def cmd_install(m, tree):
     data = load_list()
     say(f"== {data.get('pack', 'Modpack')}: {len(data['mods'])} skins ==")
@@ -472,6 +530,7 @@ def cmd_install(m, tree):
     apply_fixes(m, tree, data)
     retire(tree, data)
     report_conflicts(m, tree)
+    write_presets(tree, data)
     say("\nAplicando los mods al juego (puede tardar unos minutos)...")
     m.apply(tree, log=say)
     say("\nListo. Abre el juego desde el launcher: las skins salen en sus slots al elegir personaje.")
@@ -505,7 +564,12 @@ MERGED = (".xmsbt", ".prcxml", ".prcx")   # (parches pequeños que ARCropolis co
 
 
 def report_conflicts(m, tree):
-    found = [c for c in m.conflicts(tree) if not str(c["path"]).lower().endswith(MERGED)]
+    on = {n for n, st in tree.load()["mods"].items() if st.get("enabled", True)}
+    found = []
+    for c in m.conflicts(tree):   # (las apagadas, como las sustitutas del preset online, no pisan nada)
+        mods_on = [n for n in c["mods"] if n in on]
+        if len(mods_on) > 1 and not str(c["path"]).lower().endswith(MERGED):
+            found.append(dict(c, mods=mods_on))
     if not found:
         say("Sin choques: ninguna skin pisa a otra.")
         return

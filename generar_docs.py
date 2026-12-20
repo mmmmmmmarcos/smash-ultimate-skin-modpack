@@ -16,6 +16,15 @@ ROSTER = ["Mario", "Donkey Kong", "Link", "Samus", "Dark Samus", "Yoshi", "Kirby
           "Pyra / Mythra", "Kazuya", "Sora"]
 
 
+def tag(m):
+    """Marca de las skins que cambian entre los presets del launcher."""
+    if m.get("online_only"):
+        return " *(solo en el preset online)*"
+    if m.get("online") is False:
+        return " *(no en el preset online)*"
+    return ""
+
+
 def main():
     d = json.load(open(os.path.join(HERE, "skins.json"), encoding="utf-8-sig"))
     by = {}
@@ -31,14 +40,16 @@ def main():
                 s.setdefault(x, []).append(m)
         return s
 
-    total = len(d["mods"])
+    total = sum(1 for m in d["mods"] if not m.get("online_only"))
     done = [f for f in ROSTER if f in by]
     L = ["# Personajes y trajes del modpack", "",
          f"Qué hay en cada traje de cada personaje. {total} skins en {len(done)} de los {len(ROSTER)} personajes.", "",
          "- **c00** es el traje por defecto y **c01**-**c07** los otros siete colores.",
          "- **c08** en adelante son trajes nuevos que añade la skin, sin quitar ninguno original.",
          "- **— traje original —** significa que ese traje no está modificado: sale el del juego.",
-         "- Cada skin enlaza a su página de GameBanana, con su autor.", "",
+         "- Cada skin enlaza a su página de GameBanana, con su autor.",
+         "- El instalador crea dos presets en el launcher: **modpackskins** (todo el pack) y **online** (sin las skins",
+         "  que no son seguras para jugar online, cambiadas por otras: las marcadas *(solo en el preset online)*).", "",
          "## Resumen", "", "| Personaje | Trajes con skin | Estado |", "|---|---|---|"]
     for f in ROSTER:
         sm = smap(f)
@@ -59,7 +70,7 @@ def main():
         for x in keys:
             if x in sm:
                 for m in sm[x]:
-                    L.append(f"| {x} | [{m['title']}]({m['url']}) | {m.get('franchise', '')} |")
+                    L.append(f"| {x} | [{m['title']}]({m['url']}){tag(m)} | {m.get('franchise', '')} |")
             else:
                 L.append(f"| {x} | — traje original — | |")
         L.append("")
@@ -72,7 +83,7 @@ def main():
             continue
         S += [f"## {f}", "", "| Traje | Skin | Saga |", "|---|---|---|"]
         for m in sorted(by[f], key=lambda x: x["slots"]):
-            S.append(f"| {m['slots']} | [{m['title']}]({m['url']}) | {m.get('franchise', '')} |")
+            S.append(f"| {m['slots']} | [{m['title']}]({m['url']}){tag(m)} | {m.get('franchise', '')} |")
         S.append("")
     open(os.path.join(HERE, "SKINS.md"), "w", encoding="utf-8").write("\n".join(S))
     print(f"{total} skins, {len(done)} personajes con skins")
