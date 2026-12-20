@@ -22,7 +22,16 @@ Qué skin hay en cada traje de cada personaje (y cuáles siguen sin tocar): [PER
 2. Cierra el juego y haz doble clic en **Instalar modpack.bat**.
 3. Abre el juego desde el launcher. Las skins salen en la pestaña MODS, cada una con su interruptor.
 
-Si una descarga falla o se cuelga, el instalador la salta, sigue con las demás y al final dice cuáles reintentar. Al volver a ejecutarlo solo baja lo que falte.
+Si una descarga falla o se cuelga, el instalador la salta, sigue con las demás y al final dice cuáles reintentar (antes reintenta solo si GameBanana corta por ir muy rápido). Al volver a ejecutarlo solo baja lo que falte.
+
+## Presets del launcher
+
+Al terminar, el instalador crea (o pone al día) dos presets en la tarjeta de jugar con mods del launcher (`config\launch_presets.json`):
+
+- **modpackskins** (predeterminado): todo el pack.
+- **online**: el pack sin las skins que no son seguras para jugar online (cambian animaciones de combate o parámetros del luchador), cambiadas por otras que sí lo son.
+
+En `skins.json`, `"online": false` saca una skin del preset online y `"online_only": true` marca su sustituta, que se instala apagada y solo se enciende con ese preset. Los demás presets que tengas no se tocan. En las salas de Juego Local de OpenSmash solo se puede jugar con gente que tenga los mismos mods, sea cual sea el preset.
 
 ## Arreglos automáticos
 

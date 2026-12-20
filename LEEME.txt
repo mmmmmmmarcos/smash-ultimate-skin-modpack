@@ -1,5 +1,5 @@
-MODPACK DE SKINS PARA OPENSMASH-ULTIMATE (tandas 1 a 4)
-====================================================
+MODPACK DE SKINS PARA OPENSMASH-ULTIMATE
+=======================================
 
 Dónde ponerlo
   Descomprime la carpeta "Modpack Skins" DENTRO de la carpeta de OpenSmash
@@ -8,11 +8,20 @@ Dónde ponerlo
 Instalar el pack
   1. Cierra el juego.
   2. Doble clic en "Instalar modpack.bat".
-     Descarga las 110 skins de GameBanana (unos 4-5 GB en total), las activa y las aplica.
+     Descarga las skins de GameBanana (más de 650, varios GB en total), las activa y las aplica.
      Si lo vuelves a ejecutar, solo baja lo que falte. Si una skin se cuelga o falla,
      la salta, sigue con las demás y al final te dice cuáles reintentar.
   3. Abre el juego desde el launcher. Las skins aparecen en la pestaña MODS del launcher,
      cada una con su interruptor.
+
+Presets (los crea el instalador solo, cada vez que se ejecuta)
+  En la tarjeta de jugar con mods del launcher salen dos presets:
+  - modpackskins (el predeterminado, con la estrella): todo el pack.
+  - online: el mismo pack, pero cambiando las pocas skins que no son seguras para jugar
+    online (cambian animaciones o parámetros del luchador) por otras que sí lo son.
+  Elige uno u otro antes de jugar: el launcher enciende y apaga las skins que tocan.
+  Si añades skins al pack, el instalador las mete también en los presets.
+  Ojo: en las salas de Juego Local solo puedes jugar con gente que tenga los mismos mods.
 
 Añadir una skin nueva (de cualquier personaje)
   Doble clic en "Añadir skin.bat" y pega el enlace de GameBanana (gamebanana.com/mods/...).
