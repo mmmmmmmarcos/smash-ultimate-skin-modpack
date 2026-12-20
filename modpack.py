@@ -267,13 +267,18 @@ def prune_config(folder, slots):
         return 0
     with open(path, encoding="utf-8-sig") as f:
         text = f.read()
-    try:
-        cfg = json.loads(text)
-    except ValueError:
+    cfg = None
+    # Algunos mods traen comas sueltas o les falta la llave final (el de la lata Monster de Young Link, las dos cosas).
+    loose = re.sub(r",\s*([}\]])", r"\1", text)
+    for t in (text, loose, loose.rstrip() + "}"):
         try:
-            cfg = json.loads(re.sub(r",\s*([}\]])", r"\1", text))
+            cfg = json.loads(t)
+            break
         except ValueError:
-            return 0
+            pass
+    if cfg is None:
+        return 0
+    fixed = t is not text
     pat = re.compile(r"(?i)/c(%s)(?:/|$)" % "|".join(s[1:] for s in slots))
     gone = [0]
 
@@ -299,12 +304,12 @@ def prune_config(folder, slots):
             return keep
         return v
     cfg = walk(cfg)
-    if gone[0]:
+    if gone[0] or fixed:
         tmp = path + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
             json.dump(cfg, f, ensure_ascii=False, indent=2)
         os.replace(tmp, path)
-    return gone[0]
+    return gone[0] or int(fixed)
 
 
 def write_names(folder, fighter, names):
