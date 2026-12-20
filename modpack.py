@@ -440,6 +440,44 @@ def repair_configs(folder):
     return k
 
 
+def prune_new_dir_files(folder, dry=False):
+    """En "new-dir-files" del config.json, un traje normal (c00-c07) ya existe en el juego: listar ahí archivos que
+    la skin no trae hace que ARCropolis los busque en ella y el traje se quede como el original (Mighty Peach en
+    c03 nombraba los de c00 y GCN Striker Peach no se veía). Quita esos archivos. Devuelve cuántos."""
+    path = os.path.join(folder, "config.json")
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8-sig") as f:
+        try:
+            cfg = json.load(f)
+        except ValueError:
+            return 0
+    k = 0
+    for key in [x for x in cfg if x.lower().replace("_", "-") == "new-dir-files"]:
+        dirs = cfg[key]
+        if not isinstance(dirs, dict):
+            continue
+        for d in list(dirs):
+            m_ = re.fullmatch(r"(?i)fighter/([^/]+)/(c0[0-7])", d)
+            if not m_ or not isinstance(dirs[d], list):
+                continue
+            model = os.path.join(folder, "fighter", m_.group(1), "model")
+            if os.path.isdir(model) and any(os.path.isdir(os.path.join(model, p, m_.group(2))) for p in os.listdir(model)):
+                continue   # (un traje que sí es de la skin: no se toca)
+            # (solo modelos de otros trajes; los efectos de un traje los usa el plugin One Slot Effects)
+            keep = [p for p in dirs[d] if not re.match(r"(?i)fighter/[^/]+/model/", p)
+                    or os.path.exists(os.path.join(folder, *p.split("/")))]
+            k += len(dirs[d]) - len(keep)
+            if keep:
+                dirs[d] = keep
+            else:
+                del dirs[d]
+    if k and not dry:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(cfg, f, ensure_ascii=False, indent=2)
+    return k
+
+
 def apply_fixes(m, tree, data):
     """Arreglos de después de instalar, una vez por skin (quedan anotados en mods.json):
     recortar trajes ("strip"), mover de traje ("reslot"), quitar sustituciones completas que rompen los
@@ -491,6 +529,11 @@ def apply_fixes(m, tree, data):
                 if repair_configs(folder):
                     say(f"{e['title']}: arreglado su config.json (no era JSON válido).")
                 st["modpack_cfgok"] = True
+            if not st.get("modpack_newdir"):
+                k = prune_new_dir_files(folder)
+                if k:
+                    say(f"{e['title']}: quitados de su config.json {k} archivos que no trae (dejaban otro traje como el original).")
+                st["modpack_newdir"] = True
             if st.get("modpack_fix") != FIX_VERSION:
                 gone = sanitize_folder(folder)
                 if gone:
