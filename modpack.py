@@ -694,6 +694,11 @@ def cmd_install(m, tree):
     data = load_list()
     say(f"== {data.get('pack', 'Modpack')}: {len(data['mods'])} skins ==")
     say("Cierra el juego antes de seguir. Las que ya tengas no se vuelven a bajar.\n")
+    import shutil
+    if os.name == "nt" and not (shutil.which("7z") or any(os.path.exists(os.path.join(os.environ.get(v, ""), "7-Zip", "7z.exe"))
+                                                         for v in ("ProgramFiles", "ProgramFiles(x86)"))):
+        say("AVISO: no encuentro 7-Zip. Muchas skins vienen en .rar o .7z y sin él fallan al descomprimir.\n"
+            "       Instálalo (gratis) desde https://www.7-zip.org y vuelve a abrir el instalador.\n")
     got = {"installed": [], "already": [], "missing": []}
     failed = []
     order = []

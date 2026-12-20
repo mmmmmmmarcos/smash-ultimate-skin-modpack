@@ -6,6 +6,8 @@ Dónde ponerlo
   (C:\Games\Opensmash\Modpack Skins\). Si la pones en otro sitio, los .bat te preguntarán la ruta.
 
 Instalar el pack
+  0. Ten instalado 7-Zip (gratis, https://www.7-zip.org): algunas skins vienen en .rar o .7z
+     que Windows no sabe abrir bien sin él.
   1. Cierra el juego.
   2. Doble clic en "Instalar modpack.bat".
      Descarga las skins de GameBanana (más de 650, varios GB en total), las activa y las aplica.
